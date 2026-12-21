@@ -168,7 +168,8 @@ namespace LevelUpGuide
                 return;
             }
             Build current = PlayerBuild();
-            GUILayout.Label("Now: " + (current == null ? "none" : $"{current.Author}'s {current.Companion}"));
+            GUILayout.Label("Now: " + (current != null ? $"{current.Author}'s {current.Companion}"
+                : PlayerBuildDeclined() ? "No build (the level up panel leaves your character alone)" : "none chosen yet"));
             if (!PlayerBuildDeclined() && GUILayout.Button("No build for the player character", GUILayout.Width(300)))
                 ChoosePlayerBuild(null);
             var taken = Advisor.CareersOf(hero);

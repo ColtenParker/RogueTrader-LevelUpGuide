@@ -56,9 +56,10 @@ namespace LevelUpGuide
                 Main.CharGenCompleted();
         }
 
-        private static Exception Finalizer(Exception __exception)
+        private static Exception Finalizer(CharGenVM __instance, Exception __exception)
         {
-            if (__exception != null)
+            // Still open means the game was not started (it is closed after the new game begins loading).
+            if (__exception != null && Panel.CharGen == __instance)
                 Main.CharGenCompleted(false);
             return __exception;
         }
