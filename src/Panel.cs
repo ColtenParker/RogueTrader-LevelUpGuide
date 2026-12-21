@@ -122,8 +122,9 @@ namespace LevelUpGuide
                 }
                 BaseUnitEntity unit = vm.Unit.Value;
                 Build build = Advisor.BuildFor(unit);
-                // The player character gets the build list until a build is chosen for this playthrough.
-                if (build != null || (Advisor.IsPlayerCharacter(unit) && Main.PlayableBuilds().Count > 0))
+                // The player character gets the build list until a build, or "No build", is chosen for this playthrough.
+                if (build != null || (Advisor.IsPlayerCharacter(unit) && !Main.PlayerBuildDeclined()
+                                      && Main.PlayableBuilds().Count > 0))
                     DrawWindow(screenHeight => DrawContent(vm, unit, build, screenHeight));
             }
             catch (ExitGUIException) { throw; }
@@ -220,7 +221,8 @@ namespace LevelUpGuide
 
                 if (!settings.PanelCollapsed && choosing)
                     DrawChooser(Advisor.CareersOf(unit), build, screenHeight, Main.ChoosePlayerBuild,
-                        "The choice is kept for this playthrough. Click the slot again to see the marks.");
+                        "The choice is kept for this playthrough. Click the slot again to see the marks. "
+                        + "No build hides this list; you can still choose one in the mod settings (Ctrl+F10).");
                 else if (!settings.PanelCollapsed)
                 {
                     GUILayout.Label(string.Join("  >  ", build.Careers.Select(c => c.Name).ToArray()), m_Dim);
@@ -325,7 +327,8 @@ namespace LevelUpGuide
                 m_ShowAllBuilds = !m_ShowAllBuilds;
             if (current != null && GUILayout.Button("Keep current", m_Button))
                 EndChoosing();
-            if (current != null && GUILayout.Button("No build", m_Button))
+            // In a level up (taken is known) "No build" can also turn the build list off for this playthrough.
+            if ((current != null || taken != null) && GUILayout.Button("No build", m_Button))
             {
                 choose(null);
                 EndChoosing();

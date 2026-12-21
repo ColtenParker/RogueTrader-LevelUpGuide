@@ -10,7 +10,7 @@ namespace LevelUpGuide
 {
     /// <summary>
     /// Character creation for a new game: the panel lets the player choose a build there. The new playthrough has no id
-    /// yet, so the choice waits in the settings and is attached to the game once the game creates its id.
+    /// yet, so the choice waits in memory and is attached to the game once the game creates its id.
     /// Mercenary creation and appearance changes are left alone.
     /// </summary>
     [HarmonyPatch(typeof(CharGenVM), MethodType.Constructor,
@@ -45,7 +45,8 @@ namespace LevelUpGuide
         }
     }
 
-    /// <summary>The player confirmed character creation: the game starts a few frames later.</summary>
+    /// <summary>The player confirmed character creation: the game starts a few frames later. It is marked before the
+    /// method runs because the method itself disposes character creation; if it fails, the mark is taken back.</summary>
     [HarmonyPatch(typeof(CharGenVM), "CloseWithComplete")]
     internal static class CharGenCompletedPatch
     {
@@ -53,6 +54,13 @@ namespace LevelUpGuide
         {
             if (Panel.CharGen == __instance)
                 Main.CharGenCompleted();
+        }
+
+        private static Exception Finalizer(Exception __exception)
+        {
+            if (__exception != null)
+                Main.CharGenCompleted(false);
+            return __exception;
         }
     }
 

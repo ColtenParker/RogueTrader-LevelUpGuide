@@ -90,6 +90,13 @@ internal static class Program
                 && (b.About.Range == "melee" || b.About.Range == "ranged") && b.About.Roles.Count > 0
                 && new[] { "beginner", "standard", "advanced" }.Contains(b.About.Level));
         QuizChecks(guide);
+        Check("the Arbitrator origin's DLC is recorded for The Tax Man only",
+            guide.PlayerBuilds.Where(b => b.Dlc.Count > 0).Select(b => b.PlayerId).SequenceEqual(new[] { "tax-man" })
+            && guide.ForPlayer("tax-man").Dlc.SequenceEqual(new[] { "c8d8f708659d4aa9a2c87869337fc66e" }));
+        var declined = new List<string>();
+        PlayerChoices.Set(declined, "game1", PlayerChoices.NoBuild);
+        Check("No build is remembered and is not a build",
+            PlayerChoices.Get(declined, "game1") == PlayerChoices.NoBuild && guide.ForPlayer(PlayerChoices.NoBuild) == null);
         Check("player ids are unique", guide.PlayerBuilds.Select(b => b.PlayerId).Distinct().Count() == guide.PlayerBuilds.Count());
         Check("no id, no build", guide.ForPlayer(null) == null && guide.ForPlayer("") == null && guide.ForPlayer("nope") == null);
         Check("blueprint lookup never returns a player build",

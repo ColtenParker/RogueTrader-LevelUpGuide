@@ -44,7 +44,7 @@ CHOSEN = {
 # (build, level) -> picks, where the sheet's pick cannot be taken and the sheet's own alternative is used instead
 OVERRIDES = {
     # "Dual Weapon Spec / Shield Mastery": Dual-Weapon Combat is already taken at level 29
-    ("navy-breacher", 34): "PER ; Shield Mastery ~Or Dual-Weapon Combat (taken at level 29)",
+    ("navy-breacher", 34): "PER ; Shield Mastery",
 }
 
 # the sheet's wording -> the game's names

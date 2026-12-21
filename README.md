@@ -22,20 +22,22 @@ and the build for your character.
 
 ## Your character's build
 
-Starting a new game: during character creation the panel lists all builds. Choose one and it shows what to pick in each
+Starting a new game: during character creation the panel lists the builds. Choose one and it shows what to pick in each
 step (homeworld, origin and its sub-choice, moment of triumph, darkest hour, archetype, characteristics). The build is
 kept for the game you create, and only for it: leaving character creation any other way drops the choice.
 
 In a game already running: open your character's level up screen, and the panel lists the builds that match the
 archetypes your character already has. Click one to follow it. The choice is kept per playthrough, and **Change** in the
 panel (or the list in the mod manager window) switches it. After choosing, click the slot again to see the marks.
+**No build** turns the list off for that playthrough; a build can still be chosen in the mod manager window.
 
 Each build in the list has a one-line description; click it to read how it plays, how it differs from the build it is
 most like, and what to pick in character creation, then **Choose this build**. **Help me choose** asks four questions
 (where you fight, your job in the party, psychic powers, how well you know the game) and puts the best fits first.
 The descriptions and quiz tags are this mod's own, written from each build's picks (`tools/pc_descriptions.py`);
 Revan619's own note is shown too.
-Builds whose archetypes need a DLC that is not active in your game are not listed.
+Builds that need a DLC that is not active in your game (for an archetype or for the origin, such as the Arbitrator)
+are not listed.
 
 All 15 are Revan619's patch 1.7 builds, picked from the 71 on the sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones
 Revan619 rates as the strongest or the most new-player friendly, with every starting archetype covered. The level up guide starts at level 2;

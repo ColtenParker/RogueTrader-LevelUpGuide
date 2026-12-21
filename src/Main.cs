@@ -77,7 +77,16 @@ namespace LevelUpGuide
         }
 
         /// <summary>The playthrough loaded now, or null on the main menu.</summary>
-        public static string GameId => Game.Instance?.Player?.GameId;
+        public static string GameId
+        {
+            get
+            {
+                if (!Game.HasInstance) // Game.Instance would create a game
+                    return null;
+                try { return Game.Instance.Player?.GameId; }
+                catch (NullReferenceException) { return null; } // the game has no state yet
+            }
+        }
 
         private static List<Build> s_Playable;
         private static int s_PlayableFrame = -1;
@@ -96,9 +105,14 @@ namespace LevelUpGuide
 
         public static Build PlayerBuild() => Guide?.ForPlayer(PlayerChoices.Get(Settings.PlayerBuilds, GameId));
 
+        /// <summary>The player chose "No build" for this playthrough: the level up panel leaves the character alone.</summary>
+        public static bool PlayerBuildDeclined() =>
+            PlayerChoices.Get(Settings.PlayerBuilds, GameId) == PlayerChoices.NoBuild;
+
+        /// <summary>null means "No build", which is remembered so the panel stops offering builds.</summary>
         public static void ChoosePlayerBuild(Build build)
         {
-            PlayerChoices.Set(Settings.PlayerBuilds, GameId, build?.PlayerId);
+            PlayerChoices.Set(Settings.PlayerBuilds, GameId, build?.PlayerId ?? PlayerChoices.NoBuild);
             Advisor.Invalidate();
             SaveSettings();
         }
@@ -120,7 +134,7 @@ namespace LevelUpGuide
         }
 
         /// <summary>The player confirmed character creation; the new game is about to start.</summary>
-        public static void CharGenCompleted() => s_CharGenCompleted = true;
+        public static void CharGenCompleted(bool completed = true) => s_CharGenCompleted = completed;
 
         public static bool IsCharGenCompleted => s_CharGenCompleted;
 
@@ -145,8 +159,9 @@ namespace LevelUpGuide
             GUILayout.Space(10);
             GUILayout.Label("<b>Player character build</b> (for the playthrough that is loaded now)");
             BaseUnitEntity hero = null;
-            try { hero = Game.Instance?.Player?.MainCharacterOriginalEntity; }
-            catch (Exception) { } // on the main menu there is no player character to look at
+            if (GameId != null)
+                try { hero = Game.Instance.Player.MainCharacterOriginalEntity; }
+                catch (Exception) { } // on the main menu there is no player character to look at
             if (GameId == null || hero == null)
             {
                 GUILayout.Label("Load a save to choose. You can also choose on your character's level up screen.");
@@ -154,7 +169,7 @@ namespace LevelUpGuide
             }
             Build current = PlayerBuild();
             GUILayout.Label("Now: " + (current == null ? "none" : $"{current.Author}'s {current.Companion}"));
-            if (current != null && GUILayout.Button("No build for the player character", GUILayout.Width(300)))
+            if (!PlayerBuildDeclined() && GUILayout.Button("No build for the player character", GUILayout.Width(300)))
                 ChoosePlayerBuild(null);
             var taken = Advisor.CareersOf(hero);
             if (PlayableBuilds().Count < Guide.PlayerBuilds.Count())

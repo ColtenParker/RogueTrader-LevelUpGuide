@@ -6508,6 +6508,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Arch-Cardinal - Trauma stack priest build",
@@ -7227,6 +7228,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Argenta at Home - Meme name but insanely OP heavy gunner build",
@@ -7963,6 +7965,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Commissar General (Sebastian Yarrick) - Support pistol build",
@@ -8689,6 +8692,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build",
@@ -9410,6 +9414,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Fist of the Emperor - Priest hammer build for obscene damage",
@@ -10154,6 +10159,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Land Raider Redeemer - Tank Pyro Build (very new player friendly)",
@@ -10876,6 +10882,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Lightning Assassin - Arc rifle assassin build (very strong)",
@@ -11604,6 +11611,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Imperial Navy Breacher - Tanky offensive frontline (new player friendly)",
@@ -12018,8 +12026,7 @@
      "rank": 19,
      "group": "CommonTalent",
      "feature": "b5c3a94695684d0c8575150db4c57b93",
-     "name": "Shield Mastery",
-     "note": "Or Dual-Weapon Combat (taken at level 29)"
+     "name": "Shield Mastery"
     },
     {
      "level": 35,
@@ -12341,6 +12348,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Primaris-rogue Witch - very OP staff caster",
@@ -13088,6 +13096,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)",
@@ -13813,6 +13822,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Saint’s Bulwark - Party Tank zealot",
@@ -14532,6 +14542,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Spells & Shells (Formally Lina the Slayer) - very new player friendly gun wizard build",
@@ -15270,6 +15281,7 @@
     ],
     "psyker": true
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)",
@@ -15990,6 +16002,9 @@
     ],
     "psyker": false
    },
+   "dlc": [
+    "c8d8f708659d4aa9a2c87869337fc66e"
+   ],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build",
@@ -16709,6 +16724,7 @@
     ],
     "psyker": false
    },
+   "dlc": [],
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Trench Strategist - New Player friendly buffer",

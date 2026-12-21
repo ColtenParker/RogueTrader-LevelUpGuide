@@ -50,7 +50,7 @@ level: beginner
 31: Critical Versatility
 32: PER ; Carouse
 33: Martial Art ; PER
-34: PER ; Shield Mastery ~Or Dual-Weapon Combat (taken at level 29)
+34: PER ; Shield Mastery
 35: U2
 36: Peak Condition ; Easy Target
 37: Athletics ; Dismantle

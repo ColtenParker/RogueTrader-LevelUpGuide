@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using HarmonyLib;
 using Kingmaker;
+using Kingmaker.DLC;
 using Kingmaker.Blueprints;
 using Kingmaker.EntitySystem.Entities;
 using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers.RankEntry;
@@ -141,11 +142,15 @@ namespace LevelUpGuide
             return path != null && !path.IsAvailable;
         }
 
-        /// <summary>False when one of the build's archetypes needs a DLC this game does not have active.</summary>
+        /// <summary>False when one of the build's archetypes, or its homeworld or origin, needs a DLC this game does
+        /// not have active.</summary>
         public static bool CanPlay(Build build)
         {
             foreach (CareerRef career in build.Careers)
                 if (NeedsMissingDlc(career.Guid))
+                    return false;
+            foreach (string reward in build.Dlc)
+                if (ResourcesLibrary.TryGetBlueprint<BlueprintDlcReward>(reward) is BlueprintDlcReward dlc && !dlc.IsActive)
                     return false;
             return true;
         }

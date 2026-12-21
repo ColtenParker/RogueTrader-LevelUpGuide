@@ -24,7 +24,7 @@ namespace LevelUpGuide
             : Name;
     }
 
-    /// <summary>What a player character build picks in character creation, in the game's words.</summary>
+    /// <summary>What a player character build picks in character creation, worded as on Revan619's sheet.</summary>
     public sealed class ChargenInfo
     {
         [JsonProperty("homeworld")] public string Homeworld;
@@ -102,6 +102,8 @@ namespace LevelUpGuide
         [JsonProperty("background")] public string Background;
         [JsonProperty("chargen")] public ChargenInfo Chargen;
         [JsonProperty("about")] public BuildAbout About;
+        /// <summary>DLC rewards the build's character creation picks need, besides its archetypes' own.</summary>
+        [JsonProperty("dlc")] public List<string> Dlc = new List<string>();
         [JsonProperty("companion")] public string Companion;
         [JsonProperty("blueprints")] public List<string> Blueprints = new List<string>();
         [JsonProperty("author")] public string Author = "cRPG Bro";
@@ -197,6 +199,9 @@ namespace LevelUpGuide
     /// </summary>
     public static class PlayerChoices
     {
+        /// <summary>Stored for a playthrough whose player chose "No build".</summary>
+        public const string NoBuild = "none";
+
         public static string Get(List<string> entries, string gameId)
         {
             if (entries == null || string.IsNullOrEmpty(gameId))

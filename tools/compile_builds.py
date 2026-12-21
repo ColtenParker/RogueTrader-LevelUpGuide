@@ -242,8 +242,9 @@ def compile_build(game, path, problems):
     meta, levels = parse(path)
     player = meta.get("player")
     if player:
-        # Level 1 (the archetype's first rank) is chosen during character creation; the build lists it too.
-        unit = Unit(game, start_facts=chargen_facts(game, meta, lambda m: problems.append(f"{path.stem}: {m}")))
+        # Level 1 (the archetype's first rank) is granted during character creation and has no choices to guide.
+        start_facts = chargen_facts(game, meta, lambda m: problems.append(f"{path.stem}: {m}"))
+        unit = Unit(game, start_facts=start_facts)
     else:
         unit = Unit(game, meta["blueprint"])
     careers = career_guids(game, [c.strip() for c in meta["careers"].split(">")], unit)
@@ -305,8 +306,12 @@ def compile_build(game, path, problems):
         about["psyker"] = meta["psyker"] == "yes"
         assert about["range"] in ("melee", "ranged") and about["level"] in ("beginner", "standard", "advanced") \
             and set(about["roles"]) <= {"damage", "tank", "leader"}, f"{path.name}: bad tags {about}"
+        # DLC rewards the homeworld, origin and their sub-choices need (the Arbitrator origin is DLC 2's): the mod
+        # hides the build when one is not active, as the game hides the option itself.
+        dlc = sorted({ref(c["m_DlcReward"]) for f in start_facts for c in game.bp[f].get("Components", [])
+                      if typ(c) == "DlcCondition" and not c.get("m_HideInstead")})
         blueprints, extra = [], {"player": player, "background": meta.get("background", ""), "chargen": chargen,
-                                 "about": about}
+                                 "about": about, "dlc": dlc}
     else:
         # The game has extra unit blueprints per companion for its "start from chapter X" option.
         folder = game.path[meta["blueprint"]].rsplit("/", 1)[0] + "/"
