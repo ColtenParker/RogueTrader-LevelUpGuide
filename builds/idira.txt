@@ -1,0 +1,58 @@
+companion: Idira
+blueprint: 948abdeffc744794589d6b3f59a1cd0f
+author: Revan619
+video: Idira Tlass - Primaris-rogue Witch
+videoId: zrssgpE51xI
+date: patch 1.7 (DLC 4)
+careers: Operative > Overseer > Exemplar
+note: Warp buffer appears to be fixed and even more importantly appears to channel allied perils. This makes this build a fantastic support companion for Stella in the main party. Many psyker items were nerfed to be main turn only so keep that in mind
+4: Tide of Excellence
+5: PER ; Second Sight
+6: Uncanny Sight ; WIL
+7: Pyromancy ; Medicae
+8: Pain Channelling ; Backdraft
+9: U3 ; Awareness ~Or Lore (Warp)
+10: Lore (Xenos) ; WIL
+11: Ballistics Calculation ; Lore (Xenos)
+12: Biomancy ; Psyker Minoris
+13: Fresh Target ; INT
+14: INT ; Fire Within
+15: U2
+16: Psyber-Raven Proficiency
+17: Strategic Adaptation
+18: Warp Buffer
+19: Overcharge
+20: WIL
+21: Psyker Majoris ; WIL
+22: Enfeeble ; Awareness ~Or Lore (Warp)
+23: Psy-Resonator
+24: PER ; Melting Armour
+25: Fatebringer
+26: PER ; Awareness ~Or Lore (Warp)
+27: U2
+28: Rite of Calibration ; Thriving in Peril
+29: INT ; Lore (Xenos)
+30: Warp Speed
+31: Castigating Echoes ; Psyker Terminus
+32: INT ; Lore (Xenos)
+33: Warp Saturation
+34: Adrenaline Surge
+35: U1
+36: Degraded Defence ; Continuous Analysis
+37: Awareness ~Or Lore (Warp) ; Enhanced Augmetics
+38: WIL ; Aftershock
+39: Sensory Deprivation ; Awareness ~Or Lore (Warp)
+40: Peak Condition ; Psyker Extremis
+41: WIL ; Comprehensive Analysis
+42: Psychic Assault ; INT
+43: Sacrificial Penance ; Heavy Armour Proficiency
+44: Lore (Xenos) ; Malign Influence
+46: Weak Body, Weak Soul ; Lore (Xenos)
+47: Instant Exposure ; Medicae ~Or Lore (Warp)
+48: Weak Hearts ; INT
+49: PER ; Medicae ~Or Lore (Warp)
+50: Extermination ; Warp Minds
+51: Brother-In-Arms ; Medicae
+52: Passive Learning ; Mind Siege
+53: Metabolic Overcharge ; PER
+54: Combat Meditation ; Combat Insight

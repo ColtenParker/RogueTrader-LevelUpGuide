@@ -1,0 +1,41 @@
+companion: Ulfar
+blueprint: daaf3d6bae644af8a9128ea09044bb99
+author: Revan619
+video: Ulfar Thunderlung - Grey Hunter (Typhoon Bolter)
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Arch-Militant > Exemplar
+note: The developers nerfed Ulfars Flamer and Heavy gun setup for some reason and obsessively only give him melee gear. He is unfortunately a weaker Abelard / Argenta but with support can still 1 turn many encounters. Recent nerfs to other setups help him standout more
+21: Always Ready ; BS
+22: Reckless Rush ; Bolt Weapon Expert
+23: Athletics ; Broad expertise
+24: TGH ; Brutal Hunter
+25: Dependable
+26: Athletics ; AGI
+27: U4
+28: Demolition ; Adaptability
+29: AGI ; Combat Master
+30: Wildfire
+31: Flashfire
+32: PER ; Demolition
+33: Critical Versatility ; PER
+34: TGH ; Grenadier
+35: U2
+36: Peak Condition ; Swift Slaughter
+37: Athletics ; Armsmaster
+38: BS ; Swift Movements
+39: Entrench ; Athletics
+40: Destroyer ; Distract
+41: BS ; Muzzle Velocity
+42: Devastating Attack ; AGI
+43: Breaking Attack ; Power Weapon Expert
+44: Demolition ; Degraded Defence
+46: Point-Blank ; Demolition
+47: Enough Bullets for Everyone ; Awareness
+48: Preferred Targets ; AGI
+49: PER ; Awareness
+50: Extermination ; Integrity
+51: Exploit Weakness ; Awareness
+52: Contempt for the Weak ; Trusty Weapons ~Or CT BS
+53: Dash ; PER
+54: Deadly Aim ; Dismantle

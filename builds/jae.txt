@@ -1,0 +1,44 @@
+companion: Jae
+blueprint: 768a816a8b734882af399f8258ffcada
+video: Updated Jae Dual Pistols Eaglemancer Build
+videoId: 16k2wE4zDF0
+date: 2026-07-21
+careers: Officer > Overseer > Exemplar
+16: Cyber-Eagle Proficiency
+17: Blinding Strike
+18: Tenacious Talons
+19: Overcharge
+20: FEL
+21: Sharpened Talons ; FEL
+22: Strategic Adaptation ; Lore (Imperium) ~Or Persuasion if nobody else covers it
+23: Deadly Accuracy
+24: BS ; Overclocking Module
+25: Emergency Protocol
+26: BS ; Lore (Imperium) ~Or Persuasion
+27: U2 ~Does not matter, you will use the Officer heroic act
+28: Wind Currents ; Calculated Resolve
+29: PER ; Persuasion ~Or anything else, including Coercion
+30: Consolidation
+31: Promise of Death ; Base Skill: Lore (Imperium)
+32: PER ; Persuasion ~Or Coercion
+33: Enhanced Augmetics
+34: Advanced Skill: Lore (Imperium)
+35: U3
+36: Flagbearer ~Or Deathdealer first for pure offence ; Decisive Response
+37: Lore (Imperium) ~Or Persuasion ; Rite of Calibration
+38: FEL ; Motive-Force Overload
+39: Air of Authority ~Anything works here ; Lore (Imperium)
+40: Deathdealer ; Ready to Serve
+41: FEL ; Seize the Initiative
+42: Strafe ~Anything works here ; BS
+43: Swift Shadow ; Residual Power
+44: Persuasion ~Or Coercion ; Critical Velocity
+46: No Respite ; Persuasion
+47: Physical Encouragement ; Persuasion
+48: Stronger Together ; BS
+49: PER ; Persuasion
+50: Tipping Point ; Focus!
+51: Suppression Factor ; Coercion
+52: Steel Resolve ; CT PER ~Anything works here
+53: Live Bait ; PER
+54: Pinpoint Accuracy ~Can be taken earlier ; Dependable Ally

@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <AssemblyName>LevelUpGuide</AssemblyName>
+    <RootNamespace>LevelUpGuide</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GamePath Condition="'$(GamePath)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Warhammer 40,000 Rogue Trader</GamePath>
+    <ManagedPath>$(GamePath)\WH40KRT_Data\Managed</ManagedPath>
+    <ModsPath>$(LOCALAPPDATA)Low\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager</ModsPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <GameDll Include="UnityEngine;UnityEngine.CoreModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule" />
+    <GameDll Include="Unity.TextMeshPro;Code;RogueTrader.GameCore;StateHasher;Newtonsoft.Json" />
+    <GameDll Include="Owlcat.Runtime.Core;Owlcat.Runtime.UI;Owlcat.Runtime.UniRx;UniRx" />
+    <GameDll Include="Kingmaker.Enums;Kingmaker.UnitLogic.Enums;Kingmaker.EntitySystem.Stats.Base;Kingmaker.PubSubSystem.Core.Interfaces;Utility.DotNetExtensions" />
+    <Reference Include="@(GameDll)">
+      <HintPath>$(ManagedPath)\%(Identity).dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityModManager">
+      <HintPath>$(ModsPath)\UnityModManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <PackageReference Include="Lib.Harmony" Version="2.2.2" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Info.json" CopyToOutputDirectory="Always" />
+    <None Include="Data\builds.json" Link="builds.json" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+
+  <!-- dotnet build -c Release -p:Install=true  also copies the mod into the game's mod folder -->
+  <Target Name="InstallMod" AfterTargets="Build" Condition="'$(Install)' == 'true'">
+    <Copy SourceFiles="$(OutDir)LevelUpGuide.dll;$(OutDir)Info.json;$(OutDir)builds.json" DestinationFolder="$(ModsPath)\LevelUpGuide" />
+  </Target>
+
+</Project>

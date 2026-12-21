@@ -1,0 +1,336 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Kingmaker.EntitySystem.Entities;
+using Kingmaker.UI.MVVM.View.ServiceWindows.CharacterInfo.Sections.Careers.Common;
+using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers;
+using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers.CareerPath;
+using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers.RankEntry;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace LevelUpGuide
+{
+    /// <summary>Small movable window on the level up screen: the current pick, its note, and what comes next.</summary>
+    public sealed class Panel : MonoBehaviour
+    {
+        private const float Width = 400f;
+        private const int WindowId = 0x4C5547; // "LUG"
+
+        private static Panel s_Instance;
+
+        /// <summary>The level up window that was opened last. Unity makes it compare equal to null once destroyed.</summary>
+        public static UnitProgressionCommonView Window;
+
+        private bool m_ShowAll;
+        private bool m_Dragging;
+        private Vector2 m_Scroll;
+        private string m_ScrolledFor;
+        private RectTransform m_ClickBlocker;
+        private int m_DrawnFrame;
+        private float m_Height;
+        private GUIStyle m_Box, m_Title, m_Pick, m_Text, m_Dim, m_Button;
+
+        public static void Create()
+        {
+            if (s_Instance != null)
+                return;
+            var host = new GameObject("LevelUpGuidePanel");
+            DontDestroyOnLoad(host);
+            s_Instance = host.AddComponent<Panel>();
+            s_Instance.m_ClickBlocker = MakeClickBlocker(host.transform);
+        }
+
+        /// <summary>
+        /// The panel is drawn outside the game's UI, so clicks on it would also reach the talents underneath.
+        /// An invisible image of the same size catches them.
+        /// </summary>
+        private static RectTransform MakeClickBlocker(Transform parent)
+        {
+            var canvasObject = new GameObject("ClickBlocker", typeof(Canvas), typeof(GraphicRaycaster));
+            canvasObject.transform.SetParent(parent, false);
+            var canvas = canvasObject.GetComponent<Canvas>();
+            canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+            canvas.sortingOrder = 32000;
+            var image = new GameObject("Area", typeof(Image)).GetComponent<Image>();
+            image.transform.SetParent(canvasObject.transform, false);
+            image.color = Color.clear;
+            RectTransform area = image.rectTransform;
+            area.anchorMin = area.anchorMax = area.pivot = new Vector2(0f, 1f);
+            area.gameObject.SetActive(false);
+            return area;
+        }
+
+        private void Update()
+        {
+            bool visible = Time.frameCount - m_DrawnFrame <= 1;
+            if (m_ClickBlocker != null && m_ClickBlocker.gameObject.activeSelf != visible)
+                m_ClickBlocker.gameObject.SetActive(visible);
+            try { AutoSelect.Tick(); }
+            catch (Exception e) { Main.Report("auto select", e); }
+        }
+
+        /// <summary>The level up window on screen, or null. Character creation does not count.</summary>
+        public static UnitProgressionVM OpenLevelUp() =>
+            Window != null && Window.isActiveAndEnabled && Window.GetViewModel() is UnitProgressionVM vm && !vm.IsCharGen
+                ? vm
+                : null;
+
+        public static void Remove()
+        {
+            if (s_Instance != null)
+                Destroy(s_Instance.gameObject);
+            s_Instance = null;
+        }
+
+        private void OnGUI()
+        {
+            if (!Main.Enabled || !Main.Settings.ShowPanel)
+                return;
+            try
+            {
+                UnitProgressionVM vm = OpenLevelUp();
+                if (vm == null)
+                    return;
+                BaseUnitEntity unit = vm.Unit.Value;
+                Build build = Advisor.BuildFor(unit);
+                if (build != null)
+                    DrawWindow(vm, unit, build);
+            }
+            catch (ExitGUIException) { throw; }
+            catch (Exception e) { Main.Report("panel", e); }
+        }
+
+        private void DrawWindow(UnitProgressionVM vm, BaseUnitEntity unit, Build build)
+        {
+            MakeStyles();
+            Settings settings = Main.Settings;
+            float scale = Mathf.Max(0.3f, Screen.height / 1080f * settings.PanelScale);
+            Matrix4x4 before = GUI.matrix;
+            GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale, scale, 1f));
+            try
+            {
+                float width = settings.PanelCollapsed ? 150f : Width;
+                float screenWidth = Screen.width / scale, screenHeight = Screen.height / scale;
+                var rect = new Rect(
+                    Mathf.Clamp(settings.PanelX, 0f, Mathf.Max(0f, screenWidth - width)),
+                    Mathf.Clamp(settings.PanelY, 0f, Mathf.Max(0f, screenHeight - 60f)),
+                    width, 0f);
+                Rect moved = GUILayout.Window(WindowId, rect, id => DrawContent(vm, unit, build, screenHeight),
+                    GUIContent.none, m_Box, GUILayout.Width(width));
+                if (moved.x != rect.x || moved.y != rect.y)
+                {
+                    settings.PanelX = moved.x;
+                    settings.PanelY = moved.y;
+                    m_Dragging = true;
+                }
+                if (Event.current.type == EventType.Repaint && m_ClickBlocker != null)
+                {
+                    m_DrawnFrame = Time.frameCount;
+                    m_ClickBlocker.anchoredPosition = new Vector2(moved.x, -moved.y) * scale;
+                    m_ClickBlocker.sizeDelta = new Vector2(width, m_Height) * scale;
+                }
+                if (m_Dragging && Event.current.rawType == EventType.MouseUp)
+                {
+                    m_Dragging = false;
+                    Main.SaveSettings();
+                }
+            }
+            finally { GUI.matrix = before; }
+        }
+
+        private void DrawContent(UnitProgressionVM vm, BaseUnitEntity unit, Build build, float screenHeight)
+        {
+            // Unity calls this after OnGUI returned, so it needs its own guard.
+            try
+            {
+                Settings settings = Main.Settings;
+                GUILayout.BeginHorizontal();
+                GUILayout.Label(settings.PanelCollapsed ? "Guide" : (string.IsNullOrEmpty(build.Author) ? "" : build.Author + "'s ") + build.Companion, m_Title);
+                GUILayout.FlexibleSpace();
+                if (!settings.PanelCollapsed && GUILayout.Button(m_ShowAll ? "This level" : "Full plan", m_Button))
+                    m_ShowAll = !m_ShowAll;
+                if (GUILayout.Button(settings.PanelCollapsed ? "Show" : "Hide", m_Button))
+                {
+                    settings.PanelCollapsed = !settings.PanelCollapsed;
+                    Main.SaveSettings();
+                }
+                GUILayout.EndHorizontal();
+
+                if (!settings.PanelCollapsed)
+                {
+                    GUILayout.Label(string.Join("  >  ", build.Careers.Select(c => c.Name).ToArray()), m_Dim);
+                    if (m_ShowAll)
+                        DrawPlan(build, unit, screenHeight);
+                    else
+                        DrawCurrent(vm, unit, build);
+                    GUILayout.Label($"Source: {build.VideoTitle} ({build.VideoDate})", m_Dim);
+                    if (!string.IsNullOrEmpty(build.Note))
+                        GUILayout.Label(build.Note, m_Dim);
+                }
+                if (Event.current.type == EventType.Repaint)
+                    m_Height = GUILayoutUtility.GetLastRect().yMax + m_Box.padding.bottom;
+                GUI.DragWindow();
+            }
+            catch (ExitGUIException) { throw; }
+            catch (Exception e) { Main.Report("panel content", e); }
+        }
+
+        private void DrawCurrent(UnitProgressionVM vm, BaseUnitEntity unit, Build build)
+        {
+            CareerPathVM career = vm.CurrentCareer.Value;
+            int level = unit.Progression.CharacterLevel;
+            if (career == null)
+            {
+                Pick nextPick = build.Picks.FirstOrDefault(p => p.Level > level);
+                GUILayout.Label(nextPick == null
+                    ? "The build is complete."
+                    : "Archetype: " + build.Careers.First(c => c.Guid == nextPick.Career).Name, m_Pick);
+                if (nextPick != null)
+                    DrawDlcHint(nextPick.Career);
+                DrawUpcoming(build, level, 3);
+                return;
+            }
+
+            string guid = career.CareerPath.AssetGuid;
+            if (!build.UsesCareer(guid))
+            {
+                GUILayout.Label($"{career.Name} is not part of this build.", m_Text);
+                return;
+            }
+
+            var item = vm.CurrentRankEntryItem.Value;
+            var slot = item as RankEntrySelectionVM;
+            int rank = item?.EntryRank ?? career.CurrentRank.Value + 1;
+            List<Pick> here = build.Picks.Where(p => p.Career == guid && p.Rank == rank).ToList();
+            Suggestion suggestion = Advisor.SuggestFor(slot);
+
+            GUILayout.Label($"{career.Name} rank {rank}" + (here.Count > 0 ? $"  (level {here[0].Level})" : ""), m_Text);
+            if (suggestion != null)
+                DrawSuggestion(suggestion);
+            else if (slot != null)
+                GUILayout.Label("The build has no pick for this slot.", m_Text);
+            foreach (Pick pick in here.Where(p => p != suggestion?.Planned))
+                GUILayout.Label($"{SlotName(pick)}: {Label(pick)}", m_Text);
+            DrawUpcoming(build, here.Count > 0 ? here[0].Level : level, 3);
+        }
+
+        private void DrawSuggestion(Suggestion suggestion)
+        {
+            Pick planned = suggestion.Planned, take = suggestion.Take;
+            if (!suggestion.IsFallback)
+            {
+                GUILayout.Label($"{SlotName(planned)}: {Label(planned)}", m_Pick);
+                DrawNote(planned, false);
+                DrawFiller(planned);
+                return;
+            }
+            string reason = $"The build takes {Advisor.DisplayName(planned)} here, which is not available.";
+            if (take == null)
+            {
+                GUILayout.Label($"{SlotName(planned)}: your choice", m_Pick);
+                GUILayout.Label(reason, m_Dim);
+                DrawNote(planned, true);
+                return;
+            }
+            GUILayout.Label($"{SlotName(planned)}: {Label(take)}", m_Pick);
+            GUILayout.Label(reason + $" This one is from level {take.Level}.", m_Dim);
+            DrawNote(planned, true);
+            DrawNote(take, true);
+            DrawFiller(take);
+        }
+
+        private void DrawNote(Pick pick, bool withName)
+        {
+            if (!string.IsNullOrEmpty(pick.Note))
+                GUILayout.Label((withName ? Advisor.DisplayName(pick) + ": " : "") + pick.Note, m_Text);
+        }
+
+        private void DrawFiller(Pick pick)
+        {
+            if (pick.Filler)
+                GUILayout.Label(FillerText, m_Dim);
+        }
+
+        private const string FillerText = "* not from the video, filled in by this mod";
+
+        private static string Label(Pick pick) => Advisor.DisplayName(pick) + (pick.Filler ? "*" : "");
+
+        private void DrawDlcHint(string career)
+        {
+            if (Advisor.NeedsMissingDlc(career))
+                GUILayout.Label("This archetype needs a DLC that is not active, so this build cannot be followed from here.", m_Text);
+        }
+
+        private void DrawUpcoming(Build build, int afterLevel, int levels)
+        {
+            var next = build.Picks.Where(p => p.Level > afterLevel).GroupBy(p => p.Level).Take(levels).ToList();
+            if (next.Count == 0)
+                return;
+            GUILayout.Label("Next", m_Dim);
+            foreach (var group in next)
+                GUILayout.Label($"{group.Key}: " + string.Join(", ", group.Select(Label).ToArray()), m_Dim);
+        }
+
+        private void DrawPlan(Build build, BaseUnitEntity unit, float screenHeight)
+        {
+            int level = unit.Progression.CharacterLevel;
+            if (m_ScrolledFor != build.Companion)
+            {
+                m_ScrolledFor = build.Companion;
+                m_Scroll = Vector2.zero;
+            }
+            m_Scroll = GUILayout.BeginScrollView(m_Scroll, GUILayout.Height(Mathf.Min(560f, screenHeight * 0.55f)));
+            string career = null;
+            foreach (var group in build.Picks.GroupBy(p => p.Level))
+            {
+                if (group.First().Career != career)
+                {
+                    career = group.First().Career;
+                    GUILayout.Label(build.Careers.First(c => c.Guid == career).Name, m_Title);
+                }
+                string names = string.Join(", ", group.Select(Label).ToArray());
+                GUILayout.Label($"{group.Key}: {names}", group.Key <= level ? m_Dim : m_Text);
+                foreach (Pick pick in group.Where(p => !string.IsNullOrEmpty(p.Note)))
+                    GUILayout.Label($"      {Advisor.DisplayName(pick)}: {pick.Note}", m_Dim);
+            }
+            GUILayout.EndScrollView();
+            if (build.Picks.Any(p => p.Filler))
+                GUILayout.Label(FillerText, m_Dim);
+        }
+
+        private static string SlotName(Pick pick)
+        {
+            switch (pick.Group)
+            {
+                case "Attribute": return "Characteristic";
+                case "Skill": return "Skill";
+                case "UltimateUpgradeAbility": return "Heroic act upgrade";
+                case "AscensionTalent": return "Exemplar talent";
+                case "CommonTalent": return "Common talent";
+                default: return pick.Group.EndsWith("Ability", StringComparison.Ordinal) ? "Ability" : "Talent";
+            }
+        }
+
+        private void MakeStyles()
+        {
+            if (m_Box != null && m_Box.normal.background != null)
+                return;
+            var background = new Texture2D(1, 1, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            background.SetPixel(0, 0, new Color(0.06f, 0.07f, 0.06f, 0.94f));
+            background.Apply();
+
+            m_Box = new GUIStyle { padding = new RectOffset(12, 12, 8, 10) };
+            m_Box.normal.background = background;
+            m_Text = new GUIStyle(GUI.skin.label) { fontSize = 15, wordWrap = true, margin = new RectOffset(0, 0, 2, 2) };
+            m_Text.normal.textColor = new Color(0.88f, 0.88f, 0.82f);
+            m_Dim = new GUIStyle(m_Text) { fontSize = 13 };
+            m_Dim.normal.textColor = new Color(0.64f, 0.66f, 0.6f);
+            m_Title = new GUIStyle(m_Text) { fontSize = 16, fontStyle = FontStyle.Bold };
+            m_Title.normal.textColor = new Color(0.55f, 0.85f, 0.5f);
+            m_Pick = new GUIStyle(m_Text) { fontSize = 19, fontStyle = FontStyle.Bold };
+            m_Pick.normal.textColor = new Color(0.97f, 0.8f, 0.35f);
+            m_Button = new GUIStyle(GUI.skin.button) { fontSize = 13 };
+        }
+    }
+}

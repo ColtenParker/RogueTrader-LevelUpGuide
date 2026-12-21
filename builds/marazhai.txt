@@ -1,0 +1,32 @@
+companion: Marazhai
+blueprint: d2b74abcac1d497992e4cacd2fae1467
+author: Revan619
+video: Dracon Marazhai - Kabalite Assassin
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Warrior > Assassin > Exemplar
+note: Fiend of Vheabos VI adds a death aura effect with the aim of this build being to stack willpower checks for malign influence. Get the daggers to do so and evaporate everything.
+30: Killing Edge
+31: Finesse ; Imminent Demise
+32: Medicae
+33: Killing Spree ; PER
+34: Emboldened by Bloodshed
+35: U3
+36: Malign influence ; Shearing Strikes
+37: Athletics ; Perfect Opening
+38: WS ; Prey on the Weak
+39: Taunting Scream ; Lore (Xenos)
+40: Lethal Threat ; Morbid Pirouette
+41: WS ; Open Engagement
+42: Elusive Shadow ; AGI
+43: Disarray ; Aeldari Weapon Proficiency
+44: Athletics ; Degraded Defence
+46: Ramming Speed ; Demolition
+47: Impetus ; Demolition
+48: Seize the Advantage ; AGI
+49: PER ; Demolition
+50: Destroyer ; Crowd Kill
+51: Bringer of Doom ; Demolition
+52: Esquive ; Mantle of Agony
+53: Sworn Enemy ; PER
+54: Peak Condition ; Trueborn Superiority

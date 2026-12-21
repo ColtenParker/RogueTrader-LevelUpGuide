@@ -1,0 +1,44 @@
+companion: Eogunn
+blueprint: 2e5e746cc6d043ab8d395c67d07ac56b
+author: Revan619
+video: Eogunn Februs - Grand Manipulus
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Officer > Grand Strategist > Exemplar
+note: Post release charge distribution nerf, this seems to be the best Eogunn as aoe buffing is not as obscenely strong. Good alternative to cassia build but remember to change pasqal's skills around to not take logic if using both
+17: Charge Distribution
+18: Improvised Strategy
+20: INT
+21: Conduction ; INT
+22: Combat Locus Stratagem
+23: Logic ~Or Coercion ; Blurred Locus
+24: FEL ; Liturgy of Insulation
+25: Galvanic Reaction
+26: FEL ; Logic ~Or Coercion
+27: U4
+28: Fire at Will ; FEL
+29: BS ; Persuasion ~Or Tech-Use
+30: Defend the divine work
+31: The Machine God's Protection ; Residual Charge
+32: Persuasion ~Or Tech-Use ; BS
+33: TGH ; Overclocking Module
+34: Staggering Jolt
+35: U3
+36: Firebrand ; Personal Oversight
+37: Logic ~Or Coercion ; Reserve Optimisation
+38: BS ; Echopulse
+39: Move, Move, Move! ; Logic ~Or Coercion
+40: Eager Subordinates ; Lost Energy
+41: BS ; Seize the Initiative
+42: Galvanic Gate Mechadendrite ; INT
+43: High Voltage ; Motive-Force Overload
+44: Persuasion ~Or Tech-Use ; Eager for Battle
+46: Leader's Assault ; Persuasion ~Or Tech-Use
+47: No Respite ; Lore (Xenos) ~Or Tech-Use
+48: Critical Zone ; INT
+49: FEL ; Lore (Xenos) ~Or Tech-Use
+50: Deathdealer ~Or Attention! ; Steady!
+51: Personal Zone ; Lore (Xenos) ~Or Tech-Use
+52: Be Vigilant! ; Residual Power
+53: Repair Mechadendrite ; FEL
+54: Degraded Defence ; Trajectory Calculation

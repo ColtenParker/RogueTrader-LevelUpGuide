@@ -1,0 +1,55 @@
+companion: Kibellah
+blueprint: 88d4190122cd4b6c9c91d7fef4066651
+author: Revan619
+video: Kibellah - Death Cult Executioner
+videoId: tZfZmyXd6_A
+date: patch 1.7 (DLC 4)
+careers: Bladedancer > Executioner > Exemplar
+note: Incredibly boosted with augments that power her up when having traumas and applying toxin on hit before you have access to drukhari weapons. You will want dogmatic 2 for all executioner builds
+5: Duelling Mastery ; WS
+6: Blood Oath ; Medicae
+7: WS ; Blood Rush
+8: Awareness ; Crimson Tide
+9: U2
+10: Facing the End ; AGI
+11: Acrobatic Artistry ; Dance Partners
+12: AGI ; Awareness
+13: CT PER ; Demolition
+14: PER ; Rising Tempo
+15: U3
+17: Pain Resonance
+18: Anatomy Expert
+20: WS
+21: WS ; Sower of Distress
+22: Reckless Abandon
+23: Does It Hurt? ; Lore (Xenos)
+24: AGI ; Drukhari Weapon Proficiency
+25: Master of Torture
+26: AGI ; Medicae
+27: U3
+28: Invigorating Screams ~Or Perfect Anatomy
+29: PER ; Medicae
+30: Exsanguination ; Finesse
+31: Fragile Playthings
+32: PER ; Demolition
+33: Racking Weakness
+34: PER ; Open the Veins
+35: U4
+36: Peak Condition ; Duellist
+37: Medicae ; All-Encompassing Agony
+38: WS ; Wounds Streaming Blood ~Or Power Armour Proficiency
+39: Captive Audience ; Medicae
+40: Destroyer ; Deep Laceration
+41: WS ; Grand Performance
+42: Terrifying Strike ; AGI
+43: Unbearable Presence ; Base Skill: Medicae
+44: Awareness ; Degraded Defence
+46: Sweeping Motions ; Awareness
+47: Guillotine ; Awareness
+48: Sickening Pain ; AGI
+49: PER ; Awareness
+50: Extermination ; Race Against Death
+51: Jinx ; Demolition
+52: Bloody Mess ; Advanced Skill: Medicae
+53: Gift of Torment ; PER
+54: Cataclysm ~Or Eager for Battle ; Blade in His Hand

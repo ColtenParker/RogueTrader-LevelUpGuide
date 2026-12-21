@@ -1,0 +1,104 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using HarmonyLib;
+using LevelUpGuide;
+
+internal static class Program
+{
+    private static int s_Failed;
+
+    private static void Check(string what, bool ok)
+    {
+        if (!ok) s_Failed++;
+        Console.WriteLine((ok ? "ok    " : "FAIL  ") + what);
+    }
+
+    // UnsafeLoadFrom: UnityModManager.dll carries the "downloaded file" flag, which .NET would otherwise refuse.
+    // args: <folder with the built mod> <game Managed folder> <UnityModManager folder>
+    private static int Main(string[] args)
+    {
+        AppDomain.CurrentDomain.AssemblyResolve += (_, e) =>
+        {
+            string file = new AssemblyName(e.Name).Name + ".dll";
+            string path = args.Select(a => Path.Combine(a, file)).FirstOrDefault(File.Exists);
+            return path == null ? null : Assembly.UnsafeLoadFrom(path);
+        };
+        Logic(File.ReadAllText(Path.Combine(args[0], "builds.json")));
+        Hooks(Path.Combine(args[0], "LevelUpGuide.dll"));
+        Console.WriteLine(s_Failed == 0 ? "All passed." : s_Failed + " failed.");
+        return s_Failed == 0 ? 0 : 1;
+    }
+
+    private static void Logic(string json)
+    {
+        GuideData guide = GuideData.Parse(json);
+        Check("14 companions", guide.Builds.Count == 14);
+        Check("every build names its author", guide.Builds.All(b => !string.IsNullOrEmpty(b.Author)));
+        foreach (Build b in guide.Builds)
+        {
+            Check($"{b.Companion}: one pick per slot",
+                b.Picks.GroupBy(p => (p.Career, p.Rank, p.Group)).All(g => g.Count() == 1));
+            Check($"{b.Companion}: picks from join level to 54",
+                b.Picks.Min(p => p.Level) > b.JoinLevel && b.Picks.Max(p => p.Level) == 54);
+            Check($"{b.Companion}: level matches archetype and rank", b.Picks.All(p =>
+                p.Level == p.Rank + new[] { 0, 15, 35 }[b.Careers.FindIndex(c => c.Guid == p.Career)]));
+        }
+
+        Build abelard = guide.ForBlueprint("51604d37ac0e499da70e2c4a4f086066");
+        Check("finds Abelard by blueprint", abelard?.Companion == "Abelard");
+        Check("unknown unit has no build", guide.ForBlueprint("nope") == null && guide.ForBlueprint(null) == null);
+        string warrior = abelard.Careers[0].Guid;
+        Check("planned pick", abelard.Suggest(warrior, 4, "Talent", _ => true).Take.Name == "Thick Skin");
+        Check("no slot, no advice", abelard.Suggest(warrior, 3, "Talent", _ => true) == null);
+        Check("other archetype, no advice", abelard.Suggest("other", 4, "Talent", _ => true) == null);
+
+        // Player took Clenched Teeth at 4 instead: at 5 the missed Thick Skin is offered.
+        Suggestion s = abelard.Suggest(warrior, 5, "Talent", p => p.Name != "Clenched Teeth");
+        Check("missed talent is offered first", s.IsFallback && s.Take.Name == "Thick Skin");
+        // Nothing missed, planned one impossible: the next one is pulled forward.
+        s = abelard.Suggest(warrior, 5, "Talent", p => p.Level > 5);
+        Check("next talent is pulled forward", s.IsFallback && s.Take.Level > 5);
+        s = abelard.Suggest(warrior, 5, "Talent", _ => false);
+        Check("nothing fits", s.IsFallback && s.Take == null && s.Planned.Name == "Clenched Teeth");
+        // Weapon Skill already maxed: look ahead rather than repeat an earlier characteristic.
+        Pick planned = abelard.Find(warrior, 7, "Attribute");
+        s = abelard.Suggest(warrior, 7, "Attribute", p => p.Feature != planned.Feature);
+        Check("characteristic looks ahead", s.Take.Rank > 7);
+    }
+
+    private static void Hooks(string dll)
+    {
+        Assembly mod = Assembly.LoadFrom(dll);
+        var harmony = new Harmony("test");
+        Type[] types;
+        try { types = mod.GetTypes(); }
+        catch (ReflectionTypeLoadException e)
+        {
+            foreach (string m in e.LoaderExceptions.Select(x => x.Message).Distinct()) Check(m, false);
+            types = e.Types.Where(t => t != null).ToArray();
+        }
+        var patches = types.Where(t => t.GetCustomAttributes<HarmonyPatch>().Any()).ToList();
+        Check("found the patch classes", patches.Count == 6);
+        foreach (Type patch in patches)
+        {
+            try
+            {
+                RuntimeHelpers.RunClassConstructor(patch.TypeHandle); // resolves the private fields they use
+                List<MethodInfo> done = harmony.CreateClassProcessor(patch).Patch();
+                Check($"{patch.Name} applies", done != null && done.Count == 1);
+            }
+            catch (Exception e) { Check($"{patch.Name}: {e.GetBaseException().Message}", false); }
+        }
+        try
+        {
+            RuntimeHelpers.RunClassConstructor(mod.GetType("LevelUpGuide.Advisor").TypeHandle);
+            RuntimeHelpers.RunClassConstructor(mod.GetType("LevelUpGuide.AutoSelect").TypeHandle);
+            Check("private fields of the level up slots exist", true);
+        }
+        catch (Exception e) { Check("private fields: " + e.GetBaseException().Message, false); }
+    }
+}

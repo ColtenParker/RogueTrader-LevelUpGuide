@@ -1,0 +1,55 @@
+companion: Heinrix
+blueprint: 70e4973d9cef400da93e0b5672dcd014
+author: Revan619
+video: Heinrix van Calox - Inquisition Interrogator
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Warrior > Executioner > Exemplar
+note: Heinrix's strongest build which takes advantage of using force swords with break through and a psyker staff secondary until you can change that secondary to a rock saw for big attacks. Rocks saws prefer invigorating resolve and malpian shroud
+5: Desolation ; WS
+6: Break Through ; Medicae
+7: WS ; Psyker Minoris
+8: Medicae ; Shearing Strikes
+9: U2
+10: Open Engagement ; STR
+11: Pyromancy ; Heavy Armour Proficiency ~Or Power Armour Proficiency
+12: AGI ; Lore (Xenos) ~Or Athletics
+13: Body of Flames ; Lore (Xenos) ~Or Athletics
+14: AGI ; Psyker Majoris
+15: U4
+17: Orchestrate Flames
+18: Anatomy Expert
+20: WS
+21: WS ; Biophysical Distortion
+22: Inflame
+23: Sower of Distress ; Medicae
+24: AGI ; CT PER
+25: Sparks of the Greater Flame
+26: AGI ; Medicae
+27: U3
+28: Master of Torture
+29: WIL ~Or PER ; Lore (Xenos) ~Or Athletics
+30: Firestorm ; Psyker Terminus
+31: Blade of light
+32: PER ; Lore (Xenos) ~Or Athletics
+33: All-Encompassing Agony
+34: PER ; Fire Within
+35: U4
+36: Peak Condition ; Easy Target
+37: Medicae ; Fragile Playthings
+38: WS ; Base Skill: Medicae
+39: Shield of the Emperor ; Medicae
+40: Destroyer ; Racking Weakness
+41: WS ; Hymns of Hatred
+42: Hammer of the Emperor ; AGI
+43: Psyker Extremis ; Advanced Skill: Medicae
+44: Lore (Xenos) ~Or Athletics ; Degraded Defence
+46: Edge of Dawn ; Lore (Xenos) ~Or Athletics
+47: Crowd Kill ~Or Sacred Rituals ; Athletics ~Lore (Xenos) is maxed by now
+48: Relentless Blaze ; AGI
+49: WIL ; Athletics ~Lore (Xenos) is maxed by now
+50: Extermination ; Psalms of Heroes
+51: Melting Armour ; Athletics ~Lore (Xenos) is maxed by now
+52: Impetus ~Or Vivisection ; Deterioration
+53: Molten Beam ; WIL
+54: Combat Meditation ~Or Eager for battle ; Eternal Glory

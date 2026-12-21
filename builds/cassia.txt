@@ -1,0 +1,55 @@
+companion: Cassia
+blueprint: df918c2d635446e8ba6cba0123d2cb6e
+author: Revan619
+video: Cassia Orsellio - Novator (Alpha strike supreme)
+videoId: HrKPn_puhpg
+date: patch 1.7 (DLC 4)
+careers: Officer > Grand Strategist > Exemplar
+note: Strongest alpha strike buffer in the game - has variants for using zealot as you dont need point of curiosity with one
+5: WIL ; Mastery of Time
+6: Decisive Response ; FEL
+7: Reveal the light ; Eye of Oblivion
+8: Focus! ; Persuasion
+9: U4
+10: Commerce ~Or Lore (Warp) ; FEL
+11: Strange Vitality ; PER
+12: Zone of Fear ~Or Held in my gaze ; Mind over Matter
+13: Undam The Sea of Souls ; Commerce ~Or Lore (Warp)
+14: PER ; Pass Unscathed
+15: U1
+17: Combat Locus Stratagem
+18: Blurred Locus
+20: WIL
+21: Improvised Strategy ; WIL
+22: Point of Curiosity ~Or Warp Curse Unleashed
+23: Commerce ~Or Lore (Warp) ; Unnatural Allure
+24: PER ; Veil of Protection
+25: Fire at Will
+26: PER ; Commerce ~Or Lore (Warp)
+27: U4
+28: Ebb and Flow ; FEL
+29: FEL ; Persuasion
+30: Mend Reality
+31: Guide of Souls ; Threads and Faults
+32: Persuasion ; INT
+33: INT ; The Course Untravelled
+34: Grenadier
+35: U3
+36: Firebrand ; Seize the Initiative
+37: Persuasion ; Sniping Zone
+38: WIL ; Base Skill: Lore Warp ~Or Tonicity
+39: Air of authority ; Persuasion
+40: Eager Subordinates ; Blood Augury
+41: WIL ; Inspiring speech
+42: Held In My Gaze ~Or Show the Path ; WIL
+43: Critical Zone ; Advanced Skill: Lore Warp ~Or Perilous Ways
+44: Commerce ~Or Lore (Warp) ; Combat Meditation
+46: Personal Oversight ; Commerce ~Or Lore (Warp)
+47: Steel Resolve ; Awareness
+48: Strategic Offensive ; FEL
+49: FEL ; Awareness
+50: Eager for Battle ; Be Vigilant!
+51: Personal Zone ; Lore (Warp)
+52: No Respite ; Open to the warp
+53: Warp Curse Unleashed ~Or Immolate the Soul ; PER
+54: Degraded Defence ; Unblinking Stare

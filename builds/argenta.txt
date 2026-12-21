@@ -1,0 +1,56 @@
+companion: Argenta
+blueprint: ec7f34b2ef6d4624af3e5024f4fc8e6e
+author: Revan619
+video: Sister Argenta - Retributor (Highest Burst Damage build in the game)
+videoId: eZzrLTTM7pg
+date: patch 1.7 (DLC 4)
+careers: Soldier > Arch-Militant > Exemplar
+note: Insanely OP heavy gunner build which will swap from normal bolter / shotgun to heavy gun / heavy flamer around level 21 being fully online by level 24 (recoil gloves are a must) - if using multiple soldiers swap doing my part to grenadier
+4: Muzzle Velocity
+5: BS ; Rapid Reload
+6: BS ; Rapid Fire
+7: AGI ; Litany of Hatred
+8: Unfaltering Fire ; Demolition
+9: U2
+10: Fired Up ; AGI
+11: Concentrated Fire ; Awareness
+12: STR ; Tenets of Retribution
+13: Swift Slaughter ; Doing my part ~Or Grenadier
+14: Heavy Weapon Proficiency ; Awareness
+15: U3
+17: Reckless Rush
+18: Always Ready
+20: BS
+21: Heavy gunner ; BS
+22: Wildfire ; Breaking Point
+23: Demolition ; Flashfire
+24: AGI ; Overpower
+25: All Out
+26: Demolition ; AGI
+27: U4
+28: Awareness ; Adaptability
+29: PER ; Flame Weapon Expert
+30: Devastating Attack
+31: Critical Versatility
+32: PER ; Awareness
+33: Breaking Attack ; PER
+34: PER ; Litany of Purification
+35: U2
+36: Degraded Defence ; Rack and Ruin
+37: Demolition ; Distract
+38: BS ; Motive-Force Overload
+39: Entrench ; Demolition
+40: Deadly Aim ; Dismantle
+41: BS ; Demolition Engineer
+42: Kick ; AGI
+43: Ingenious ; Bolt Weapon Expert
+44: Awareness ; Extermination
+46: Point Blank ; Awareness
+47: Enough Bullets for everyone ; Medicae
+48: Preferred targets ; AGI
+49: PER ; Medicae
+50: Vital Points ; Integrity
+51: Exploit Weakness ; Medicae
+52: Contempt for the weak ; Know No Heresy
+53: Controlled Shot ; PER
+54: Cataclysm ~Or Eager for Battle ; Accustomed to Glory

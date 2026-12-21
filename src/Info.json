@@ -1,0 +1,11 @@
+{
+  "Id": "LevelUpGuide",
+  "DisplayName": "Level Up Guide (cRPG Bro and Revan619 builds)",
+  "Author": "Colten",
+  "Version": "1.2.0",
+  "ManagerVersion": "0.23.0",
+  "GameVersion": "1.0.0",
+  "Requirements": [],
+  "AssemblyName": "LevelUpGuide.dll",
+  "EntryMethod": "LevelUpGuide.Main.Load"
+}

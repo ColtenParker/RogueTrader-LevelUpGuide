@@ -1,0 +1,55 @@
+companion: Pasqal
+blueprint: e1cfcddc1dc447278762a0725753c394
+author: Revan619
+video: Pasqal Haneumann - Dominus (Plasma battery)
+videoId: y6JBd7Yn3GA
+date: patch 1.7 (DLC 4)
+careers: Operative > Bounty Hunter > Exemplar
+note: With the operative buffs, plasma buffs and correct use of overcharge protocols this build is now obscenely powerful. Reload after every plasma rifle shot to abuse overcharge protocols (has a dlc 4 event to double int and halve per which makes great use of monocular of ballistic Calculation)
+5: BS ; Aiming Protocols
+6: Uncanny Sight ; INT
+7: Tactical Knowledge ; Tech-Use
+8: Improved Tactics ; External Power Block
+9: U3 ; Medicae
+10: Logic ~Or Lore (Xenos) ; PER
+11: Tide of Excellence ; Logic ~Or Lore (Xenos)
+12: Perfect Spot ; Plasma Bank
+13: Ballistics Calculation ; PER
+14: INT ; Overcharge Protocols
+15: U2
+17: Claim the Bounty
+18: Hunting Surge
+20: BS ; Safety Training
+21: BS ; Hunter's Ambush
+22: Cull the bold
+23: Heightened Concentration ; Tech-Use
+24: INT ; Scanner Mechadendrite
+25: Savour the kill
+26: Tech-Use ; PER
+27: U2
+28: Expert Finesse ~Or Share the Spoils
+29: Logic ~Or Lore (Xenos) ; PER
+30: Filtering Protocols ; Hot on the trail
+31: Inspiring Trophy
+32: INT ; Logic ~Or Lore (Xenos)
+33: Trail and Shatter
+34: Pinnacle of Weaponry
+35: U3
+36: Deathdealer ; Fresh Target
+37: Tech-Use ; Share the Spoils ~Or Expert Finesse
+38: BS ; Motive-Force Overload
+39: Joint Analysis ; Tech-Use
+40: Extermination ~Or Peak Condition ; Flay the bold
+41: BS ; Continuous Analysis
+42: Piercing Shot ; INT
+43: Pierce and Ruin ; Residual Power ~Or Power Armour Proficiency
+44: Logic ~Or Lore (Xenos) ; Deadly Aim ~Or Extermination
+46: Comprehensive Analysis ; Logic ~Or Lore (Xenos)
+47: Sniper Expertise ; Lore (Xenos) ~Or Logic
+48: Pierce the Armour ; INT
+49: PER ; Lore (Xenos) ~Or Logic
+50: Degraded Defence ; Weak Body, Weak Soul
+51: Exposing Communion ; Lore (Xenos) ~Or Logic
+52: Sharpshooter ; Machine Spirit Scan Protocols
+53: Precise Attack ; PER
+54: Vital Points ; Insightful Precision

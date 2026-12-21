@@ -1,0 +1,44 @@
+companion: Yrliet
+blueprint: 20c5ce9f1e2bcf9448a7a0fd0850f5d2
+author: Revan619
+video: Yrliet Lanaevyss - Outcast Ranger
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Operative > Bounty Hunter > Exemplar
+note: Operative buffs really help Yrliet pump out some damage. Sniper is still the weakest setup in rogue trader but with unique aeldari options Yrliet is far stronger than she has been since the operative/assassin nerf from launch. Overall good place right now
+17: Claim the Bounty
+18: Hunting Surge
+20: BS ; Path of the Outcast
+21: INT ; Heightened Concentration
+22: Cull the Bold
+23: Inspiring Trophy ; Lore (Xenos) ~Or Medicae
+24: BS ; Deadly Accuracy
+25: Hunter's Ambush
+26: Lore (Xenos) ~Or Medicae ; PER
+27: U2
+28: Savour the kill
+29: Awareness ; PER
+30: Drukhari Weapon Proficiency ; Ensnare the Prey
+31: Expert Finesse ~Or Share the Spoils
+32: INT ; Awareness
+33: Flay the Bold
+34: Drukhari Equipment
+35: U3
+36: Deathdealer ; Tide Of Excellence
+37: Awareness ; Withdraw
+38: BS ; Grenadier
+39: Tactical Knowledge ; Awareness
+40: Masterful Precision ; Share the Spoils ~Or Expert Finesse
+41: BS ; Improved Tactics
+42: Hot on the trail ; INT
+43: Trail and Shatter ; Base Skill: Lore Xenos
+44: Lore (Xenos) ~Or Medicae ; Deadly Aim ~Or Degraded Defence
+46: Continuous Analysis ; Lore (Xenos) ~Or Medicae
+47: Comprehensive Analysis ; Medicae ~Lore (Xenos) is maxed by now
+48: Pierce the Armour ; INT
+49: PER ~Or INT ; Medicae ~Lore (Xenos) is maxed by now
+50: Extermination ; Sniper Expertise
+51: Gruesome Kill ; Medicae ~Lore (Xenos) is maxed by now
+52: Weak Body, Weak Soul ; Advanced Skill: Lore Xenos
+53: Joint Analysis ; PER
+54: Vital Points ; Combat Insight

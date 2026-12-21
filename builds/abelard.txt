@@ -1,0 +1,55 @@
+companion: Abelard
+blueprint: 51604d37ac0e499da70e2c4a4f086066
+video: Updated Abelard 1H & Shield Damage/Tank God Build
+videoId: DSighxAc1fo
+date: 2026-07-18
+careers: Warrior > Arch-Militant > Exemplar
+2: Athletics
+4: Thick Skin
+5: Clenched Teeth ; WS
+6: Sworn Enemy ; Athletics
+7: WS ; Get off Me!
+8: Carouse ; Fleet Combat Training
+9: U2
+10: Defensive Stance ; TGH
+11: Reckless Strike ~Over Taunting Scream ; Doing My Part ~Instant Retribution instead if you field several Warriors and Arch-Militants
+12: TGH ; Carouse
+13: Desolation ; Medicae ~Or any skill
+14: STR ; It Will Not Die
+15: U4
+17: Reckless Rush
+18: Always Ready
+20: WS
+21: Awaiting Orders ; WS
+22: Wildfire ; Calculated Resolve
+23: Athletics ; Adaptability
+24: TGH ; Shield Mastery ~Lets you pair a shield set with a two-handed set
+25: Discipline
+26: Athletics ; TGH
+27: U4 ~Does not matter much
+28: Carouse ; Critical Versatility
+29: STR ; Instant Retribution
+30: Kick
+31: Flashfire
+32: STR ; Carouse
+33: Dependable ; STR
+34: AGI ; Power Armour Proficiency ~Optional
+35: U1
+36: Strong Hand ~Or Steel Shell for early Act 3 ; Easy Target
+37: Lore (Imperium) ~Optional, else Athletics and Carouse ; Accustomed to Glory
+38: TGH ~Or Strength ; Motive-Force Overload
+39: Break Through ~Anything works here ; Lore (Imperium) ~Or Athletics
+40: Extermination ; Broad Expertise
+41: TGH ~Or Strength ; Impetus
+42: Devastating Attack ; STR ~Or Toughness
+43: Exploit Weakness ; Residual Power
+44: Lore (Imperium) ~Or any skill ; Peak Condition
+46: Open Engagement ; Lore (Imperium)
+47: Ready to Serve ; Lore (Imperium)
+48: Preferred Targets ; STR
+49: WS ; Lore (Imperium)
+50: Steel Shell ; Stentorian Voice
+51: Focal Point ; Athletics ~Or Carouse
+52: Know No Heresy ; Metal Shell
+53: Taunting Scream ; WS
+54: Tough as Steel ; Stronger Together ~Anything works here

@@ -1,0 +1,55 @@
+companion: Stella
+blueprint: 749a845097f94b0186c2a30db8ce620f
+author: Revan619
+video: Stella the Miraculist - Conduit of the Emperor
+videoId: X-RbQXulIas
+date: patch 1.7 (DLC 4)
+careers: Zealot > Arch-Militant > Exemplar
+note: The 1 turn machine build. It does not matter the level as soon as you get Requiemator this build is obscene.
+5: Twofold Zeal ; WS
+6: Come and Be Judged! ; Athletics
+7: WS ; Inner Strength
+8: Carouse ; Faith over Reason
+9: U3
+10: Enlightened Wrath ; TGH
+11: Focused Throw ~Or Chain Sweep ; Beacon
+12: TGH ; Carouse
+13: Knowledge Strikes True ; Lore (Xenos) ~Or Lore (Warp)
+14: WIL ; Psyker Minoris
+15: U2
+17: Reckless Rush
+18: Always Ready
+20: WS
+21: All Out ; WS
+22: Wildfire ; Psyker Majoris
+23: Athletics ; Flashfire
+24: WIL ; Let His Light Shine Forth
+25: Melee Weapon Specialist
+26: Athletics ; WIL
+27: U4
+28: Lore (Xenos) ~Or Lore (Warp) ; Adaptability
+29: WIL ; Psyker Terminus
+30: Devastating Attack
+31: Critical Versatility
+32: TGH ; Lore (Xenos) ~Or Lore (Warp)
+33: Exploit Weakness ; TGH
+34: STR ; Echo ~Or Heavy, or Power Armour Proficiency
+35: U2
+36: Peak Condition ; Shatter the Unbroken
+37: Lore (Xenos) ; Resonant Halo
+38: WS ; Power Armour Proficiency ~Or Echo
+39: Shockwave ; Lore (Xenos)
+40: Destroyer ; Distract
+41: WS ; Threefold Thunder
+42: Kick ; WIL
+43: Martial Art ; Motive-Force Overload ~Or Psyker Extremis
+44: Lore (Xenos) ; Degraded Defence
+46: None Escape Judgement ~Or Brute Force ; Carouse ~Or Lore (Warp)
+47: Pervasive Echo ; Carouse ~Or Lore (Warp)
+48: Preferred Targets ; WIL
+49: STR ; Athletics
+50: Extermination ; Hunt the Heretic
+51: Contempt for the weak ; Athletics
+52: Focal Point ~Or Breaking Attack ; Psyker Extremis ~Or Motive-Force Overload
+53: Chain Sweep ~Or Focused Throw ; STR
+54: Combat Meditation ; Dismantle

@@ -1,0 +1,40 @@
+companion: Solomorne
+blueprint: a699795d21f74159abb00f9a217fa97d
+video: Solomorne & Glaito Dual 2H Shotguns Houndmaster Build
+videoId: XqJjYXadxC0
+date: 2026-07-05
+careers: Soldier > Overseer > Exemplar
+20: BS
+21: Rite of Calibration ; BS
+22: Bite! ~Or Strategic Adaptation if you favour Solomorne over Glaito ; Demolition
+23: Dual-Weapon Combat
+24: AGI ; Shotgun Mastery
+25: Perimeter Defence
+26: AGI ; Demolition
+27: U2
+28: Ammunition Bags ; Mob Justice
+29: PER ~Or Fellowship for Coercion ; Coercion
+30: Strategic Adaptation ~Or Bite!, whichever you skipped at 22
+31: Enhanced Augmetics ; Calculated Resolve
+32: PER ; Coercion
+33: Chain-Maw
+34: CT BS ~Or Pacification Procedures if you like grenades
+35: U3
+36: Deathdealer ; Unpredictable
+37: Demolition ; Battle Mode: Terror
+38: BS ; Motive-Force Overload
+39: Dash ; Demolition
+40: Extermination ; Suppression Factor
+41: BS ; Rapid Reload ~Can be swapped with Unpredictable at 36
+42: Consolidation ; AGI
+43: Ready to Serve ; Residual Power
+44: Coercion ; Critical Velocity
+46: Integrity ; Coercion
+47: Fired Up ; Awareness ~Or any skill
+48: Stronger Together ; AGI
+49: PER ~Or Fellowship ; Awareness ~Or any skill
+50: Tipping Point ; Swift Slaughter
+51: Binding Purpose ; Awareness ~Or any skill
+52: Dependable Ally ; Know No Heresy
+53: Entrench ~Or Growl! / Run! ; PER
+54: Perfection Under Fire ~Or Out of My Way ; Alacrity
