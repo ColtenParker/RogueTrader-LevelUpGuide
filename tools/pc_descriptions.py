@@ -14,17 +14,20 @@ Check what an ability does with tools/describe.py before naming it here.
 
 DESCRIPTIONS = {
     "arch-cardinal": dict(
-        tagline="A blood-soaked priest who dances through the enemy line with blades.",
-        plays="Bladedancer melee: dash from enemy to enemy, and every hit piles wounds and traumas on them. "
-              "The Executioner side turns that suffering into more damage and fear. Priest litanies "
-              "(Hatred, Purification) buff you before you dive in.",
-        compare="Same archetypes as Revan's Pyromancer, but no psychic powers: your damage comes from blades and "
-                "stacking injuries, not fire, so there is no risk of Perils of the Warp.",
+        tagline="A scarred priest with blades who gets deadlier the more hurt they are.",
+        plays="You fight with traumas on purpose. Bladedancer's Facing the End gives +10 Weapon Skill and Agility per "
+              "trauma you carry, and the Death World's Wounded Beast turns injuries and traumas into more Agility. "
+              "Death Warden, Anatomy Expert and Peak Condition then chain Weapon Skill into Medicae, Medicae into "
+              "maximum wounds and wounds into Strength. In a fight, leap from enemy to enemy with Death Waltz and "
+              "Blood Oath; Reckless Abandon boosts your melee damage, and priest litanies buff you before you dive in.",
+        compare="Same archetypes and trauma talents as Revan's Pyromancer, but no psychic powers: your damage comes "
+                "from blades, not fire, so there is no risk of Perils of the Warp.",
         range="melee", roles="damage", psyker="no", level="standard"),
     "revans-pyromancer": dict(
         tagline="A fire witch who fights up close and sets everything around you ablaze.",
         plays="Bladedancer melee with Pyromancy: your fire powers set enemies burning, Inflame and Firestorm punish "
-              "everything that already burns, and blade attacks and Executioner talents finish the injured. Built to "
+              "everything that already burns, and blade attacks and Executioner talents finish the injured. Like "
+              "Arch-Cardinal it also gets stronger from its own traumas (Facing the End, Wounded Beast). Built to "
               "carry fights on its own.",
         compare="Same archetypes as Arch-Cardinal, but you are a Sanctioned Psyker: most damage is fire, and psychic "
                 "powers can trigger Perils of the Warp. Revan619 notes Owlcat has nerfed it several times.",
@@ -136,7 +139,7 @@ SHEET_PLAIN = {
         stats="Weapon Skill +2, Agility +2, Perception +2. Peak Condition (Strength from your maximum wounds) and "
               "Anatomy Expert (maximum wounds from Medicae) do not update on their own as your Medicae and wounds "
               "grow; Revan619 takes Power Armour Proficiency at level 38 because of this.",
-        note="A priest build that piles traumas (lasting injuries) on enemies."),
+        note="A priest build that stacks traumas on yourself on purpose, to power the Bladedancer's Facing the End."),
     "argenta-at-home": dict(
         stats="Ballistic Skill +2, Agility +2, Perception +1, Willpower +1.",
         note="The name is a joke (it fights like Sister Argenta), but Revan619 rates it an extremely strong heavy "
