@@ -15,6 +15,13 @@ triumph: Apex of Brilliance
 darkest: Grim Portents
 stats: BS +2 / Agility +2 / Perception +2
 note: Exceptionally strong lasgun / shotgun build
+tagline: An Adeptus Arbites judge who collects what the enemy owes, with a lasgun and a shotgun.
+plays: Soldier into Bounty Hunter: mark an enemy as your prey, kill it for the bounty rewards, and finish targets at close range with Double Slug and Grisly Adjudication. The Arbitrator origin adds shotgun and law-and-order talents.
+compare: Same archetypes as Ecclesiarchy Hierophant, but lasgun and shotgun with Arbites flavour instead of bolter, flamer and prayers.
+range: ranged
+roles: damage
+psyker: no
+level: standard
 2: Demolition
 4: Point-Blank
 5: BS ; Demolition Engineer

@@ -15,6 +15,13 @@ triumph: Apex of Brilliance
 darkest: Grim Portents
 stats: Intelligence +2 / Perception +2 / Willpower +2
 note: very OP staff caster
+tagline: A mind witch with a staff who tears enemies apart with psychic power.
+plays: Operative into Overseer as a Telepath: weaken and expose enemies, then hit them with psychic powers, Pyromancy and Biomancy early and Psychic Assault and Mind Rupture later.
+compare: Revan619 calls it very overpowered, but it relies almost entirely on psychic powers, so Perils of the Warp is a real risk. Spells & Shells mixes in guns instead.
+range: ranged
+roles: damage
+psyker: yes
+level: advanced
 2: Medicae
 4: Tide of Excellence
 5: WIL ; Psyker Minoris

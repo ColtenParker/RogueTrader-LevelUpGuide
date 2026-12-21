@@ -79,6 +79,21 @@ namespace LevelUpGuide
         /// <summary>The playthrough loaded now, or null on the main menu.</summary>
         public static string GameId => Game.Instance?.Player?.GameId;
 
+        private static List<Build> s_Playable;
+        private static int s_PlayableFrame = -1;
+
+        /// <summary>The player builds this game can use: builds whose archetypes need a DLC the player does not have
+        /// are left out. Worked out at most once a frame.</summary>
+        public static List<Build> PlayableBuilds()
+        {
+            if (s_Playable == null || s_PlayableFrame != Time.frameCount)
+            {
+                s_Playable = Guide == null ? new List<Build>() : Guide.PlayerBuilds.Where(Advisor.CanPlay).ToList();
+                s_PlayableFrame = Time.frameCount;
+            }
+            return s_Playable;
+        }
+
         public static Build PlayerBuild() => Guide?.ForPlayer(PlayerChoices.Get(Settings.PlayerBuilds, GameId));
 
         public static void ChoosePlayerBuild(Build build)
@@ -142,7 +157,9 @@ namespace LevelUpGuide
             if (current != null && GUILayout.Button("No build for the player character", GUILayout.Width(300)))
                 ChoosePlayerBuild(null);
             var taken = Advisor.CareersOf(hero);
-            foreach (var group in Guide.PlayerBuilds.GroupBy(b => b.Careers[0].Name))
+            if (PlayableBuilds().Count < Guide.PlayerBuilds.Count())
+                GUILayout.Label("Builds whose archetypes need a DLC you do not have are not listed.");
+            foreach (var group in PlayableBuilds().GroupBy(b => b.Careers[0].Name))
             {
                 GUILayout.Label("<b>" + group.Key + "</b>");
                 foreach (Build build in group)
@@ -154,6 +171,8 @@ namespace LevelUpGuide
                     GUILayout.Label(string.Join(" > ", build.Careers.Select(c => c.Name).ToArray())
                         + (build.Fits(taken) ? "" : "   (does not match your archetypes)"));
                     GUILayout.EndHorizontal();
+                    if (build.About != null)
+                        GUILayout.Label("      " + build.About.Tagline);
                 }
             }
         }

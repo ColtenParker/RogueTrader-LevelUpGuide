@@ -141,6 +141,15 @@ namespace LevelUpGuide
             return path != null && !path.IsAvailable;
         }
 
+        /// <summary>False when one of the build's archetypes needs a DLC this game does not have active.</summary>
+        public static bool CanPlay(Build build)
+        {
+            foreach (CareerRef career in build.Careers)
+                if (NeedsMissingDlc(career.Guid))
+                    return false;
+            return true;
+        }
+
         /// <summary>The name in the player's language, or the stored English one.</summary>
         public static string DisplayName(Pick pick)
         {

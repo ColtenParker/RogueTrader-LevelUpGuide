@@ -300,7 +300,13 @@ def compile_build(game, path, problems):
     if player:
         chargen = {k: meta[f] for k, f in (("homeworld", "homeworldText"), ("origin", "originText"),
                                              ("triumph", "triumph"), ("darkest", "darkest"), ("stats", "stats"))}
-        blueprints, extra = [], {"player": player, "background": meta.get("background", ""), "chargen": chargen}
+        about = {k: meta[k] for k in ("tagline", "plays", "compare", "range", "level")}
+        about["roles"] = [r.strip() for r in meta["roles"].split(",")]
+        about["psyker"] = meta["psyker"] == "yes"
+        assert about["range"] in ("melee", "ranged") and about["level"] in ("beginner", "standard", "advanced") \
+            and set(about["roles"]) <= {"damage", "tank", "leader"}, f"{path.name}: bad tags {about}"
+        blueprints, extra = [], {"player": player, "background": meta.get("background", ""), "chargen": chargen,
+                                 "about": about}
     else:
         # The game has extra unit blueprints per companion for its "start from chapter X" option.
         folder = game.path[meta["blueprint"]].rsplit("/", 1)[0] + "/"

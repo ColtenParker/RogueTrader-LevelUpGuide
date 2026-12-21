@@ -14,6 +14,13 @@ triumph: Illustrious Glory
 darkest: Grim Portents
 stats: Ballistic Skill +2 / Agility +2 / Intelligence +2
 note: Arc rifle assassin build (very strong)
+tagline: A precise killer with an arc rifle who deletes one target at a time.
+plays: Operative into Assassin: analyse enemies to expose their weak spots, make them bleed with Death Whisper, and finish one target with Dispatch, your heroic act, for a huge hit. Works best picking off targets on the edge of the fight.
+compare: Revan619 calls it very strong, but it rewards planning each kill.
+range: ranged
+roles: damage
+psyker: no
+level: advanced
 2: Medicae
 4: Uncanny Sight
 5: BS ; Never Stop Believing

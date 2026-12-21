@@ -31,6 +31,10 @@ namespace LevelUpGuide
         private BaseUnitEntity m_ChoosingFor;
         private bool m_ShowAllBuilds;
         private bool m_ChoosingInCharGen;
+        private Build m_Preview;
+        private object m_PreviewIn; // the level up unit or character creation the preview belongs to
+        private bool m_Quiz;
+        private readonly QuizAnswers m_Answers = new QuizAnswers();
         private Vector2 m_ChooserScroll;
         private bool m_Dragging;
         private Vector2 m_Scroll;
@@ -96,7 +100,13 @@ namespace LevelUpGuide
         private void OnGUI()
         {
             if (m_ChoosingFor != null && OpenLevelUp()?.Unit.Value != m_ChoosingFor)
-                m_ChoosingFor = null; // the window closed or shows someone else
+                EndChoosing(); // the window closed or shows someone else
+            object showing = (object)OpenLevelUp()?.Unit.Value ?? CharGen;
+            if (showing != m_PreviewIn)
+            {
+                m_Preview = null; // a build's details page is never carried over to another window
+                m_PreviewIn = showing;
+            }
             if (!Main.Enabled || !Main.Settings.ShowPanel)
                 return;
             try
@@ -104,16 +114,16 @@ namespace LevelUpGuide
                 UnitProgressionVM vm = OpenLevelUp();
                 if (vm == null)
                 {
-                    if (CharGen != null && CharGen.IsMainCharacter.Value && Main.Guide.PlayerBuilds.Any())
+                    if (CharGen != null && CharGen.IsMainCharacter.Value && Main.PlayableBuilds().Count > 0)
                         DrawWindow(DrawCharGenContent);
-                    else
-                        m_ChoosingInCharGen = false;
+                    else if (m_ChoosingInCharGen)
+                        EndChoosing();
                     return;
                 }
                 BaseUnitEntity unit = vm.Unit.Value;
                 Build build = Advisor.BuildFor(unit);
                 // The player character gets the build list until a build is chosen for this playthrough.
-                if (build != null || (Advisor.IsPlayerCharacter(unit) && Main.Guide.PlayerBuilds.Any()))
+                if (build != null || (Advisor.IsPlayerCharacter(unit) && Main.PlayableBuilds().Count > 0))
                     DrawWindow(screenHeight => DrawContent(vm, unit, build, screenHeight));
             }
             catch (ExitGUIException) { throw; }
@@ -246,6 +256,8 @@ namespace LevelUpGuide
                     "The build is kept for the game you are creating. Level ups are guided from level 2.");
                 return;
             }
+            if (build.About != null)
+                GUILayout.Label(build.About.Tagline, m_Dim);
             GUILayout.Label("Pick in character creation:", m_Text);
             ChargenInfo chargen = build.Chargen ?? new ChargenInfo();
             DrawStep("Homeworld", chargen.Homeworld);
@@ -272,26 +284,41 @@ namespace LevelUpGuide
         /// </summary>
         private void DrawChooser(List<string> taken, Build current, float screenHeight, Action<Build> choose, string footer)
         {
-            List<Build> all = Main.Guide.PlayerBuilds.ToList();
+            if (m_Preview != null)
+            {
+                DrawPreview(current, choose);
+                return;
+            }
+            List<Build> all = Main.PlayableBuilds();
             List<Build> fitting = taken == null ? all : all.Where(b => b.Fits(taken)).ToList();
             bool showAll = m_ShowAllBuilds || fitting.Count == 0;
+            List<Build> shown = showAll ? all : fitting;
+
+            GUILayout.BeginHorizontal();
             GUILayout.Label(taken == null ? "Builds for your character:"
                 : fitting.Count == 0 ? "No build matches your archetypes, so all builds are listed."
                 : showAll ? "All builds:" : "Builds that match your archetypes:", m_Text);
-            m_ChooserScroll = GUILayout.BeginScrollView(m_ChooserScroll, GUILayout.Height(Mathf.Min(480f, screenHeight * 0.5f)));
-            foreach (Build b in showAll ? all : fitting)
+            GUILayout.FlexibleSpace();
+            if (GUILayout.Button(m_Quiz ? "Hide questions" : "Help me choose", m_Button))
+                m_Quiz = !m_Quiz;
+            GUILayout.EndHorizontal();
+            bool ranking = m_Quiz && m_Answers.Any;
+            if (m_Quiz)
+                DrawQuiz();
+            if (ranking)
+                shown = BuildQuiz.Rank(shown, m_Answers);
+
+            m_ChooserScroll = GUILayout.BeginScrollView(m_ChooserScroll, GUILayout.Height(Mathf.Min(m_Quiz ? 360f : 480f, screenHeight * 0.5f)));
+            foreach (Build b in shown)
             {
-                string careers = string.Join(" > ", b.Careers.Select(c => c.Name).ToArray());
-                if (GUILayout.Button($"{(b == current ? "> " : "")}{b.Companion}   ({careers})", m_Choice))
-                {
-                    choose(b);
-                    EndChoosing();
-                    m_ShowAll = false;
-                }
-                if (!string.IsNullOrEmpty(b.Note))
-                    GUILayout.Label(b.Note, m_Dim);
+                int misses = ranking ? BuildQuiz.Misses(b, m_Answers) : 0;
+                string fit = !ranking ? "" : misses == 0 ? "   [fits all your answers]" : $"   [{misses} answer{(misses > 1 ? "s" : "")} not matched]";
+                if (GUILayout.Button($"{(b == current ? "> " : "")}{b.Companion}{fit}", m_Choice))
+                    m_Preview = b;
+                GUILayout.Label(b.About?.Tagline ?? b.Note ?? "", m_Dim);
             }
             GUILayout.EndScrollView();
+            GUILayout.Label("Click a build to read how it plays.", m_Dim);
             GUILayout.BeginHorizontal();
             if (fitting.Count > 0 && fitting.Count < all.Count
                 && GUILayout.Button(m_ShowAllBuilds ? "Only matching builds" : "Show all builds", m_Button))
@@ -311,6 +338,72 @@ namespace LevelUpGuide
         {
             m_ChoosingFor = null;
             m_ChoosingInCharGen = false;
+            m_Preview = null;
+        }
+
+        private void DrawQuiz()
+        {
+            m_Answers.Range = DrawQuestion("Where do you want to fight?", m_Answers.Range,
+                ("Up close", "melee"), ("At range", "ranged"));
+            m_Answers.Role = DrawQuestion("Your job in the party?", m_Answers.Role,
+                ("Deal damage", "damage"), ("Protect the team", "tank"), ("Lead and buff", "leader"));
+            m_Answers.Psyker = DrawQuestion("Use psychic powers?", m_Answers.Psyker,
+                ("Yes, a psyker", "yes"), ("No", "no"));
+            m_Answers.Experience = DrawQuestion("How well do you know the game?", m_Answers.Experience,
+                ("New to it", "new"), ("Played some", "some"), ("Know it well", "well"));
+        }
+
+        /// <summary>One question as a row of buttons; the chosen one is marked. Returns the new answer.</summary>
+        private string DrawQuestion(string question, string answer, params (string Label, string Value)[] options)
+        {
+            GUILayout.Label(question, m_Dim);
+            GUILayout.BeginHorizontal();
+            foreach (var option in options)
+                if (GUILayout.Button((answer == option.Value ? "* " : "") + option.Label, m_Button))
+                    answer = option.Value;
+            if (GUILayout.Button((answer == null ? "* " : "") + "Either", m_Button))
+                answer = null;
+            GUILayout.EndHorizontal();
+            return answer;
+        }
+
+        private static readonly Dictionary<string, string> s_RoleNames = new Dictionary<string, string>
+            { { "damage", "damage dealer" }, { "tank", "tank" }, { "leader", "leader and buffer" } };
+
+        /// <summary>One build in full before choosing it: who you are, how it plays, what to pick in character creation.</summary>
+        private void DrawPreview(Build current, Action<Build> choose)
+        {
+            Build b = m_Preview;
+            BuildAbout about = b.About;
+            GUILayout.Label(b.Companion, m_Pick);
+            if (about != null)
+            {
+                GUILayout.Label(about.Tagline, m_Text);
+                string roles = string.Join(", ", about.Roles.Select(r => s_RoleNames.TryGetValue(r, out string n) ? n : r).ToArray());
+                string level = about.Level == "beginner" ? "beginner friendly" : about.Level == "advanced" ? "advanced" : "standard difficulty";
+                GUILayout.Label($"{(about.Range == "melee" ? "Melee" : "Ranged")}, {roles}, "
+                    + $"{(about.Psyker ? "psyker" : "no psychic powers")}, {level}", m_Dim);
+                GUILayout.Label("How it plays", m_Title);
+                GUILayout.Label(about.Plays, m_Text);
+                GUILayout.Label(about.Compare, m_Text);
+            }
+            GUILayout.Label(string.Join("  >  ", b.Careers.Select(c => c.Name).ToArray()), m_Dim);
+            ChargenInfo chargen = b.Chargen;
+            if (chargen != null)
+                GUILayout.Label($"Character creation: {chargen.Homeworld}, {chargen.Origin}, {chargen.Triumph}, {chargen.Darkest}", m_Dim);
+            if (!string.IsNullOrEmpty(b.Note))
+                GUILayout.Label("Revan619's note: " + b.Note, m_Dim);
+            GUILayout.BeginHorizontal();
+            if (GUILayout.Button(b == current ? "Keep this build" : "Choose this build", m_Button))
+            {
+                if (b != current)
+                    choose(b);
+                EndChoosing();
+                m_ShowAll = false;
+            }
+            if (GUILayout.Button("Back", m_Button))
+                m_Preview = null;
+            GUILayout.EndHorizontal();
         }
 
         private void DrawCurrent(UnitProgressionVM vm, BaseUnitEntity unit, Build build)

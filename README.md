@@ -30,8 +30,15 @@ In a game already running: open your character's level up screen, and the panel 
 archetypes your character already has. Click one to follow it. The choice is kept per playthrough, and **Change** in the
 panel (or the list in the mod manager window) switches it. After choosing, click the slot again to see the marks.
 
-All 15 are Revan619's patch 1.7 builds, picked from the 71 on his sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones he
-rates as the strongest or the most new-player friendly, with every starting archetype covered. The level up guide starts at level 2;
+Each build in the list has a one-line description; click it to read how it plays, how it differs from the build it is
+most like, and what to pick in character creation, then **Choose this build**. **Help me choose** asks four questions
+(where you fight, your job in the party, psychic powers, how well you know the game) and puts the best fits first.
+The descriptions and quiz tags are this mod's own, written from each build's picks (`tools/pc_descriptions.py`);
+Revan619's own note is shown too.
+Builds whose archetypes need a DLC that is not active in your game are not listed.
+
+All 15 are Revan619's patch 1.7 builds, picked from the 71 on the sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones
+Revan619 rates as the strongest or the most new-player friendly, with every starting archetype covered. The level up guide starts at level 2;
 level 1 is the archetype's first rank, which has no choice.
 A build only fits a character whose archetypes match it, so choose one before your first level up, or one that matches.
 
@@ -44,8 +51,8 @@ A build only fits a character whose archetypes match it, so choose one before yo
 | Bladedancer | Revan's Pyromancer, Arch-Cardinal |
 | Zealot | Fist of the Emperor, Saint's Bulwark |
 
-Where the sheet shortened or misspelt a name it was spelt out. At Imperial Navy Breacher's level 34 his "Dual Weapon Spec"
-is already taken at level 29, so his listed alternative, Shield Mastery, is used.
+Where the sheet shortened or misspelt a name it was spelt out. At Imperial Navy Breacher's level 34 the sheet's "Dual Weapon Spec"
+is already taken at level 29, so the listed alternative, Shield Mastery, is used.
 
 ## Builds
 

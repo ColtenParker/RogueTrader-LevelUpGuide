@@ -15,6 +15,13 @@ triumph: Illustrious Glory
 darkest: Grim Portents
 stats: WS +2 / Str +2 / Tgh +2
 note: Tank Pyro Build (very new player friendly)
+tagline: A walking flamethrower: a psyker in heavy armour who burns everything nearby.
+plays: Warrior into Executioner as a Pyromancer: wade into the enemy, set them on fire with your Pyromancy, let Inflame and Firestorm punish everything that is burning, and soak the hits with heavy armour and a shield.
+compare: Unlike Imperial Navy Breacher, fire powers do much of the damage. Revan619 calls it very new-player friendly.
+range: melee
+roles: tank, damage
+psyker: yes
+level: beginner
 2: Medicae
 4: Thick Skin
 5: Body of Flames ; WS

@@ -84,6 +84,12 @@ internal static class Program
                 && new[] { b.Chargen.Homeworld, b.Chargen.Origin, b.Chargen.Triumph, b.Chargen.Darkest, b.Chargen.Stats }
                     .All(x => !string.IsNullOrEmpty(x)));
         }
+        foreach (Build b in guide.PlayerBuilds)
+            Check($"{b.Companion}: has a description and quiz tags", b.About != null
+                && new[] { b.About.Tagline, b.About.Plays, b.About.Compare }.All(x => !string.IsNullOrEmpty(x))
+                && (b.About.Range == "melee" || b.About.Range == "ranged") && b.About.Roles.Count > 0
+                && new[] { "beginner", "standard", "advanced" }.Contains(b.About.Level));
+        QuizChecks(guide);
         Check("player ids are unique", guide.PlayerBuilds.Select(b => b.PlayerId).Distinct().Count() == guide.PlayerBuilds.Count());
         Check("no id, no build", guide.ForPlayer(null) == null && guide.ForPlayer("") == null && guide.ForPlayer("nope") == null);
         Check("blueprint lookup never returns a player build",
@@ -107,6 +113,34 @@ internal static class Program
         Check("no game, no choice", PlayerChoices.Get(entries, null) == null && PlayerChoices.Get(null, "game2") == null);
         Check("a game id that is a prefix of another does not match",
             PlayerChoices.Get(new List<string> { "game22|x" }, "game2") == null);
+    }
+
+    private static void QuizChecks(GuideData guide)
+    {
+        List<Build> all = guide.PlayerBuilds.ToList();
+        Func<QuizAnswers, string[]> exact = a => all.Where(b => BuildQuiz.Misses(b, a) == 0).Select(b => b.PlayerId).ToArray();
+        Check("no answers: every build fits", exact(new QuizAnswers()).Length == all.Count);
+        Check("the two Bladedancer > Executioner builds differ on psychic powers",
+            exact(new QuizAnswers { Range = "melee", Psyker = "no" }).Contains("arch-cardinal")
+            && !exact(new QuizAnswers { Range = "melee", Psyker = "no" }).Contains("revans-pyromancer")
+            && exact(new QuizAnswers { Range = "melee", Psyker = "yes" }).Contains("revans-pyromancer"));
+        string[] tanks = exact(new QuizAnswers { Role = "tank" });
+        Check("tanks are melee builds", tanks.Length >= 2 && tanks.All(id => guide.ForPlayer(id).About.Range == "melee"));
+        Check("new players are never sent to an advanced build",
+            exact(new QuizAnswers { Experience = "new" }).All(id => guide.ForPlayer(id).About.Level == "beginner")
+            && exact(new QuizAnswers { Experience = "some" }).All(id => guide.ForPlayer(id).About.Level != "advanced"));
+        Check("new player, ranged, psyker: the gun wizard",
+            exact(new QuizAnswers { Range = "ranged", Psyker = "yes", Experience = "new" }).SequenceEqual(new[] { "spells-and-shells" }));
+        var answers = new QuizAnswers { Range = "melee", Role = "tank", Psyker = "yes", Experience = "new" };
+        List<Build> ranked = BuildQuiz.Rank(all, answers);
+        Check("ranking puts the best fit first and keeps every build",
+            ranked.Count == all.Count && ranked[0].PlayerId == "land-raider-redeemer"
+            && ranked.Select(b => BuildQuiz.Misses(b, answers)).SequenceEqual(ranked.Select(b => BuildQuiz.Misses(b, answers)).OrderBy(m => m)));
+        Check("every quiz answer has at least one build", new[] {
+                new QuizAnswers { Range = "melee" }, new QuizAnswers { Range = "ranged" }, new QuizAnswers { Role = "damage" },
+                new QuizAnswers { Role = "tank" }, new QuizAnswers { Role = "leader" }, new QuizAnswers { Psyker = "yes" },
+                new QuizAnswers { Psyker = "no" }, new QuizAnswers { Experience = "new" } }
+            .All(a => exact(a).Length > 0));
     }
 
     private static void Hooks(string dll)

@@ -14,6 +14,13 @@ triumph: Feat of Greatness
 darkest: Grim Portents
 stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1
 note: Meme name but insanely OP heavy gunner build
+tagline: A war-priest with a heavy weapon who rains bullets on the battlefield.
+plays: Soldier into Arch-Militant with heavy weapons: get into position and unload with Rapid Fire and Concentrated Fire. Arch-Militant's heroic act, Steady Superiority, gives you an extra attack every turn. Simple turns: position, then shoot.
+compare: Unlike The Tax Man and Ecclesiarchy Hierophant there is no target marking: you just bring the biggest gun. Named after Sister Argenta, who fights the same way.
+range: ranged
+roles: damage
+psyker: no
+level: standard
 2: Medicae
 4: Muzzle Velocity
 5: BS ; Rapid Reload

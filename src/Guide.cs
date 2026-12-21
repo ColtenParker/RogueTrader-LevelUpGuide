@@ -35,6 +35,59 @@ namespace LevelUpGuide
         [JsonProperty("stats")] public string Stats;
     }
 
+    /// <summary>This mod's plain-language description of a player character build, and tags for the quiz.</summary>
+    public sealed class BuildAbout
+    {
+        [JsonProperty("tagline")] public string Tagline;
+        [JsonProperty("plays")] public string Plays;
+        [JsonProperty("compare")] public string Compare;
+        /// <summary>melee or ranged</summary>
+        [JsonProperty("range")] public string Range;
+        /// <summary>damage, tank and/or leader</summary>
+        [JsonProperty("roles")] public List<string> Roles = new List<string>();
+        [JsonProperty("psyker")] public bool Psyker;
+        /// <summary>beginner, standard or advanced</summary>
+        [JsonProperty("level")] public string Level;
+    }
+
+    /// <summary>The quiz answers; null means "either".</summary>
+    public sealed class QuizAnswers
+    {
+        public string Range;      // melee, ranged
+        public string Role;       // damage, tank, leader
+        public string Psyker;     // yes, no
+        public string Experience; // new, some, well
+
+        public bool Any => Range != null || Role != null || Psyker != null || Experience != null;
+    }
+
+    public static class BuildQuiz
+    {
+        /// <summary>How many of the given answers the build does not fit; questions left on "Either" never count.
+        /// New players only fit beginner builds, and players who have played some do not fit advanced builds.</summary>
+        public static int Misses(Build build, QuizAnswers answers)
+        {
+            BuildAbout about = build.About;
+            if (about == null) // no tags: it fits nothing that was asked
+                return new[] { answers.Range, answers.Role, answers.Psyker, answers.Experience }.Count(a => a != null);
+            int misses = 0;
+            if (answers.Range != null && about.Range != answers.Range)
+                misses++;
+            if (answers.Role != null && !about.Roles.Contains(answers.Role))
+                misses++;
+            if (answers.Psyker != null && about.Psyker != (answers.Psyker == "yes"))
+                misses++;
+            if ((answers.Experience == "new" && about.Level != "beginner")
+                || (answers.Experience == "some" && about.Level == "advanced"))
+                misses++;
+            return misses;
+        }
+
+        /// <summary>Best fits first; the order is otherwise kept.</summary>
+        public static List<Build> Rank(IEnumerable<Build> builds, QuizAnswers answers) =>
+            builds.Select((b, i) => (b, i)).OrderBy(x => Misses(x.b, answers)).ThenBy(x => x.i).Select(x => x.b).ToList();
+    }
+
     public sealed class CareerRef
     {
         [JsonProperty("guid")] public string Guid;
@@ -48,6 +101,7 @@ namespace LevelUpGuide
         /// <summary>Player character builds: homeworld, origin, moment of triumph and darkest hour to pick.</summary>
         [JsonProperty("background")] public string Background;
         [JsonProperty("chargen")] public ChargenInfo Chargen;
+        [JsonProperty("about")] public BuildAbout About;
         [JsonProperty("companion")] public string Companion;
         [JsonProperty("blueprints")] public List<string> Blueprints = new List<string>();
         [JsonProperty("author")] public string Author = "cRPG Bro";

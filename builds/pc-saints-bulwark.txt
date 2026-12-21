@@ -15,6 +15,13 @@ triumph: Apex of Brilliance
 darkest: Shadow of Torment
 stats: Weapon Skill + 2 / Strength +2 / Toughness +2
 note: Party Tank zealot
+tagline: A living shield of faith who keeps every enemy's attention on you.
+plays: Zealot into Vanguard as a Sanctic psyker with a hammer in each hand: taunting talents draw enemies onto you, Defensive Stance helps you parry, and Shield of the Emperor protects your allies; later, Hammer of the Emperor makes their next hits stronger.
+compare: Unlike Fist of the Emperor your job is to take the punishment, not to deal the most damage.
+range: melee
+roles: tank
+psyker: yes
+level: standard
 2: Carouse
 4: Blessed Ardour
 5: Let Them Come ; WS

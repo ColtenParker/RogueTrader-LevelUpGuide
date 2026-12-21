@@ -15,6 +15,13 @@ triumph: Feat of Greatness
 darkest: Grim Portents
 stats: Weapon Skill + 2 / Strength +2 / Toughness +2
 note: Priest hammer build for obscene damage
+tagline: A war-priest with a giant hammer and a lot of faith.
+plays: Zealot into Arch-Militant: pull enemies to you with Come and Be Judged!, then smash them with a two-handed hammer while litanies and heavy armour keep you standing. The biggest blows (Sundering Throw, Shattering) come late in the build.
+compare: Unlike Saint's Bulwark it is all-in damage instead of protecting the team.
+range: melee
+roles: damage
+psyker: no
+level: standard
 2: Carouse
 4: Twofold Zeal
 5: Hunt the Heretic ~Or Blessed Ardour ; WS

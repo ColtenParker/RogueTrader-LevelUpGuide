@@ -15,6 +15,13 @@ triumph: Illustrious Glory
 darkest: Grim Portents
 stats: +2 WS / +2 AGL / +2 PER (Old fire tsunami build updated)
 note: Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)
+tagline: A fire witch who fights up close and sets everything around you ablaze.
+plays: Bladedancer melee with Pyromancy: your fire powers set enemies burning, Inflame and Firestorm punish everything that already burns, and blade attacks and Executioner talents finish the injured. Built to carry fights on its own.
+compare: Same archetypes as Arch-Cardinal, but you are a Sanctioned Psyker: most damage is fire, and psychic powers can trigger Perils of the Warp. Revan619 notes Owlcat has nerfed it several times.
+range: melee
+roles: damage
+psyker: yes
+level: advanced
 2: Medicae
 4: Death Warden
 5: Psyker Minoris ; WS

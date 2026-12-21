@@ -14,6 +14,13 @@ triumph: Illustrious Glory
 darkest: Brand of Shame
 stats: +2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)
 note: Support pistol build
+tagline: A Commissar who leads from the front with a pistol and keeps the troops in line.
+plays: Officer into Master Tactician: most turns go into giving allies extra moves and buffs (Move, Move, Move!, Inspire), then you shoot with your pistol. Your heroic act, Orchestrated Firestorm, sets up one big coordinated volley. You win by making the rest of the party act more.
+compare: Unlike Trench Strategist you buff specific allies and set up one big coordinated volley, instead of placing zones on the battlefield.
+range: ranged
+roles: leader
+psyker: no
+level: standard
 2: Coercion
 4: Lasting Impression
 5: BS ; Weapon Personalisation

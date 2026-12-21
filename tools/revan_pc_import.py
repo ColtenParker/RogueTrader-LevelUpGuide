@@ -9,6 +9,7 @@ import sys
 
 import openpyxl
 
+from pc_descriptions import DESCRIPTIONS
 from revan_import import FIXED, RENAME, pick
 
 # shortened or misspelt names in the player character tab -> the game's names
@@ -20,7 +21,7 @@ RENAME.update({"blade in his hands": "Blade in His Hand",
 
 TAB = "Rogue Trader 1.7 Builds (DLC4)"
 
-# id -> (title in the sheet, Revan619 video id or ""). Chosen 2026-12-21: the builds Revan619 himself rates as the
+# id -> (title in the sheet, Revan619 video id or ""). Chosen 2026-12-21: the builds Revan619 rates as the
 # strongest or the most new-player friendly, with every starting archetype covered.
 CHOSEN = {
     "trench-strategist": ("Trench Strategist", ""),
@@ -40,7 +41,7 @@ CHOSEN = {
     "saints-bulwark": ("Saint", ""),
 }
 
-# (build, level) -> picks, where the sheet's pick cannot be taken and his own alternative is used instead
+# (build, level) -> picks, where the sheet's pick cannot be taken and the sheet's own alternative is used instead
 OVERRIDES = {
     # "Dual Weapon Spec / Shield Mastery": Dual-Weapon Combat is already taken at level 29
     ("navy-breacher", 34): "PER ; Shield Mastery ~Or Dual-Weapon Combat (taken at level 29)",
@@ -112,6 +113,8 @@ def main():
                   "stats: " + " ".join(str(bg["stats"] or "").split())]
         if desc.strip():
             lines.append("note: " + desc.strip())
+        about = DESCRIPTIONS[bid]  # this mod's own description, see pc_descriptions.py
+        lines += [f"{key}: {about[key]}" for key in ("tagline", "plays", "compare", "range", "roles", "psyker", "level")]
         for lv in sorted(levels):
             # level 1 (the archetype's first rank) has no choice; it is granted with the archetype
             if lv <= 1 or lv == 3 or (lv in FIXED and "Overseer" not in careers):

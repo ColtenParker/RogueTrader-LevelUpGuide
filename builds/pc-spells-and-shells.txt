@@ -15,6 +15,13 @@ triumph: Illustrious Glory
 darkest: Grim Portents
 stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals
 note: very new player friendly gun wizard build
+tagline: A gun wizard: guns first, fire spells second.
+plays: Soldier into Arch-Militant with Pyromancy and Sanctic powers: shoot with Rapid Fire most turns, and add Firestorm or Molten Beam when enemies bunch up.
+compare: Simpler than The Star Child: straightforward damage from the start instead of team buffs and a late payoff. Revan619 calls it very new-player friendly.
+range: ranged
+roles: damage
+psyker: yes
+level: beginner
 2: Medicae
 4: Muzzle Velocity
 5: BS ; Rapid Reload

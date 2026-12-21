@@ -14,6 +14,13 @@ triumph: Feat of Greatness
 darkest: Brand of Shame
 stats: Ballistic Skill +2 / Perception +2 / Fellowship +2
 note: New Player friendly buffer
+tagline: An Imperial Guard commander who wins battles with a plan.
+plays: Officer into Grand Strategist: mark out combat areas on the battlefield, then use stratagems to strengthen them (Combat Locus doubles an area's bonuses, Blitz moves allies into it, Killzone weakens the enemies inside), and hand out extra moves with officer orders. You stay behind the line and make everyone better.
+compare: Unlike Commissar General you shape the battlefield with areas rather than buffing one ally at a time. Revan619 calls it a new-player friendly buffer.
+range: ranged
+roles: leader
+psyker: no
+level: beginner
 2: Persuasion ~Or Commerce
 4: Lasting Impression
 5: BS ; Ready to Serve

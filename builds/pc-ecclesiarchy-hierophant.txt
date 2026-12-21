@@ -14,6 +14,13 @@ triumph: Feat of Greatness
 darkest: Grim Portents
 stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1
 note: Very strong Bolter / Flamer bounty hunter build
+tagline: A preacher with a bolter and a flamer who hunts the enemy's most dangerous fighters.
+plays: Soldier into Bounty Hunter: mark the most dangerous enemy as your prey, bring it down (Claim the Bounty finishes off marked prey and gives AP back), and keep going. The flamer clears packs of weaker enemies. Priest litanies buff you.
+compare: Same archetypes as The Tax Man, but bolter and flamer with priest litanies instead of lasgun and shotgun with Arbitrator law talents.
+range: ranged
+roles: damage
+psyker: no
+level: standard
 2: Medicae
 4: Muzzle Velocity
 5: BS ; Rapid Reload

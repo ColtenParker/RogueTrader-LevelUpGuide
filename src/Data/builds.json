@@ -6497,6 +6497,17 @@
     "darkest": "Grim Portents",
     "stats": "Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38"
    },
+   "about": {
+    "tagline": "A blood-soaked priest who dances through the enemy line with blades.",
+    "plays": "Bladedancer melee: dash from enemy to enemy, and every hit piles wounds and traumas on them. The Executioner side turns that suffering into more damage and fear. Priest litanies (Hatred, Purification) buff you before you dive in.",
+    "compare": "Same archetypes as Revan's Pyromancer, but no psychic powers: your damage comes from blades and stacking injuries, not fire, so there is no risk of Perils of the Warp.",
+    "range": "melee",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Arch-Cardinal - Trauma stack priest build",
@@ -7204,6 +7215,17 @@
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
     "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
+   },
+   "about": {
+    "tagline": "A war-priest with a heavy weapon who rains bullets on the battlefield.",
+    "plays": "Soldier into Arch-Militant with heavy weapons: get into position and unload with Rapid Fire and Concentrated Fire. Arch-Militant's heroic act, Steady Superiority, gives you an extra attack every turn. Simple turns: position, then shoot.",
+    "compare": "Unlike The Tax Man and Ecclesiarchy Hierophant there is no target marking: you just bring the biggest gun. Named after Sister Argenta, who fights the same way.",
+    "range": "ranged",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
    },
    "blueprints": [],
    "author": "Revan619",
@@ -7930,6 +7952,17 @@
     "darkest": "Brand of Shame",
     "stats": "+2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)"
    },
+   "about": {
+    "tagline": "A Commissar who leads from the front with a pistol and keeps the troops in line.",
+    "plays": "Officer into Master Tactician: most turns go into giving allies extra moves and buffs (Move, Move, Move!, Inspire), then you shoot with your pistol. Your heroic act, Orchestrated Firestorm, sets up one big coordinated volley. You win by making the rest of the party act more.",
+    "compare": "Unlike Trench Strategist you buff specific allies and set up one big coordinated volley, instead of placing zones on the battlefield.",
+    "range": "ranged",
+    "level": "standard",
+    "roles": [
+     "leader"
+    ],
+    "psyker": false
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Commissar General (Sebastian Yarrick) - Support pistol build",
@@ -8645,6 +8678,17 @@
     "darkest": "Grim Portents",
     "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
    },
+   "about": {
+    "tagline": "A preacher with a bolter and a flamer who hunts the enemy's most dangerous fighters.",
+    "plays": "Soldier into Bounty Hunter: mark the most dangerous enemy as your prey, bring it down (Claim the Bounty finishes off marked prey and gives AP back), and keep going. The flamer clears packs of weaker enemies. Priest litanies buff you.",
+    "compare": "Same archetypes as The Tax Man, but bolter and flamer with priest litanies instead of lasgun and shotgun with Arbitrator law talents.",
+    "range": "ranged",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build",
@@ -9354,6 +9398,17 @@
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
     "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
+   },
+   "about": {
+    "tagline": "A war-priest with a giant hammer and a lot of faith.",
+    "plays": "Zealot into Arch-Militant: pull enemies to you with Come and Be Judged!, then smash them with a two-handed hammer while litanies and heavy armour keep you standing. The biggest blows (Sundering Throw, Shattering) come late in the build.",
+    "compare": "Unlike Saint's Bulwark it is all-in damage instead of protecting the team.",
+    "range": "melee",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
    },
    "blueprints": [],
    "author": "Revan619",
@@ -10087,6 +10142,18 @@
     "darkest": "Grim Portents",
     "stats": "WS +2 / Str +2 / Tgh +2"
    },
+   "about": {
+    "tagline": "A walking flamethrower: a psyker in heavy armour who burns everything nearby.",
+    "plays": "Warrior into Executioner as a Pyromancer: wade into the enemy, set them on fire with your Pyromancy, let Inflame and Firestorm punish everything that is burning, and soak the hits with heavy armour and a shield.",
+    "compare": "Unlike Imperial Navy Breacher, fire powers do much of the damage. Revan619 calls it very new-player friendly.",
+    "range": "melee",
+    "level": "beginner",
+    "roles": [
+     "tank",
+     "damage"
+    ],
+    "psyker": true
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Land Raider Redeemer - Tank Pyro Build (very new player friendly)",
@@ -10797,6 +10864,17 @@
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
     "stats": "Ballistic Skill +2 / Agility +2 / Intelligence +2"
+   },
+   "about": {
+    "tagline": "A precise killer with an arc rifle who deletes one target at a time.",
+    "plays": "Operative into Assassin: analyse enemies to expose their weak spots, make them bleed with Death Whisper, and finish one target with Dispatch, your heroic act, for a huge hit. Works best picking off targets on the edge of the fight.",
+    "compare": "Revan619 calls it very strong, but it rewards planning each kill.",
+    "range": "ranged",
+    "level": "advanced",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
    },
    "blueprints": [],
    "author": "Revan619",
@@ -11513,6 +11591,18 @@
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
     "stats": "Weapon Skill +2 / Strength +2 / Toughness +2"
+   },
+   "about": {
+    "tagline": "A void-ship boarding officer who kicks the door in first.",
+    "plays": "Warrior into Arch-Militant in heavy armour with a melee weapon: charge in (Daring Breach, Reckless Rush), hit hard and soak the return fire. Late in the build Taunting Scream pulls enemies onto you. Tough and simple.",
+    "compare": "Unlike Land Raider Redeemer there are no psychic powers: pure weapon fighting. Revan619 calls it new-player friendly.",
+    "range": "melee",
+    "level": "beginner",
+    "roles": [
+     "tank",
+     "damage"
+    ],
+    "psyker": false
    },
    "blueprints": [],
    "author": "Revan619",
@@ -12239,6 +12329,17 @@
     "triumph": "Apex of Brilliance",
     "darkest": "Grim Portents",
     "stats": "Intelligence +2 / Perception +2 / Willpower +2"
+   },
+   "about": {
+    "tagline": "A mind witch with a staff who tears enemies apart with psychic power.",
+    "plays": "Operative into Overseer as a Telepath: weaken and expose enemies, then hit them with psychic powers, Pyromancy and Biomancy early and Psychic Assault and Mind Rupture later.",
+    "compare": "Revan619 calls it very overpowered, but it relies almost entirely on psychic powers, so Perils of the Warp is a real risk. Spells & Shells mixes in guns instead.",
+    "range": "ranged",
+    "level": "advanced",
+    "roles": [
+     "damage"
+    ],
+    "psyker": true
    },
    "blueprints": [],
    "author": "Revan619",
@@ -12976,6 +13077,17 @@
     "darkest": "Grim Portents",
     "stats": "+2 WS / +2 AGL / +2 PER (Old fire tsunami build updated)"
    },
+   "about": {
+    "tagline": "A fire witch who fights up close and sets everything around you ablaze.",
+    "plays": "Bladedancer melee with Pyromancy: your fire powers set enemies burning, Inflame and Firestorm punish everything that already burns, and blade attacks and Executioner talents finish the injured. Built to carry fights on its own.",
+    "compare": "Same archetypes as Arch-Cardinal, but you are a Sanctioned Psyker: most damage is fire, and psychic powers can trigger Perils of the Warp. Revan619 notes Owlcat has nerfed it several times.",
+    "range": "melee",
+    "level": "advanced",
+    "roles": [
+     "damage"
+    ],
+    "psyker": true
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)",
@@ -13690,6 +13802,17 @@
     "darkest": "Shadow of Torment",
     "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
    },
+   "about": {
+    "tagline": "A living shield of faith who keeps every enemy's attention on you.",
+    "plays": "Zealot into Vanguard as a Sanctic psyker with a hammer in each hand: taunting talents draw enemies onto you, Defensive Stance helps you parry, and Shield of the Emperor protects your allies; later, Hammer of the Emperor makes their next hits stronger.",
+    "compare": "Unlike Fist of the Emperor your job is to take the punishment, not to deal the most damage.",
+    "range": "melee",
+    "level": "standard",
+    "roles": [
+     "tank"
+    ],
+    "psyker": true
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Saint’s Bulwark - Party Tank zealot",
@@ -14397,6 +14520,17 @@
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
     "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals"
+   },
+   "about": {
+    "tagline": "A gun wizard: guns first, fire spells second.",
+    "plays": "Soldier into Arch-Militant with Pyromancy and Sanctic powers: shoot with Rapid Fire most turns, and add Firestorm or Molten Beam when enemies bunch up.",
+    "compare": "Simpler than The Star Child: straightforward damage from the start instead of team buffs and a late payoff. Revan619 calls it very new-player friendly.",
+    "range": "ranged",
+    "level": "beginner",
+    "roles": [
+     "damage"
+    ],
+    "psyker": true
    },
    "blueprints": [],
    "author": "Revan619",
@@ -15124,6 +15258,18 @@
     "darkest": "Grim Portents",
     "stats": "Ballistic Skill +2 / Agility +2 / Perception +2"
    },
+   "about": {
+    "tagline": "The Emperor's chosen: an arc-rifle gunner who calls down holy psychic power.",
+    "plays": "Soldier into Master Tactician as a Sanctic psyker: buff the team (Inspire, Linchpin), then charge up huge hits with Hammer of the Emperor and your arc rifle.",
+    "compare": "Revan619 calls it the highest end-game damage build, but it peaks in act 3, so the early game is slower. Spells & Shells is the simpler gun-and-psyker option.",
+    "range": "ranged",
+    "level": "advanced",
+    "roles": [
+     "damage",
+     "leader"
+    ],
+    "psyker": true
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)",
@@ -15833,6 +15979,17 @@
     "darkest": "Grim Portents",
     "stats": "BS +2 / Agility +2 / Perception +2"
    },
+   "about": {
+    "tagline": "An Adeptus Arbites judge who collects what the enemy owes, with a lasgun and a shotgun.",
+    "plays": "Soldier into Bounty Hunter: mark an enemy as your prey, kill it for the bounty rewards, and finish targets at close range with Double Slug and Grisly Adjudication. The Arbitrator origin adds shotgun and law-and-order talents.",
+    "compare": "Same archetypes as Ecclesiarchy Hierophant, but lasgun and shotgun with Arbites flavour instead of bolter, flamer and prayers.",
+    "range": "ranged",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build",
@@ -16540,6 +16697,17 @@
     "triumph": "Feat of Greatness",
     "darkest": "Brand of Shame",
     "stats": "Ballistic Skill +2 / Perception +2 / Fellowship +2"
+   },
+   "about": {
+    "tagline": "An Imperial Guard commander who wins battles with a plan.",
+    "plays": "Officer into Grand Strategist: mark out combat areas on the battlefield, then use stratagems to strengthen them (Combat Locus doubles an area's bonuses, Blitz moves allies into it, Killzone weakens the enemies inside), and hand out extra moves with officer orders. You stay behind the line and make everyone better.",
+    "compare": "Unlike Commissar General you shape the battlefield with areas rather than buffing one ally at a time. Revan619 calls it a new-player friendly buffer.",
+    "range": "ranged",
+    "level": "beginner",
+    "roles": [
+     "leader"
+    ],
+    "psyker": false
    },
    "blueprints": [],
    "author": "Revan619",
