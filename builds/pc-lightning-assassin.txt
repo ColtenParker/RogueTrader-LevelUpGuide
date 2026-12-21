@@ -1,0 +1,60 @@
+player: lightning-assassin
+companion: Lightning Assassin
+author: Revan619
+video: Lightning Assassin - Arc rifle assassin build (very strong)
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Operative > Assassin > Exemplar
+homeworld: Fortress World
+origin: Crime Lord
+background: Fortress World, Crime Lord, Illustrious Glory, Grim Portents
+note: Arc rifle assassin build (very strong)
+2: Medicae
+4: Uncanny Sight
+5: BS ; Never Stop Believing
+6: Tide of Excellence ; BS
+7: Perfect Spot ; Lore (Xenos)
+8: Ballistics Calculation ; Staggering Jolt
+9: U3 ; Lore (Xenos)
+10: Lore (Imperium) ; PER
+11: Fresh Target ; Lore (Imperium)
+12: Tactical Knowledge ; Echopulse
+13: Improved Tactics ; INT
+14: INT ; Residual Charge
+15: U2
+17: Death Whisper
+18: Deadly Calculation
+20: BS
+21: Imminent Demise ; BS
+22: Lore (Xenos) ; Killing Edge
+23: Lethality Heightens
+24: INT ; Liturgy of Insulation
+25: Perfect Opening
+26: INT ; Lore (Xenos)
+27: U2
+28: Overclocking Module ; Killing Spree
+29: PER ; Lore (Imperium)
+30: Danse Macabre
+31: Killing Plan ; Bringer of Doom
+32: Lore (Imperium)
+33: Disarray ; PER
+34: Familiar Kickback
+35: U1
+36: Malign Influence ; Weak Body, Weak Soul
+37: Lore (Xenos) ; Seize the Advantage
+38: BS ; Motive-Force Overload
+39: Intimidation ; Lore (Xenos)
+40: Deathdealer ; Create an Opening
+41: BS ; Continuous Analysis
+42: Poised to Strike ; PER
+43: Flawless Lunge ; Residual Power
+44: Lore (Imperium) ; Contagion
+46: Comprehensive Analysis ; Lore (Imperium)
+47: Sniper Expertise ; medicae
+48: An Eye for the unscathed ; PER
+49: INT ; medicae
+50: Masterful Precision ~Or Degraded Defence ; Passive Learning
+51: Mortally Effective ; medicae
+52: Lone Killer ; Calculated Resolve
+53: Precise Attack ; INT
+54: Extermination ; Insightful Precision

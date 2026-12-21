@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using HarmonyLib;
+using Kingmaker;
 using Kingmaker.Blueprints;
 using Kingmaker.EntitySystem.Entities;
 using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers.RankEntry;
@@ -27,7 +28,36 @@ namespace LevelUpGuide
             new Dictionary<RankEntrySelectionVM, Suggestion>();
         private static int s_CacheFrame = -1;
 
-        public static Build BuildFor(BaseUnitEntity unit) => Main.Guide?.ForBlueprint(unit?.Blueprint?.AssetGuid);
+        /// <summary>A companion's build, or the build chosen for the player character in this playthrough.</summary>
+        public static Build BuildFor(BaseUnitEntity unit)
+        {
+            if (unit == null)
+                return null;
+            // Companions first: some story scenes make a companion the main character for a while.
+            return Main.Guide?.ForBlueprint(unit.Blueprint?.AssetGuid) ?? (IsPlayerCharacter(unit) ? Main.PlayerBuild() : null);
+        }
+
+        /// <summary>
+        /// The player's own character, or the level up screen's copy of it. IsMainCharacter alone is also true for a
+        /// companion that a story scene made the main character for a while.
+        /// </summary>
+        public static bool IsPlayerCharacter(BaseUnitEntity unit)
+        {
+            if (unit == null || !unit.IsMainCharacter)
+                return false;
+            BaseUnitEntity original = Game.Instance?.Player?.MainCharacterOriginalEntity;
+            return original != null && (unit == original || unit.CopyOf.Entity == original);
+        }
+
+        /// <summary>The archetypes the unit has at least one rank in.</summary>
+        public static List<string> CareersOf(BaseUnitEntity unit)
+        {
+            var guids = new List<string>();
+            foreach (var (career, rank) in unit.Progression.AllCareerPaths)
+                if (rank > 0)
+                    guids.Add(career.AssetGuid);
+            return guids;
+        }
 
         /// <summary>Null when the guide has nothing to say about this slot.</summary>
         public static Suggestion SuggestFor(RankEntrySelectionVM slot)

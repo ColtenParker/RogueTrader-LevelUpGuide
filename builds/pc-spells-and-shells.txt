@@ -1,0 +1,61 @@
+player: spells-and-shells
+companion: Spells & Shells
+author: Revan619
+video: Spells & Shells (Formally Lina the Slayer) - very new player friendly gun wizard build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Arch-Militant > Exemplar
+homeworld: Fortress World
+origin: Sanctioned Psyker
+choices: Pyromancer
+background: Fortress World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents
+note: very new player friendly gun wizard build
+2: Medicae
+4: Muzzle Velocity
+5: BS ; Rapid Reload
+6: BS ; Rapid Fire
+7: AGI ; Psyker Minoris
+8: Unfaltering Fire ; Demolition
+9: U2
+10: Fired Up ; AGI
+11: Firestorm ; Awareness
+12: WIL ; Never Stop Believing
+13: Swift Slaughter ; Backdraft
+14: Psyker Majoris ; Awareness
+15: U3
+17: Reckless Rush
+18: Always Ready
+20: BS
+21: All out ; BS
+22: Wildfire ; Fire Within
+23: Demolition ; Flashfire
+24: AGI ; Psyker Terminus
+25: Armsmaster
+26: Demolition ; AGI
+27: U4
+28: Awareness ; Adaptability
+29: PER ; Psychic Barrage
+30: Molten Beam
+31: Critical Versatility
+32: PER ; Awareness
+33: Distract ; WIL
+34: WIL ; Psyker Extremis
+35: U2
+36: Degraded Defence ; Rack and Ruin
+37: Awareness ; Preferred Targets
+38: BS ; Subtle Manipulation ~Or SR
+39: Sanctic Powers ; Awareness
+40: Extermination ; Contempt for the Weak
+41: BS ; Enough Bullets for Everyone
+42: Shield of the Emperor ; AGI
+43: Exploit Weakness ; Melting Armour
+44: Demolition ; Deadly Aim
+46: Hymns of Hatred ; Demolition
+47: Psalms of Heroes ; Demolition
+48: Blazing Inferno ; AGI
+49: WIL ; Medicae
+50: Vital Points ; Edge of Dawn
+51: Sanctified Slayer ; Medicae
+52: Camaraderie ~Or Broad Expertise ; Motive-Force Overload
+53: Hammer of the Emperor ; WIL
+54: Eager for Battle ~Or Cataclysm ; Eternal Glory

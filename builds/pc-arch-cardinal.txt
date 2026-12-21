@@ -1,0 +1,60 @@
+player: arch-cardinal
+companion: Arch-Cardinal
+author: Revan619
+video: Arch-Cardinal - Trauma stack priest build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Bladedancer > Executioner > Exemplar
+homeworld: Death World
+origin: Ministorum Priest
+background: Death World, Ministorum Priest, Feat of Greatness, Grim Portents
+note: Trauma stack priest build
+2: Medicae
+4: Death Warden
+5: Duelling Mastery ; WS
+6: Blood Oath ; Medicae
+7: WS ; Blood Rush
+8: Demolition ; Wounded Beast
+9: U2
+10: Facing the End ; AGI
+11: Acrobatic Artistry ; Dance Partners
+12: AGI ; Demolition
+13: Litany of Hatred ; Awareness
+14: TGH ; Rising Tempo
+15: U3
+17: Pain Resonance
+18: Anatomy Expert
+20: WS
+21: WS ; Sower of Distress
+22: Reckless Abandon
+23: Does it Hurt? ; Medicae
+24: AGI ; Flensing Faith
+25: Master of Torture
+26: AGI ; Medicae
+27: U3
+28: Perfect Anatomy
+29: TGH ; Demolition
+30: Exsanguination ; CT PER
+31: Fragile Playthings
+32: PER ; Demolition
+33: Racking Weakness
+34: PER ; Litany of Purification
+35: U4
+36: Peak Condition ; Duellist
+37: Medicae ; All-Encompassing Agony
+38: WS ; Power Armour Proficiency
+39: Captive Audience ; Medicae
+40: Destroyer ; Deep Laceration
+41: WS ; Grand Performance
+42: Terrifying Strike ; AGI
+43: Unbearable Presence ; Motive-Force Overload
+44: Awareness ; Extermination
+46: Blade in His Hand ; Awareness
+47: Guillotine ; Awareness
+48: Invigorating Screams ; AGI
+49: PER ; Awareness
+50: Degraded Defence ; Escape Artist
+51: Acute Pain ; Awareness
+52: Race Against Death ; Residual Power
+53: Veil of Blades ; PER
+54: Cataclysm ~Or Eager for battle ; Anticipation

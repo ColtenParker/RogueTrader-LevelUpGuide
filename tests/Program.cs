@@ -36,7 +36,8 @@ internal static class Program
     private static void Logic(string json)
     {
         GuideData guide = GuideData.Parse(json);
-        Check("14 companions", guide.Builds.Count == 14);
+        Check("14 companions", guide.CompanionBuilds.Count() == 14);
+        Check("15 player character builds", guide.PlayerBuilds.Count() == 15);
         Check("every build names its author", guide.Builds.All(b => !string.IsNullOrEmpty(b.Author)));
         foreach (Build b in guide.Builds)
         {
@@ -47,6 +48,8 @@ internal static class Program
             Check($"{b.Companion}: level matches archetype and rank", b.Picks.All(p =>
                 p.Level == p.Rank + new[] { 0, 15, 35 }[b.Careers.FindIndex(c => c.Guid == p.Career)]));
         }
+
+        PlayerBuildChecks(guide);
 
         Build abelard = guide.ForBlueprint("51604d37ac0e499da70e2c4a4f086066");
         Check("finds Abelard by blueprint", abelard?.Companion == "Abelard");
@@ -68,6 +71,39 @@ internal static class Program
         Pick planned = abelard.Find(warrior, 7, "Attribute");
         s = abelard.Suggest(warrior, 7, "Attribute", p => p.Feature != planned.Feature);
         Check("characteristic looks ahead", s.Take.Rank > 7);
+    }
+
+    private static void PlayerBuildChecks(GuideData guide)
+    {
+        foreach (Build b in guide.PlayerBuilds)
+        {
+            Check($"{b.Companion}: no unit blueprint, starts at level 2, has a background",
+                b.Blueprints.Count == 0 && b.JoinLevel == 0 && b.Picks.Min(p => p.Level) == 2 && !string.IsNullOrEmpty(b.Background));
+            Check($"{b.Companion}: id finds it", guide.ForPlayer(b.PlayerId) == b);
+        }
+        Check("player ids are unique", guide.PlayerBuilds.Select(b => b.PlayerId).Distinct().Count() == guide.PlayerBuilds.Count());
+        Check("no id, no build", guide.ForPlayer(null) == null && guide.ForPlayer("") == null && guide.ForPlayer("nope") == null);
+        Check("blueprint lookup never returns a player build",
+            guide.CompanionBuilds.SelectMany(b => b.Blueprints).All(g => !guide.ForBlueprint(g).IsPlayerBuild));
+
+        Build star = guide.ForPlayer("star-child");
+        string soldier = star.Careers[0].Guid, tactician = star.Careers[1].Guid;
+        Check("fits a fresh character", star.Fits(new string[0]));
+        Check("fits its own archetypes", star.Fits(new[] { soldier }) && star.Fits(new[] { soldier, tactician }));
+        Check("does not fit another archetype", !star.Fits(new[] { soldier, "other" }));
+
+        var entries = new List<string>();
+        Check("no choice yet", PlayerChoices.Get(entries, "game1") == null);
+        PlayerChoices.Set(entries, "game1", "star-child");
+        PlayerChoices.Set(entries, "game2", "tax-man");
+        PlayerChoices.Set(entries, "game1", "arch-cardinal");
+        Check("choice per playthrough, last one wins", PlayerChoices.Get(entries, "game1") == "arch-cardinal"
+            && PlayerChoices.Get(entries, "game2") == "tax-man" && entries.Count == 2);
+        PlayerChoices.Set(entries, "game1", null);
+        Check("choice can be cleared", PlayerChoices.Get(entries, "game1") == null && entries.Count == 1);
+        Check("no game, no choice", PlayerChoices.Get(entries, null) == null && PlayerChoices.Get(null, "game2") == null);
+        Check("a game id that is a prefix of another does not match",
+            PlayerChoices.Get(new List<string> { "game22|x" }, "game2") == null);
     }
 
     private static void Hooks(string dll)

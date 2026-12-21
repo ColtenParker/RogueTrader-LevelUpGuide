@@ -1,0 +1,61 @@
+player: fist-of-the-emperor
+companion: Fist of the Emperor
+author: Revan619
+video: Fist of the Emperor - Priest hammer build for obscene damage
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Zealot > Arch-Militant > Exemplar
+homeworld: Forge World
+origin: Ministorum Priest
+choices: Subskin Armour
+background: Forge World (Subskin armour), Ministorum Priest, Feat of Greatness, Grim Portents
+note: Priest hammer build for obscene damage
+2: Carouse
+4: Twofold Zeal
+5: Hunt the Heretic ~Or Blessed Ardour ; WS
+6: Focused Throw ; Carouse
+7: WS ; Litany Of Hatred
+8: Athletics ; Faith over Reason
+9: U3
+10: Enlightened Wrath ; TGH
+11: Come and Be Judged! ; Melee Weapon Specialist
+12: TGH ; Athletics
+13: Knowledge Strikes True ; Lore (Xenos) ~Or Lore (Warp)
+14: STR ; Heavy Armour Proficiency ~Or Power Armour Proficiency
+15: U2
+17: Reckless Rush
+18: Always Ready
+20: WS
+21: All Out ; WS
+22: Wildfire ; Flensing Faith
+23: Athletics ; Flashfire
+24: TGH ; Combat Master
+25: Adaptability
+26: Athletics ; TGH
+27: U4
+28: Lore (Xenos) ~Or Lore (Warp) ; Critical Versatility
+29: STR ; CT PER
+30: Devastating Attack
+31: Distract
+32: PER ; Lore (Xenos) ~Or Lore (Warp)
+33: Preferred Targets ; PER
+34: PER ; Litany of Purification
+35: U2
+36: Peak Condition ; Shatter The Unbroken
+37: Carouse ; Breaking Attack
+38: WS ; Motive-Force Overload
+39: Shockwave ; Carouse
+40: Destroyer ; Exploit Weakness
+41: WS ; Threefold Thunder
+42: Kick ; TGH
+43: Martial Art ; Grenadier ~Or Residual Power
+44: Athletics ; Degraded Defence
+46: Brute Force ; Athletics
+47: Pervasive Echo ; Lore (Xenos) ~Or Lore (Warp)
+48: Focal Point ; TGH
+49: WIL ; Lore (Xenos) ~Or Lore (Warp)
+50: Extermination ; Sundering Throw
+51: Contempt for the Weak ; Lore (Xenos) ~Or Lore (Warp)
+52: Dismantle ; Power Weapon Expert
+53: Shattering ; WIL
+54: Combat Meditation ; Shattered Guard

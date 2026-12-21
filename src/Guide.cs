@@ -32,6 +32,10 @@ namespace LevelUpGuide
 
     public sealed class Build
     {
+        /// <summary>For a player character build: its id, else null. Companion then holds the build's name.</summary>
+        [JsonProperty("player")] public string PlayerId;
+        /// <summary>Player character builds: homeworld, origin, moment of triumph and darkest hour to pick.</summary>
+        [JsonProperty("background")] public string Background;
         [JsonProperty("companion")] public string Companion;
         [JsonProperty("blueprints")] public List<string> Blueprints = new List<string>();
         [JsonProperty("author")] public string Author = "cRPG Bro";
@@ -43,7 +47,12 @@ namespace LevelUpGuide
         [JsonProperty("careers")] public List<CareerRef> Careers = new List<CareerRef>();
         [JsonProperty("picks")] public List<Pick> Picks = new List<Pick>();
 
+        public bool IsPlayerBuild => !string.IsNullOrEmpty(PlayerId);
+
         public bool UsesCareer(string guid) => Careers.Any(c => c.Guid == guid);
+
+        /// <summary>True when every archetype the character already has is one of this build's.</summary>
+        public bool Fits(IEnumerable<string> careersTaken) => careersTaken.All(UsesCareer);
 
         public Pick Find(string career, int rank, string group) =>
             Picks.FirstOrDefault(p => p.Rank == rank && p.Career == career && p.Group == group);
@@ -107,5 +116,39 @@ namespace LevelUpGuide
 
         public Build ForBlueprint(string guid) =>
             guid != null && m_ByBlueprint.TryGetValue(guid, out Build build) ? build : null;
+
+        public IEnumerable<Build> PlayerBuilds => Builds.Where(b => b.IsPlayerBuild);
+
+        public IEnumerable<Build> CompanionBuilds => Builds.Where(b => !b.IsPlayerBuild);
+
+        public Build ForPlayer(string id) =>
+            string.IsNullOrEmpty(id) ? null : PlayerBuilds.FirstOrDefault(b => b.PlayerId == id);
+    }
+
+    /// <summary>
+    /// Which player character build each playthrough uses, stored in the settings as "gameId|buildId" lines
+    /// (the settings file is XML, which cannot hold a dictionary).
+    /// </summary>
+    public static class PlayerChoices
+    {
+        public static string Get(List<string> entries, string gameId)
+        {
+            if (entries == null || string.IsNullOrEmpty(gameId))
+                return null;
+            string prefix = gameId + "|";
+            string entry = entries.LastOrDefault(e => e != null && e.StartsWith(prefix, StringComparison.Ordinal));
+            return entry?.Substring(prefix.Length);
+        }
+
+        /// <summary>buildId null or empty forgets the choice.</summary>
+        public static void Set(List<string> entries, string gameId, string buildId)
+        {
+            if (entries == null || string.IsNullOrEmpty(gameId))
+                return;
+            string prefix = gameId + "|";
+            entries.RemoveAll(e => e == null || e.StartsWith(prefix, StringComparison.Ordinal));
+            if (!string.IsNullOrEmpty(buildId))
+                entries.Add(prefix + buildId);
+        }
     }
 }

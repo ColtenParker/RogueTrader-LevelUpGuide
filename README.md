@@ -2,8 +2,9 @@
 
 Shows which option to take at every level up for each companion, following a themed build per companion: cRPG Bro's YouTube builds for Abelard, Jae and Solomorne,
 and Revan619's patch 1.7 builds for everyone else, chosen for which fits the character better.
+Since 2.0.0 it also guides your own character (the Rogue Trader) with one of 15 builds you choose.
 
-On the level up screen of a companion:
+On the level up screen of a companion, or of your character once you chose a build:
 
 - the build's pick carries the game's own "recommended" mark and is listed first in its group, after your favourites
 - the pick, or the replacement the panel suggests, is already selected when you open the next unfilled slot. Click another option to change it; your own choice is never replaced
@@ -14,9 +15,33 @@ On the level up screen of a companion:
 Moving to the next slot and confirming the level up stay with you, and nothing reaches the character until you confirm.
 Because something is already selected, going back to the archetype list or another page early makes the game ask whether
 to discard it. If a planned pick is not available, the panel says so and
-offers another pick from the same build. The main character and mercenaries are left alone.
+offers another pick from the same build. Mercenaries are left alone.
 
-Options are in the mod manager window (Ctrl+F10): marks on/off, automatic selection on/off, panel on/off, panel size and position.
+Options are in the mod manager window (Ctrl+F10): marks on/off, automatic selection on/off, panel on/off, panel size and position,
+and the build for your character.
+
+## Your character's build
+
+Open your character's level up screen: the panel lists the builds that match the archetypes your character already has.
+Click one to follow it. The choice is kept per playthrough, and **Change** in the panel (or the list in the mod manager
+window) switches it. After choosing, click the slot again to see the marks.
+
+All 15 are Revan619's patch 1.7 builds, picked from the 71 on his sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones he
+rates as the strongest or the most new-player friendly, with every starting archetype covered. The guide starts at level 2;
+the panel shows the homeworld, origin, moment of triumph and darkest hour he used, which you choose at character creation.
+A build only fits a character whose archetypes match it, so choose one before your first level up, or one that matches.
+
+| Starting archetype | Builds |
+|---|---|
+| Officer | Trench Strategist, Commissar General |
+| Soldier | The Star Child, Argenta at Home, The Tax Man, Spells & Shells, Ecclesiarchy Hierophant |
+| Warrior | Imperial Navy Breacher, Land Raider Redeemer |
+| Operative | Lightning Assassin, Primaris-rogue Witch |
+| Bladedancer | Revan's Pyromancer, Arch-Cardinal |
+| Zealot | Fist of the Emperor, Saint's Bulwark |
+
+Where the sheet shortened or misspelt a name it was spelt out. At Imperial Navy Breacher's level 34 his "Dual Weapon Spec"
+is already taken at level 29, so his listed alternative, Shield Mastery, is used.
 
 ## Builds
 
@@ -79,9 +104,24 @@ python -X utf8 tools/fix_caps.py <blueprints.pkl> builds/heinrix.txt builds/yrli
 `CHOSEN` at the top of `revan_import.py` says which of his versions each companion uses; change a title there to switch.
 The import overwrites the files of those companions only.
 
+Player character builds come from the other tab, and `CHOSEN` in `revan_pc_import.py` lists the 15 offered:
+
+```
+python tools/revan_pc_import.py <sheet.xlsx> builds
+./compile.sh <blueprints.pkl>
+```
+
+A player build file has `player: <id>`, `homeworld:`, `origin:` and `choices:` (Forge World implant, psyker discipline,
+Arbitrator type) instead of `blueprint:`. The compiler starts it from those character creation choices.
+
 ## Scripts
 
 - `./test.sh` builds the mod and runs the checks that do not need the game running
 - `./install.sh` builds the mod and copies it into the game's mod folder. Close the game first
 
 To uninstall, delete `UnityModManager/LevelUpGuide` in the game's LocalLow folder.
+
+## License
+
+The code and tools are MIT licensed (see `LICENSE`). The build picks in `builds/` and `src/Data/builds.json` are the work
+of Revan619 and cRPG Bro and belong to them; the license covers the code only.

@@ -1,0 +1,61 @@
+player: revans-pyromancer
+companion: Revan's Pyromancer
+author: Revan619
+video: Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Bladedancer > Executioner > Exemplar
+homeworld: Death World
+origin: Sanctioned Psyker
+choices: Pyromancer
+background: Death World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents
+note: Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)
+2: Medicae
+4: Death Warden
+5: Psyker Minoris ; WS
+6: Blood Oath ; Medicae
+7: WS ; Blood Rush
+8: Demolition ; Body of Flames
+9: U2
+10: Facing the End ; AGI
+11: Acrobatic Artistry ~Or Orchestrate Flames ; Dance Partners
+12: AGI ; Demolition
+13: Wounded Beast ; Carouse
+14: WIL ; Blazing Inferno
+15: U3
+17: Biomancy
+18: Anatomy Expert
+20: WS
+21: WS ; Biophysical Distortion
+22: Orchestrate Flames ~Or Firestorm
+23: Sparks of the Greater Flame ; Medicae
+24: AGI ; Psyker Majoris
+25: Relentless Blaze
+26: AGI ; Medicae
+27: U3
+28: Fire Within
+29: WIL ; Demolition
+30: Inflame ; Blade of Light
+31: Master of Torture
+32: WIL ; Demolition
+33: Sower of Distress
+34: WIL ; Psyker Terminus
+35: U4
+36: Peak Condition ; Rising Tempo
+37: Medicae ; Fragile Playthings
+38: WS ; Power Armour Proficiency
+39: Captive Audience ; Medicae
+40: Destroyer ; Racking Weakness
+41: WS ; Grand Performance
+42: Reckless Abandon ~Or Enfeeble ; AGI
+43: Psyker Extremis ; Motive-Force Overload
+44: Demolition ; Extermination
+46: Duellist ; Demolition
+47: Melting Armour ; Awareness
+48: All-Encompassing Agony ; AGI
+49: WIL ; Awareness
+50: Degraded Defence ; It Takes Two
+51: Backdraft ~Or Deterioration ; Awareness
+52: Bloody Requiem ~Or Sacred Rituals ; Calculated Resolve
+53: Firestorm ~Or Warp Speed, or Molten Beam ; WIL
+54: Eager for Battle ~Or Critical Velocity ; Race Against Death

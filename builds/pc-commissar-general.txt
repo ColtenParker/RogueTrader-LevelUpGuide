@@ -1,0 +1,60 @@
+player: commissar-general
+companion: Commissar General
+author: Revan619
+video: Commissar General (Sebastian Yarrick) - Support pistol build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Officer > Master Tactician > Exemplar
+homeworld: Hive World
+origin: Commissar
+background: Hive World, Commissar, Illustrious Glory, Brand of Shame
+note: Support pistol build
+2: Coercion
+4: Lasting Impression
+5: BS ; Weapon Personalisation
+6: Decisive Response ; BS
+7: Move, Move, Move ; Summary Execution
+8: Focus! ; Coercion
+9: U4
+10: Commerce ; FEL
+11: Personal Oversight ; FEL
+12: Air of Authority ; CT PER
+13: Inspiring Speech ; Commerce
+14: PER ; Let them know Fear!
+15: U1
+17: Linchpin
+18: Reliance
+20: BS
+21: BS ; Joint Offensive
+22: Inspire
+23: Unwavering Motivation ; Coercion
+24: FEL ; One for the Enemies, Two for the Traitors
+25: Hidden Advantage
+26: Coercion ; FEL
+27: U3
+28: Against All Odds
+29: Commerce ~Or Lore (Imperium) ; AGI
+30: Grenadier ~Or Bolt Weapon Prof ; Fervour
+31: Support the advance
+32: AGI ; Commerce ~Or Lore (Imperium)
+33: Personal Involvement
+34: PER ; Motivation
+35: U2
+36: Firebrand ; Leader's assault
+37: Coercion ; Dawn of Victory
+38: BS ; Calculated Resolve
+39: Break Their Ranks! ; Coercion
+40: Eager Subordinates ; Stacking the Deck
+41: BS ; Steel Resolve
+42: Finish the Job ; FEL
+43: Undisputed Advantage ; Motive-Force Overload
+44: Persuasion ~Or Lore (Imperium) ; Degraded Defence
+46: Prepare for an assault! ; Persuasion ~Or Lore (Imperium)
+47: Seize the Initiative ; Persuasion ~Or Lore (Imperium)
+48: Brink of Death ; FEL
+49: PER ; Persuasion ~Or Lore (Imperium)
+50: Eager for Battle ~Or Deadly Aim ; Be Vigilant
+51: Ally coordination ; Persuasion
+52: In the Hero's Footsteps ; Residual Power
+53: Assign Objective ; PER
+54: Extermination ; Primary Objective

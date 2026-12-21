@@ -1,0 +1,60 @@
+player: ecclesiarchy-hierophant
+companion: Ecclesiarchy Hierophant
+author: Revan619
+video: Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Bounty Hunter > Exemplar
+homeworld: Fortress World
+origin: Ministorum Priest
+background: Fortress World, Priest, Feat of Greatness, Grim Portents
+note: Very strong Bolter / Flamer bounty hunter build
+2: Medicae
+4: Muzzle Velocity
+5: BS ; Rapid Reload
+6: BS ; Rapid Fire
+7: AGI ; Litany of Hatred
+8: Unfaltering Fire ; Demolition
+9: U2
+10: Fired Up ; AGI
+11: Concentrated Fire ; Awareness
+12: PER ; Never Stop Believing
+13: Swift Slaughter ; Bolter Weapon Proficiency
+14: Tenets of Retribution ; Awareness
+15: U1
+17: Claim the Bounty
+18: Hunting Surge
+20: BS ; Hail of Steel
+21: BS ; Heightened Concentration
+22: Cull the bold
+23: Flay the bold ; Awareness
+24: AGI ; Flame Weapon Proficiency
+25: Cut to the Chase
+26: Awareness ; AGI
+27: U2
+28: Inspiring Trophy
+29: Demolition ; PER
+30: Flame Weapon Expert ; Ensnare the Prey
+31: Pierce the Armour
+32: PER ; Demolition
+33: Expert Finesse
+34: Litany of Purification ~Or Grenadier
+35: U1
+36: Degraded Defence ; Demolition Engineer
+37: Awareness ; Withdraw
+38: BS ; Motive-Force Overload
+39: Entrench ~Or Dash ; Awareness
+40: Deadly Aim ; Hunter's Ambush
+41: BS ; Point-Blank
+42: Piercing Shot ; AGI
+43: Pierce and Ruin ; Calculated Resolve
+44: Demolition ; Extermination
+46: Rack and Ruin ; Demolition
+47: Enough Bullets for Everyone ; Demolition
+48: Gruesome Kill ; AGI
+49: PER ; Medicae
+50: Vital Points ; Alacrity
+51: Share the Spoils ; Medicae
+52: Savour the Kill ; Residual Power
+53: Controlled Shot ; PER
+54: Eager for Battle ~Or Cataclysm ; Integrity

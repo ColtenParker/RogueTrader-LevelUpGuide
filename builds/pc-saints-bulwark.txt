@@ -1,0 +1,61 @@
+player: saints-bulwark
+companion: Saint’s Bulwark
+author: Revan619
+video: Saint’s Bulwark - Party Tank zealot
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Zealot > Vanguard > Exemplar
+homeworld: Forge World
+origin: Sanctioned Psyker
+choices: Subskin Armour ; Sanctic
+background: Forge World (Subskin armour), Sanctioned Psyker (Sanctic), Apex of Brilliance, Shadow of Torment
+note: Party Tank zealot
+2: Carouse
+4: Blessed Ardour
+5: Let Them Come ; WS
+6: Come and Be Judged! ; Carouse
+7: WS ; Destined
+8: Athletics ; Hunt the Heretic
+9: U1
+10: Pervasive Echo ; TGH
+11: Chain Sweep ; Melee Weapon Specialist
+12: TGH ; Athletics
+13: The Hammer Protects ; Lore (Xenos)
+14: STR ; Heavy Armour Proficiency ~Or Power Armour Proficiency
+15: U3
+17: Wall of Rockcrete ; Psyker Minoris
+18: Centre of Attention
+20: WS
+21: WS ; Enduring Shield
+22: Defensive Stance ; Carouse
+23: Counter Attack Stance ; Psyker Majoris
+24: TGH ; Psyker Terminus
+25: Beacon of Might
+26: Carouse ; TGH
+27: U2
+28: Renitent Beacon
+29: Athletics ; STR
+30: Shield of the Emperor
+31: Wall of Ferrocrete
+32: STR ; Athletics
+33: Taunting Defence
+34: Psyker Extremis
+35: U3
+36: Peak Condition ; Shatter the Unbroken
+37: Carouse ; Taunting Opportunity
+38: WS ; Edge of Dawn
+39: Shockwave ; Carouse
+40: Destroyer ; Punish the Imprudent
+41: WS ; Threefold Thunder
+42: Hammer of the Emperor ; TGH
+43: Resilient Beacon ; Hymns of Hatred
+44: Athletics ; Extermination
+46: Brute Force ; Athletics
+47: Twofold Zeal ; Medicae
+48: Unflinching ; TGH
+49: STR ; Medicae
+50: Degraded Defence ; Thunderstruck
+51: Unyielding Resolve ; Medicae
+52: Wear them Down ; Psalms of Heroes
+53: Shattering ; STR
+54: Combat Meditation ; Shattered Guard

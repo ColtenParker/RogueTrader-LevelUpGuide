@@ -1,0 +1,60 @@
+player: argenta-at-home
+companion: Argenta at Home
+author: Revan619
+video: Argenta at Home - Meme name but insanely OP heavy gunner build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Arch-Militant > Exemplar
+homeworld: Fortress World
+origin: Ministorum Priest
+background: Fortress World, Ministorum Priest, Feat of Greatness, Grim Portents
+note: Meme name but insanely OP heavy gunner build
+2: Medicae
+4: Muzzle Velocity
+5: BS ; Rapid Reload
+6: BS ; Rapid Fire
+7: AGI ; Litany of Hatred
+8: Unfaltering Fire ; Awareness
+9: U2
+10: Fired Up ; AGI
+11: Concentrated Fire ; Awareness
+12: STR ; Never Stop Believing
+13: Swift Slaughter ; Bolter Weapon Proficiency
+14: Heavy Weapon Proficiency ; Demolition
+15: U3
+17: Reckless Rush
+18: Always Ready
+20: BS
+21: Heavy Gunner ; BS
+22: Wildfire ; Breaking Point
+23: Demolition ; Flashfire
+24: AGI ; Overpower
+25: All out
+26: Demolition ; AGI
+27: U4
+28: Awareness ; Adaptability
+29: PER ; Tenets of Retribution
+30: Devastating Attack
+31: Breaking Attack
+32: PER ; Awareness
+33: Critical Versatility ; STR
+34: STR ; Power Armour Proficiency
+35: U2
+36: Degraded Defence ; Rack and Ruin
+37: Awareness ; Dismantle
+38: BS ; Motive-Force Overload
+39: Entrench ; Demolition
+40: Deadly Aim ; Exploit Weakness
+41: BS ; Demolition Engineer
+42: Kick ; AGI
+43: Ingenious ; Residual Power
+44: Demolition ; Extermination
+46: Point-Blank ; Demolition
+47: Enough Bullets for Everyone ; Awareness
+48: Distract ; AGI
+49: PER ; Medicae
+50: Vital Points ; Integrity ~Or Alacrity
+51: Contempt for the weak ; Medicae
+52: Preferred Targets ; High Resistance
+53: Controlled Shot ; PER
+54: Eager for battle ~Or Cataclysm ; Accustomed to Glory

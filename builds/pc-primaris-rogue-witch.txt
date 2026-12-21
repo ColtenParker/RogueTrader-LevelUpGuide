@@ -1,0 +1,63 @@
+player: primaris-rogue-witch
+companion: Primaris-rogue Witch
+author: Revan619
+video: Primaris-rogue Witch - very OP staff caster
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Operative > Overseer > Exemplar
+homeworld: Imperial World
+origin: Sanctioned Psyker
+choices: Telepath
+background: Imperial World (Willpower), Sanctioned Psyker (Telepath), Apex of Brilliance, Grim Portents
+note: very OP staff caster
+2: Medicae
+4: Tide of Excellence
+5: WIL ; Psyker Minoris
+6: Uncanny Sight ; PER
+7: Pyromancy ; Lore (Imperium)
+8: Backdraft ; Pain Channelling
+9: U3 ; Lore (Imperium)
+10: Lore (Warp) ; PER
+11: Ballistics Calculation ; Lore (Warp)
+12: Biomancy ; Second Sight
+13: Fresh Target ; INT
+14: INT ; Psyker Majoris
+15: U2 ~Or IV
+16: Psyber-Raven Proficiency
+17: Strategic Adaptation
+18: Warp Buffer
+19: Overcharge
+20: WIL
+21: Rite of Calibration ; WIL
+22: Enfeeble ; Lore (Imperium)
+23: Psy-Resonator
+24: INT ; Psyker Terminus
+25: Castigating Echoes
+26: INT ; Lore (Imperium)
+27: U2
+28: Weak Hearts ; Fire Within
+29: PER ; Lore (Warp)
+30: Warp Speed
+31: Melting Armour ; Sacred Rituals
+32: PER ; Lore (Warp)
+33: Deterioration
+34: Psyker Extremis
+35: U1
+36: Degraded Defence ; Weak Body, Weak Soul
+37: Lore (Warp) ; Enhanced Augmetics
+38: WIL ; Adrenaline Surge
+39: Sensory Deprivation ; Lore (Warp)
+40: Malign Influence ~Or Peak Condition ; Sacrificial Penance
+41: WIL ; Aftershock
+42: Psychic Assault ~Or Firestorm ; INT
+43: Suppression Factor ; Warp Saturation ~Or Heavy Armour Proficiency
+44: Lore (Imperium) ; Extermination
+46: Continuous Analysis ; Lore (Imperium)
+47: Comprehensive Analysis ; Lore (Xenos)
+48: Mental Breach ; INT
+49: PER ; Lore (Xenos)
+50: Eager for Battle ; Still Mind
+51: Corpus Conversion ; Lore (Xenos)
+52: Passive Learning ; Psychic Barrage
+53: Mind Rupture ~Or Molten Beam ; PER
+54: Cataclysm ; Warp Minds

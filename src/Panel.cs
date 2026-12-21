@@ -23,13 +23,17 @@ namespace LevelUpGuide
         public static UnitProgressionCommonView Window;
 
         private bool m_ShowAll;
+        // The unit whose build is being changed; other units and later windows show their build as usual.
+        private BaseUnitEntity m_ChoosingFor;
+        private bool m_ShowAllBuilds;
+        private Vector2 m_ChooserScroll;
         private bool m_Dragging;
         private Vector2 m_Scroll;
         private string m_ScrolledFor;
         private RectTransform m_ClickBlocker;
         private int m_DrawnFrame;
         private float m_Height;
-        private GUIStyle m_Box, m_Title, m_Pick, m_Text, m_Dim, m_Button;
+        private GUIStyle m_Box, m_Title, m_Pick, m_Text, m_Dim, m_Button, m_Choice;
 
         public static void Create()
         {
@@ -85,6 +89,8 @@ namespace LevelUpGuide
 
         private void OnGUI()
         {
+            if (m_ChoosingFor != null && OpenLevelUp()?.Unit.Value != m_ChoosingFor)
+                m_ChoosingFor = null; // the window closed or shows someone else
             if (!Main.Enabled || !Main.Settings.ShowPanel)
                 return;
             try
@@ -94,7 +100,8 @@ namespace LevelUpGuide
                     return;
                 BaseUnitEntity unit = vm.Unit.Value;
                 Build build = Advisor.BuildFor(unit);
-                if (build != null)
+                // The player character gets the build list until a build is chosen for this playthrough.
+                if (build != null || (Advisor.IsPlayerCharacter(unit) && Main.Guide.PlayerBuilds.Any()))
                     DrawWindow(vm, unit, build);
             }
             catch (ExitGUIException) { throw; }
@@ -145,10 +152,17 @@ namespace LevelUpGuide
             try
             {
                 Settings settings = Main.Settings;
+                // build is null only for the player character without a chosen build
+                bool choosing = build == null || (m_ChoosingFor == unit && build.IsPlayerBuild);
+                string title = settings.PanelCollapsed ? "Guide"
+                    : choosing ? "Choose a build"
+                    : (string.IsNullOrEmpty(build.Author) ? "" : build.Author + "'s ") + build.Companion;
                 GUILayout.BeginHorizontal();
-                GUILayout.Label(settings.PanelCollapsed ? "Guide" : (string.IsNullOrEmpty(build.Author) ? "" : build.Author + "'s ") + build.Companion, m_Title);
+                GUILayout.Label(title, m_Title);
                 GUILayout.FlexibleSpace();
-                if (!settings.PanelCollapsed && GUILayout.Button(m_ShowAll ? "This level" : "Full plan", m_Button))
+                if (!settings.PanelCollapsed && !choosing && build.IsPlayerBuild && GUILayout.Button("Change", m_Button))
+                    m_ChoosingFor = unit;
+                if (!settings.PanelCollapsed && !choosing && GUILayout.Button(m_ShowAll ? "This level" : "Full plan", m_Button))
                     m_ShowAll = !m_ShowAll;
                 if (GUILayout.Button(settings.PanelCollapsed ? "Show" : "Hide", m_Button))
                 {
@@ -157,7 +171,9 @@ namespace LevelUpGuide
                 }
                 GUILayout.EndHorizontal();
 
-                if (!settings.PanelCollapsed)
+                if (!settings.PanelCollapsed && choosing)
+                    DrawChooser(unit, build, screenHeight);
+                else if (!settings.PanelCollapsed)
                 {
                     GUILayout.Label(string.Join("  >  ", build.Careers.Select(c => c.Name).ToArray()), m_Dim);
                     if (m_ShowAll)
@@ -167,6 +183,8 @@ namespace LevelUpGuide
                     GUILayout.Label($"Source: {build.VideoTitle} ({build.VideoDate})", m_Dim);
                     if (!string.IsNullOrEmpty(build.Note))
                         GUILayout.Label(build.Note, m_Dim);
+                    if (!string.IsNullOrEmpty(build.Background))
+                        GUILayout.Label("Background: " + build.Background, m_Dim);
                 }
                 if (Event.current.type == EventType.Repaint)
                     m_Height = GUILayoutUtility.GetLastRect().yMax + m_Box.padding.bottom;
@@ -174,6 +192,44 @@ namespace LevelUpGuide
             }
             catch (ExitGUIException) { throw; }
             catch (Exception e) { Main.Report("panel content", e); }
+        }
+
+        /// <summary>The player character's build list: first the builds that fit the archetypes already taken.</summary>
+        private void DrawChooser(BaseUnitEntity unit, Build current, float screenHeight)
+        {
+            List<string> taken = Advisor.CareersOf(unit);
+            List<Build> all = Main.Guide.PlayerBuilds.ToList();
+            List<Build> fitting = all.Where(b => b.Fits(taken)).ToList();
+            bool showAll = m_ShowAllBuilds || fitting.Count == 0;
+            GUILayout.Label(fitting.Count == 0 ? "No build matches your archetypes, so all builds are listed."
+                : showAll ? "All builds:" : "Builds that match your archetypes:", m_Text);
+            m_ChooserScroll = GUILayout.BeginScrollView(m_ChooserScroll, GUILayout.Height(Mathf.Min(480f, screenHeight * 0.5f)));
+            foreach (Build b in showAll ? all : fitting)
+            {
+                string careers = string.Join(" > ", b.Careers.Select(c => c.Name).ToArray());
+                if (GUILayout.Button($"{(b == current ? "> " : "")}{b.Companion}   ({careers})", m_Choice))
+                {
+                    Main.ChoosePlayerBuild(b);
+                    m_ChoosingFor = null;
+                    m_ShowAll = false;
+                }
+                if (!string.IsNullOrEmpty(b.Note))
+                    GUILayout.Label(b.Note, m_Dim);
+            }
+            GUILayout.EndScrollView();
+            GUILayout.BeginHorizontal();
+            if (fitting.Count > 0 && fitting.Count < all.Count
+                && GUILayout.Button(m_ShowAllBuilds ? "Only matching builds" : "Show all builds", m_Button))
+                m_ShowAllBuilds = !m_ShowAllBuilds;
+            if (current != null && GUILayout.Button("Keep current", m_Button))
+                m_ChoosingFor = null;
+            if (current != null && GUILayout.Button("No build", m_Button))
+            {
+                Main.ChoosePlayerBuild(null);
+                m_ChoosingFor = null;
+            }
+            GUILayout.EndHorizontal();
+            GUILayout.Label("The choice is kept for this playthrough. Click the slot again to see the marks.", m_Dim);
         }
 
         private void DrawCurrent(UnitProgressionVM vm, BaseUnitEntity unit, Build build)
@@ -331,6 +387,8 @@ namespace LevelUpGuide
             m_Pick = new GUIStyle(m_Text) { fontSize = 19, fontStyle = FontStyle.Bold };
             m_Pick.normal.textColor = new Color(0.97f, 0.8f, 0.35f);
             m_Button = new GUIStyle(GUI.skin.button) { fontSize = 13 };
+            m_Choice = new GUIStyle(GUI.skin.button) { fontSize = 14, wordWrap = true, alignment = TextAnchor.MiddleLeft,
+                padding = new RectOffset(8, 8, 5, 5) };
         }
     }
 }

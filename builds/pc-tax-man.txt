@@ -1,0 +1,61 @@
+player: tax-man
+companion: The Tax Man
+author: Revan619
+video: The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Bounty Hunter > Exemplar
+homeworld: Fortress World
+origin: Arbitrator
+choices: Vigilant
+background: Fortress world, Arbitrator (Vigilant), Apex of Brilliance, Grim Portents
+note: Exceptionally strong lasgun / shotgun build
+2: Demolition
+4: Point-Blank
+5: BS ; Demolition Engineer
+6: BS ; Concentrated fire
+7: AGI ; Lawful Intervention
+8: Fired up ; Demolition
+9: U1
+10: Swift Slaughter ; AGI
+11: Rapid Fire ; Coercion
+12: PER ; Never Stop Believing
+13: Unfaltering FIre ; Shield Mastery
+14: Shotgun Mastery ; Coercion
+15: U4
+17: Claim the Bounty
+18: Hunting Surge
+20: BS ; Law and Order
+21: BS ; Heightened Concentration
+22: Cull the bold
+23: Flay the bold ; Demolition
+24: AGI ; Armour-Piercing
+25: Inspiring Trophy
+26: Demolition ; AGI
+27: U2
+28: Cut to the chase
+29: Coercion ; PER
+30: Public Sentencing ; Double Slug
+31: Hunter's Ambush
+32: PER ; Coercion
+33: Pierce the Armour
+34: Mob Justice
+35: U3
+36: Degraded Defence ; Rapid Reload
+37: Demolition ; Share the Spoils
+38: BS ; Grenadier
+39: Entrench ; Demolition
+40: Extermination ; Expert Finesse
+41: BS ; Rack and Ruin
+42: Grisly Adjudication ; AGI
+43: Savour the kill ; Motive-Force Overload
+44: Coercion ; Vital Points
+46: Muzzle Velocity ; Coercion
+47: Enough Bullets for Everyone ; Medicae
+48: Guidance ; AGI
+49: PER ; Medicae
+50: Deadly Aim ; Tenderise
+51: Gruesome Kill ; Medicae
+52: Integrity ~Or Alacrity ; Residual Power
+53: Piercing Shot ; PER
+54: Eager for battle ; Pierce and Ruin

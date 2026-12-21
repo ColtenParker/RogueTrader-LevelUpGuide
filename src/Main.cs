@@ -1,8 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using HarmonyLib;
+using Kingmaker;
+using Kingmaker.EntitySystem.Entities;
 using UnityEngine;
 using UnityModManagerNet;
 
@@ -17,6 +20,8 @@ namespace LevelUpGuide
         public float PanelX = 40f;
         public float PanelY = 140f;
         public float PanelScale = 1f;
+        /// <summary>The player character build of each playthrough, see PlayerChoices.</summary>
+        public List<string> PlayerBuilds = new List<string>();
 
         public override void Save(UnityModManager.ModEntry modEntry) => Save(this, modEntry);
     }
@@ -70,6 +75,52 @@ namespace LevelUpGuide
             return true;
         }
 
+        /// <summary>The playthrough loaded now, or null on the main menu.</summary>
+        public static string GameId => Game.Instance?.Player?.GameId;
+
+        public static Build PlayerBuild() => Guide?.ForPlayer(PlayerChoices.Get(Settings.PlayerBuilds, GameId));
+
+        public static void ChoosePlayerBuild(Build build)
+        {
+            PlayerChoices.Set(Settings.PlayerBuilds, GameId, build?.PlayerId);
+            Advisor.Invalidate();
+            SaveSettings();
+        }
+
+        /// <summary>The player character build list in the mod manager window. The level up panel offers the same.</summary>
+        private static void PlayerBuildGUI()
+        {
+            GUILayout.Space(10);
+            GUILayout.Label("<b>Player character build</b> (for the playthrough that is loaded now)");
+            BaseUnitEntity hero = null;
+            try { hero = Game.Instance?.Player?.MainCharacterOriginalEntity; }
+            catch (Exception) { } // on the main menu there is no player character to look at
+            if (GameId == null || hero == null)
+            {
+                GUILayout.Label("Load a save to choose. You can also choose on your character's level up screen.");
+                return;
+            }
+            Build current = PlayerBuild();
+            GUILayout.Label("Now: " + (current == null ? "none" : $"{current.Author}'s {current.Companion}"));
+            if (current != null && GUILayout.Button("No build for the player character", GUILayout.Width(300)))
+                ChoosePlayerBuild(null);
+            var taken = Advisor.CareersOf(hero);
+            foreach (var group in Guide.PlayerBuilds.GroupBy(b => b.Careers[0].Name))
+            {
+                GUILayout.Label("<b>" + group.Key + "</b>");
+                foreach (Build build in group)
+                {
+                    GUILayout.BeginHorizontal();
+                    string label = (build == current ? "> " : "") + build.Companion;
+                    if (GUILayout.Button(label, GUILayout.Width(300)) && build != current)
+                        ChoosePlayerBuild(build);
+                    GUILayout.Label(string.Join(" > ", build.Careers.Select(c => c.Name).ToArray())
+                        + (build.Fits(taken) ? "" : "   (does not match your archetypes)"));
+                    GUILayout.EndHorizontal();
+                }
+            }
+        }
+
         private static void OnGUI(UnityModManager.ModEntry modEntry)
         {
             Settings.MarkPicks = GUILayout.Toggle(Settings.MarkPicks, " Mark the guide's pick in the level up list");
@@ -87,7 +138,8 @@ namespace LevelUpGuide
             }
             GUILayout.FlexibleSpace();
             GUILayout.EndHorizontal();
-            GUILayout.Label("Builds for: " + string.Join(", ", Guide.Builds.ConvertAll(b => b.Companion).ToArray()));
+            GUILayout.Label("Companion builds: " + string.Join(", ", Guide.CompanionBuilds.Select(b => b.Companion).ToArray()));
+            PlayerBuildGUI();
         }
 
         public static void SaveSettings()

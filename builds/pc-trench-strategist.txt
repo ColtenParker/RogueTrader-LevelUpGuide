@@ -1,0 +1,60 @@
+player: trench-strategist
+companion: Trench Strategist
+author: Revan619
+video: Trench Strategist - New Player friendly buffer
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Officer > Grand Strategist > Exemplar
+homeworld: Imperial World
+origin: Astra Militarum Commander
+background: Imperial World (Fellowship), Astra Militarum Commander, Feat of Greatness, Brand of Shame
+note: New Player friendly buffer
+2: Persuasion ~Or Commerce
+4: Lasting Impression
+5: BS ; Ready to Serve
+6: Decisive Response ; BS
+7: Move Move Move ; Trench Warfare
+8: Focus! ; Persuasion ~Or Commerce
+9: U4
+10: Lore (Imperium) ; FEL
+11: Personal Oversight ; FEL
+12: Air of Authority ; CT PER
+13: Inspiring speech ; Lore (Imperium)
+14: PER ; Doing my Part
+15: U1
+17: Combat Locus Stratagem
+18: Improvised Strategy
+20: BS
+21: Blurred Locus ; BS
+22: Blitz Stratagem
+23: Persuasion ~Or Commerce ; Fire at Will
+24: FEL ; Field of Fire
+25: Personal Combat Zone
+26: FEL ; Persuasion ~Or Commerce
+27: U4
+28: Opening Strategy ; PER
+29: PER ; Lore (Imperium)
+30: Overwhelming Stratagem
+31: Daunting Zone ; Grenadier
+32: Lore (Imperium) ; PER
+33: INT ; Critical Zone
+34: Suppression Fire!
+35: U2
+36: Firebrand ; Seize the Initiative
+37: Medicae ; Sniping Zone
+38: FEL ; Motive-Force Overload
+39: Take Aim! ; Persuasion ~Or Commerce
+40: Eager Subordinates ; Personal Zone
+41: FEL ; Steady!
+42: Killzone Stratagem ; BS
+43: Inescapable Zone ; Calculated Resolve
+44: Persuasion ~Or Commerce ; Degraded Defence
+46: Steel Resolve ; Lore (Imperium)
+47: Be Vigilant! ; Lore (Imperium)
+48: Strongpoint ; BS
+49: INT ; Medicae
+50: Eager for Battle ; Leader's Assault
+51: Adjusting Frontline ; Medicae
+52: No Respite ; Residual Power
+53: Break Their Ranks! ; INT
+54: Attention! ; Prepare for an Assault!

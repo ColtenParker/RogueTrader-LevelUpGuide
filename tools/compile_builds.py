@@ -74,13 +74,16 @@ class Game:
 class Unit:
     """Minimal simulation of a unit's facts: enough to evaluate pools, rank caps and prerequisites."""
 
-    def __init__(self, game, guid):
+    def __init__(self, game, guid=None, start_facts=()):
+        """guid: a companion's unit blueprint. start_facts: a player character's character creation choices."""
         self.g, self.facts, self.level = game, collections.Counter(), 0
         self.joined = []  # (career, rank, group, item) already taken when the companion joins
         # Every unit gets the shared talent pool (weapon training, characteristic training...).
         self.add(next(g for g, p in game.path.items() if p == "Classes/BaseCharacterFeatures.jbp"))
-        for f in game.bp[guid].get("m_AddFacts", []):
+        for f in game.bp[guid].get("m_AddFacts", []) if guid else []:
             self.add(ref(f))
+        for f in start_facts:
+            self.add(f)
         self.joined_ranks = {c: self.facts[c] for c in game.careers if self.facts[c]}
 
     def add(self, g, depth=0):
@@ -210,9 +213,39 @@ def matches(game, option, wanted):
     return n.endswith(wanted) if wanted.startswith("(Upgrade") else norm(n) == norm(wanted)
 
 
+CHARGEN = "Backgrounds/CharacterGeneration/CustomCharacterChargenPath.jbp"
+
+
+def chargen_facts(game, meta, say):
+    """The homeworld, origin and their sub-choices (Forge World implant, psyker discipline...) of a player build.
+    They matter because they add talents and powers to the level up lists."""
+    path = next(g for g, p in game.path.items() if p == CHARGEN)
+    facts = []
+    for key, group in (("homeworld", "ChargenHomeworld"), ("origin", "ChargenOccupation")):
+        hits = [f for grp, f in game.pools(path) if grp == group and norm(game.name(f)) == norm(meta[key])]
+        if len(hits) != 1:
+            say(f"{key} {meta[key]!r} -> {[game.name(h) for h in hits]}")
+            continue
+        facts.append(hits[0])
+    for choice in filter(None, (c.strip() for c in meta.get("choices", "").split(";"))):
+        # "Sanctioned Psyker - Pyromancer" is chosen as "Pyromancer"
+        hits = {f for base in facts for grp, f in game.pools(base)
+                if grp.startswith("Chargen") and norm(game.name(f)).endswith(norm(choice))}
+        if len(hits) != 1:
+            say(f"choice {choice!r} -> {[game.name(h) for h in hits]}")
+            continue
+        facts.append(hits.pop())
+    return facts
+
+
 def compile_build(game, path, problems):
     meta, levels = parse(path)
-    unit = Unit(game, meta["blueprint"])
+    player = meta.get("player")
+    if player:
+        # Level 1 (the archetype's first rank) is chosen during character creation; the build lists it too.
+        unit = Unit(game, start_facts=chargen_facts(game, meta, lambda m: problems.append(f"{path.stem}: {m}")))
+    else:
+        unit = Unit(game, meta["blueprint"])
     careers = career_guids(game, [c.strip() for c in meta["careers"].split(">")], unit)
     start, picks = unit.level, []
     say = lambda m: problems.append(f"{path.stem}: {m}")
@@ -264,11 +297,16 @@ def compile_build(game, path, problems):
     for level in sorted(levels):
         say(f"L{level}: never reached (companion joins at {start}): {levels[level]}")
 
-    # The game has extra unit blueprints per companion for its "start from chapter X" option.
-    folder = game.path[meta["blueprint"]].rsplit("/", 1)[0] + "/"
-    units = sorted(g for g, p in game.path.items() if p.startswith(folder) and "Glaito" not in p and typ(game.bp[g]) == "BlueprintUnit")
-    units.remove(meta["blueprint"])
-    return {"companion": meta["companion"], "blueprints": [meta["blueprint"], *units],
+    if player:
+        blueprints, extra = [], {"player": player, "background": meta.get("background", "")}
+    else:
+        # The game has extra unit blueprints per companion for its "start from chapter X" option.
+        folder = game.path[meta["blueprint"]].rsplit("/", 1)[0] + "/"
+        units = sorted(g for g, p in game.path.items()
+                       if p.startswith(folder) and "Glaito" not in p and typ(game.bp[g]) == "BlueprintUnit")
+        units.remove(meta["blueprint"])
+        blueprints, extra = [meta["blueprint"], *units], {}
+    return {"companion": meta["companion"], **extra, "blueprints": blueprints,
             "author": meta.get("author", "cRPG Bro"), "videoTitle": meta["video"],
             "videoId": meta["videoId"], "videoDate": meta["date"], "note": meta.get("note", ""),
             "joinLevel": start, "careers": [{"guid": c, "name": game.name(c)} for c in careers], "picks": picks}

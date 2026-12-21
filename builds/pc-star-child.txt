@@ -1,0 +1,61 @@
+player: star-child
+companion: The Star Child
+author: Revan619
+video: The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Master Tactician > Exemplar
+homeworld: Voidborn
+origin: Sanctioned Psyker
+choices: Sanctic
+background: Voidborn, Sanctioned Psyker (Sanctic), Apex of Brilliance, Grim Portents
+note: Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
+2: Medicae
+4: Rapid Reload
+5: BS ; Second Sight
+6: BS ; Pyromancy
+7: AGI ; Psyker Minoris
+8: Backdraft ; Awareness
+9: U1
+10: Rack and Ruin ; AGI
+11: Telepathy ; Awareness
+12: PER ; Overclocking Module
+13: Pain Channelling ; Liturgy of Insulation
+14: Psyker Majoris ; Lore (Warp)
+15: U3
+17: Linchpin
+18: Reliance
+20: BS
+21: BS ; Joint Offensive
+22: Inspire
+23: Unwavering Motivation ; Awareness
+24: AGI ; Fire Within
+25: Hidden Advantage
+26: Awareness ; AGI
+27: U3
+28: Personal Involvement
+29: Lore (Warp) ; PER
+30: Psyker Terminus ; Shield of the Emperor
+31: Against All Odds
+32: PER ; Lore (Warp)
+33: Dawn of Victory
+34: PER ; Psyker Extremis
+35: U2
+36: Masterful Display ; Enough Bullets for Everyone
+37: Awareness ; Psychic Barrage
+38: BS ; Be Smart
+39: Hammer of the Emperor ; Awareness
+40: Deathdealer ; Stacking the Deck
+41: BS ; Fired Up
+42: Fervour ; AGI
+43: Brink of Death ; Calculated Resolve
+44: Lore (Warp) ; Extermination ~Or Degraded Defence
+46: Sanctified Slayer ; Lore (Warp)
+47: Point-Blank ; Lore (Warp)
+48: Psalms of Heroes ; AGI
+49: PER ; Lore (Imperium)
+50: Know-it-all ; Hymns of Hatred
+51: Undisputed Advantage ; Lore (Imperium)
+52: Camaraderie ~Or Sacred Rituals ; Motive-Force Overload
+53: Finish the Job ; PER
+54: Vital Points ; Bloody Mess
