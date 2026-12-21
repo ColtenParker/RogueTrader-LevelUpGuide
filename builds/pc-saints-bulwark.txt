@@ -9,6 +9,11 @@ homeworld: Forge World
 origin: Sanctioned Psyker
 choices: Subskin Armour ; Sanctic
 background: Forge World (Subskin armour), Sanctioned Psyker (Sanctic), Apex of Brilliance, Shadow of Torment
+homeworldText: Forge World (Subskin Armour)
+originText: Sanctioned Psyker (Sanctic)
+triumph: Apex of Brilliance
+darkest: Shadow of Torment
+stats: Weapon Skill + 2 / Strength +2 / Toughness +2
 note: Party Tank zealot
 2: Carouse
 4: Blessed Ardour

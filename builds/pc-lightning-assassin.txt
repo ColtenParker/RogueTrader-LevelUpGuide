@@ -8,6 +8,11 @@ careers: Operative > Assassin > Exemplar
 homeworld: Fortress World
 origin: Crime Lord
 background: Fortress World, Crime Lord, Illustrious Glory, Grim Portents
+homeworldText: Fortress World
+originText: Crime Lord
+triumph: Illustrious Glory
+darkest: Grim Portents
+stats: Ballistic Skill +2 / Agility +2 / Intelligence +2
 note: Arc rifle assassin build (very strong)
 2: Medicae
 4: Uncanny Sight

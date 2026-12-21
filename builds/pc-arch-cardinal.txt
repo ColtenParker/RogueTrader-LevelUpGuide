@@ -8,6 +8,11 @@ careers: Bladedancer > Executioner > Exemplar
 homeworld: Death World
 origin: Ministorum Priest
 background: Death World, Ministorum Priest, Feat of Greatness, Grim Portents
+homeworldText: Death World
+originText: Ministorum Priest
+triumph: Feat of Greatness
+darkest: Grim Portents
+stats: Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38
 note: Trauma stack priest build
 2: Medicae
 4: Death Warden

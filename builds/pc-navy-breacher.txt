@@ -8,6 +8,11 @@ careers: Warrior > Arch-Militant > Exemplar
 homeworld: Death World
 origin: Navy Officer
 background: Death World, Navy Officer, Feat of Greatness, Grim Portents
+homeworldText: Death World
+originText: Navy Officer
+triumph: Feat of Greatness
+darkest: Grim Portents
+stats: Weapon Skill +2 / Strength +2 / Toughness +2
 note: Tanky offensive frontline (new player friendly)
 2: Medicae
 4: Thick skin

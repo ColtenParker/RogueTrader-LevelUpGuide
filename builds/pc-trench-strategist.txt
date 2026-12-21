@@ -8,6 +8,11 @@ careers: Officer > Grand Strategist > Exemplar
 homeworld: Imperial World
 origin: Astra Militarum Commander
 background: Imperial World (Fellowship), Astra Militarum Commander, Feat of Greatness, Brand of Shame
+homeworldText: Imperial World (Fellowship)
+originText: Astra Militarum Commander
+triumph: Feat of Greatness
+darkest: Brand of Shame
+stats: Ballistic Skill +2 / Perception +2 / Fellowship +2
 note: New Player friendly buffer
 2: Persuasion ~Or Commerce
 4: Lasting Impression

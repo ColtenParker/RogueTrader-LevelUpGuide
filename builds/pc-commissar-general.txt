@@ -8,6 +8,11 @@ careers: Officer > Master Tactician > Exemplar
 homeworld: Hive World
 origin: Commissar
 background: Hive World, Commissar, Illustrious Glory, Brand of Shame
+homeworldText: Hive World
+originText: Commissar
+triumph: Illustrious Glory
+darkest: Brand of Shame
+stats: +2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)
 note: Support pistol build
 2: Coercion
 4: Lasting Impression

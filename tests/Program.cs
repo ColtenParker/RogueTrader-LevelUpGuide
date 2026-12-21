@@ -80,6 +80,9 @@ internal static class Program
             Check($"{b.Companion}: no unit blueprint, starts at level 2, has a background",
                 b.Blueprints.Count == 0 && b.JoinLevel == 0 && b.Picks.Min(p => p.Level) == 2 && !string.IsNullOrEmpty(b.Background));
             Check($"{b.Companion}: id finds it", guide.ForPlayer(b.PlayerId) == b);
+            Check($"{b.Companion}: says what to pick in character creation", b.Chargen != null
+                && new[] { b.Chargen.Homeworld, b.Chargen.Origin, b.Chargen.Triumph, b.Chargen.Darkest, b.Chargen.Stats }
+                    .All(x => !string.IsNullOrEmpty(x)));
         }
         Check("player ids are unique", guide.PlayerBuilds.Select(b => b.PlayerId).Distinct().Count() == guide.PlayerBuilds.Count());
         Check("no id, no build", guide.ForPlayer(null) == null && guide.ForPlayer("") == null && guide.ForPlayer("nope") == null);
@@ -118,7 +121,7 @@ internal static class Program
             types = e.Types.Where(t => t != null).ToArray();
         }
         var patches = types.Where(t => t.GetCustomAttributes<HarmonyPatch>().Any()).ToList();
-        Check("found the patch classes", patches.Count == 6);
+        Check("found the patch classes", patches.Count == 10);
         foreach (Type patch in patches)
         {
             try

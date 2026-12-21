@@ -45,7 +45,9 @@ namespace LevelUpGuide
         {
             if (unit == null || !unit.IsMainCharacter)
                 return false;
-            BaseUnitEntity original = Game.Instance?.Player?.MainCharacterOriginalEntity;
+            BaseUnitEntity original;
+            try { original = Game.Instance?.Player?.MainCharacterOriginalEntity; }
+            catch (System.NullReferenceException) { return false; } // main menu or character creation: no game yet
             return original != null && (unit == original || unit.CopyOf.Entity == original);
         }
 

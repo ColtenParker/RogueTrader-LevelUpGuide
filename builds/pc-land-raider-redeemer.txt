@@ -9,6 +9,11 @@ homeworld: Forge World
 origin: Sanctioned Psyker
 choices: Subskin Armour ; Pyromancer
 background: Forge World (Subskin armour), Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents
+homeworldText: Forge World (Subskin Armour)
+originText: Sanctioned Psyker (Pyromancer)
+triumph: Illustrious Glory
+darkest: Grim Portents
+stats: WS +2 / Str +2 / Tgh +2
 note: Tank Pyro Build (very new player friendly)
 2: Medicae
 4: Thick Skin

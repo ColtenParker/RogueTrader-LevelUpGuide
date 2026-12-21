@@ -80,6 +80,7 @@ def read(ws, r, j):
                 levels[int(m[1])] = [ws.cell(rr, col + 1).value, ws.cell(rr, col + 2).value]
     background = {k: ws.cell(r + 1, j + off).value for k, off in
                   (("homeworld", 1), ("origin", 4), ("triumph", 7), ("darkest", 9))}
+    background["stats"] = ws.cell(r + 2, j + 1).value
     return careers, levels, background
 
 
@@ -104,6 +105,11 @@ def main():
             lines.append("choices: " + " ; ".join(subs))
         background = f"{bg['homeworld']}, {bg['origin']}, {bg['triumph']}, {bg['darkest']}"
         lines.append(f"background: {background}")
+        # what to pick in character creation, shown by the panel there, in the game's spelling
+        shown = lambda base, sub: base + (f" ({SUBCHOICES.get(sub, sub.title())})" if sub else "")
+        lines += [f"homeworldText: {shown(HOMEWORLDS[home], home_sub)}", f"originText: {shown(ORIGINS[origin], origin_sub)}",
+                  f"triumph: {str(bg['triumph']).strip()}", f"darkest: {str(bg['darkest']).strip()}",
+                  "stats: " + " ".join(str(bg["stats"] or "").split())]
         if desc.strip():
             lines.append("note: " + desc.strip())
         for lv in sorted(levels):

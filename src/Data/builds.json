@@ -6490,6 +6490,13 @@
    "companion": "Arch-Cardinal",
    "player": "arch-cardinal",
    "background": "Death World, Ministorum Priest, Feat of Greatness, Grim Portents",
+   "chargen": {
+    "homeworld": "Death World",
+    "origin": "Ministorum Priest",
+    "triumph": "Feat of Greatness",
+    "darkest": "Grim Portents",
+    "stats": "Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Arch-Cardinal - Trauma stack priest build",
@@ -7191,6 +7198,13 @@
    "companion": "Argenta at Home",
    "player": "argenta-at-home",
    "background": "Fortress World, Ministorum Priest, Feat of Greatness, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Ministorum Priest",
+    "triumph": "Feat of Greatness",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Argenta at Home - Meme name but insanely OP heavy gunner build",
@@ -7909,6 +7923,13 @@
    "companion": "Commissar General",
    "player": "commissar-general",
    "background": "Hive World, Commissar, Illustrious Glory, Brand of Shame",
+   "chargen": {
+    "homeworld": "Hive World",
+    "origin": "Commissar",
+    "triumph": "Illustrious Glory",
+    "darkest": "Brand of Shame",
+    "stats": "+2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Commissar General (Sebastian Yarrick) - Support pistol build",
@@ -8617,6 +8638,13 @@
    "companion": "Ecclesiarchy Hierophant",
    "player": "ecclesiarchy-hierophant",
    "background": "Fortress World, Priest, Feat of Greatness, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Ministorum Priest",
+    "triumph": "Feat of Greatness",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build",
@@ -9320,6 +9348,13 @@
    "companion": "Fist of the Emperor",
    "player": "fist-of-the-emperor",
    "background": "Forge World (Subskin armour), Ministorum Priest, Feat of Greatness, Grim Portents",
+   "chargen": {
+    "homeworld": "Forge World (Subskin Armour)",
+    "origin": "Ministorum Priest",
+    "triumph": "Feat of Greatness",
+    "darkest": "Grim Portents",
+    "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Fist of the Emperor - Priest hammer build for obscene damage",
@@ -10045,6 +10080,13 @@
    "companion": "Land Raider Redeemer",
    "player": "land-raider-redeemer",
    "background": "Forge World (Subskin armour), Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents",
+   "chargen": {
+    "homeworld": "Forge World (Subskin Armour)",
+    "origin": "Sanctioned Psyker (Pyromancer)",
+    "triumph": "Illustrious Glory",
+    "darkest": "Grim Portents",
+    "stats": "WS +2 / Str +2 / Tgh +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Land Raider Redeemer - Tank Pyro Build (very new player friendly)",
@@ -10749,6 +10791,13 @@
    "companion": "Lightning Assassin",
    "player": "lightning-assassin",
    "background": "Fortress World, Crime Lord, Illustrious Glory, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Crime Lord",
+    "triumph": "Illustrious Glory",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2 / Agility +2 / Intelligence +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Lightning Assassin - Arc rifle assassin build (very strong)",
@@ -11458,6 +11507,13 @@
    "companion": "Imperial Navy Breacher",
    "player": "navy-breacher",
    "background": "Death World, Navy Officer, Feat of Greatness, Grim Portents",
+   "chargen": {
+    "homeworld": "Death World",
+    "origin": "Navy Officer",
+    "triumph": "Feat of Greatness",
+    "darkest": "Grim Portents",
+    "stats": "Weapon Skill +2 / Strength +2 / Toughness +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Imperial Navy Breacher - Tanky offensive frontline (new player friendly)",
@@ -12177,6 +12233,13 @@
    "companion": "Primaris-rogue Witch",
    "player": "primaris-rogue-witch",
    "background": "Imperial World (Willpower), Sanctioned Psyker (Telepath), Apex of Brilliance, Grim Portents",
+   "chargen": {
+    "homeworld": "Imperial World (Willpower)",
+    "origin": "Sanctioned Psyker (Telepath)",
+    "triumph": "Apex of Brilliance",
+    "darkest": "Grim Portents",
+    "stats": "Intelligence +2 / Perception +2 / Willpower +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Primaris-rogue Witch - very OP staff caster",
@@ -12906,6 +12969,13 @@
    "companion": "Revan's Pyromancer",
    "player": "revans-pyromancer",
    "background": "Death World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents",
+   "chargen": {
+    "homeworld": "Death World",
+    "origin": "Sanctioned Psyker (Pyromancer)",
+    "triumph": "Illustrious Glory",
+    "darkest": "Grim Portents",
+    "stats": "+2 WS / +2 AGL / +2 PER (Old fire tsunami build updated)"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)",
@@ -13613,6 +13683,13 @@
    "companion": "Saint’s Bulwark",
    "player": "saints-bulwark",
    "background": "Forge World (Subskin armour), Sanctioned Psyker (Sanctic), Apex of Brilliance, Shadow of Torment",
+   "chargen": {
+    "homeworld": "Forge World (Subskin Armour)",
+    "origin": "Sanctioned Psyker (Sanctic)",
+    "triumph": "Apex of Brilliance",
+    "darkest": "Shadow of Torment",
+    "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Saint’s Bulwark - Party Tank zealot",
@@ -14314,6 +14391,13 @@
    "companion": "Spells & Shells",
    "player": "spells-and-shells",
    "background": "Fortress World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Sanctioned Psyker (Pyromancer)",
+    "triumph": "Illustrious Glory",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Spells & Shells (Formally Lina the Slayer) - very new player friendly gun wizard build",
@@ -15033,6 +15117,13 @@
    "companion": "The Star Child",
    "player": "star-child",
    "background": "Voidborn, Sanctioned Psyker (Sanctic), Apex of Brilliance, Grim Portents",
+   "chargen": {
+    "homeworld": "Voidborn",
+    "origin": "Sanctioned Psyker (Sanctic)",
+    "triumph": "Apex of Brilliance",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2 / Agility +2 / Perception +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)",
@@ -15735,6 +15826,13 @@
    "companion": "The Tax Man",
    "player": "tax-man",
    "background": "Fortress world, Arbitrator (Vigilant), Apex of Brilliance, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Arbitrator (Vigilant)",
+    "triumph": "Apex of Brilliance",
+    "darkest": "Grim Portents",
+    "stats": "BS +2 / Agility +2 / Perception +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build",
@@ -16436,6 +16534,13 @@
    "companion": "Trench Strategist",
    "player": "trench-strategist",
    "background": "Imperial World (Fellowship), Astra Militarum Commander, Feat of Greatness, Brand of Shame",
+   "chargen": {
+    "homeworld": "Imperial World (Fellowship)",
+    "origin": "Astra Militarum Commander",
+    "triumph": "Feat of Greatness",
+    "darkest": "Brand of Shame",
+    "stats": "Ballistic Skill +2 / Perception +2 / Fellowship +2"
+   },
    "blueprints": [],
    "author": "Revan619",
    "videoTitle": "Trench Strategist - New Player friendly buffer",

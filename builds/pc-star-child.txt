@@ -9,6 +9,11 @@ homeworld: Voidborn
 origin: Sanctioned Psyker
 choices: Sanctic
 background: Voidborn, Sanctioned Psyker (Sanctic), Apex of Brilliance, Grim Portents
+homeworldText: Voidborn
+originText: Sanctioned Psyker (Sanctic)
+triumph: Apex of Brilliance
+darkest: Grim Portents
+stats: Ballistic Skill +2 / Agility +2 / Perception +2
 note: Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
 2: Medicae
 4: Rapid Reload

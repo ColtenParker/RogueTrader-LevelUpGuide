@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Kingmaker.EntitySystem.Entities;
+using Kingmaker.UI.MVVM.VM.CharGen;
 using Kingmaker.UI.MVVM.View.ServiceWindows.CharacterInfo.Sections.Careers.Common;
 using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers;
 using Kingmaker.UI.MVVM.VM.ServiceWindows.CharacterInfo.Sections.Careers.CareerPath;
@@ -22,10 +23,14 @@ namespace LevelUpGuide
         /// <summary>The level up window that was opened last. Unity makes it compare equal to null once destroyed.</summary>
         public static UnitProgressionCommonView Window;
 
+        /// <summary>Character creation for a new game while it is open, else null. Set by CharGenOpenedPatch.</summary>
+        public static CharGenVM CharGen;
+
         private bool m_ShowAll;
         // The unit whose build is being changed; other units and later windows show their build as usual.
         private BaseUnitEntity m_ChoosingFor;
         private bool m_ShowAllBuilds;
+        private bool m_ChoosingInCharGen;
         private Vector2 m_ChooserScroll;
         private bool m_Dragging;
         private Vector2 m_Scroll;
@@ -82,6 +87,7 @@ namespace LevelUpGuide
 
         public static void Remove()
         {
+            CharGen = null;
             if (s_Instance != null)
                 Destroy(s_Instance.gameObject);
             s_Instance = null;
@@ -97,18 +103,25 @@ namespace LevelUpGuide
             {
                 UnitProgressionVM vm = OpenLevelUp();
                 if (vm == null)
+                {
+                    if (CharGen != null && CharGen.IsMainCharacter.Value && Main.Guide.PlayerBuilds.Any())
+                        DrawWindow(DrawCharGenContent);
+                    else
+                        m_ChoosingInCharGen = false;
                     return;
+                }
                 BaseUnitEntity unit = vm.Unit.Value;
                 Build build = Advisor.BuildFor(unit);
                 // The player character gets the build list until a build is chosen for this playthrough.
                 if (build != null || (Advisor.IsPlayerCharacter(unit) && Main.Guide.PlayerBuilds.Any()))
-                    DrawWindow(vm, unit, build);
+                    DrawWindow(screenHeight => DrawContent(vm, unit, build, screenHeight));
             }
             catch (ExitGUIException) { throw; }
             catch (Exception e) { Main.Report("panel", e); }
         }
 
-        private void DrawWindow(UnitProgressionVM vm, BaseUnitEntity unit, Build build)
+        /// <summary>The movable window; content draws inside it and gets the screen height in panel units.</summary>
+        private void DrawWindow(Action<float> content)
         {
             MakeStyles();
             Settings settings = Main.Settings;
@@ -123,7 +136,7 @@ namespace LevelUpGuide
                     Mathf.Clamp(settings.PanelX, 0f, Mathf.Max(0f, screenWidth - width)),
                     Mathf.Clamp(settings.PanelY, 0f, Mathf.Max(0f, screenHeight - 60f)),
                     width, 0f);
-                Rect moved = GUILayout.Window(WindowId, rect, id => DrawContent(vm, unit, build, screenHeight),
+                Rect moved = GUILayout.Window(WindowId, rect, id => DrawFrame(content, screenHeight),
                     GUIContent.none, m_Box, GUILayout.Width(width));
                 if (moved.x != rect.x || moved.y != rect.y)
                 {
@@ -146,33 +159,58 @@ namespace LevelUpGuide
             finally { GUI.matrix = before; }
         }
 
-        private void DrawContent(UnitProgressionVM vm, BaseUnitEntity unit, Build build, float screenHeight)
+        private void DrawFrame(Action<float> content, float screenHeight)
         {
             // Unity calls this after OnGUI returned, so it needs its own guard.
             try
             {
+                content(screenHeight);
+                if (Event.current.type == EventType.Repaint)
+                    m_Height = GUILayoutUtility.GetLastRect().yMax + m_Box.padding.bottom;
+                GUI.DragWindow();
+            }
+            catch (ExitGUIException) { throw; }
+            catch (Exception e) { Main.Report("panel content", e); }
+        }
+
+        /// <summary>The title row: the title, extra buttons while open, and Hide/Show.</summary>
+        private void DrawTitle(string title, Action buttons)
+        {
+            Settings settings = Main.Settings;
+            GUILayout.BeginHorizontal();
+            GUILayout.Label(settings.PanelCollapsed ? "Guide" : title, m_Title);
+            GUILayout.FlexibleSpace();
+            if (!settings.PanelCollapsed)
+                buttons?.Invoke();
+            if (GUILayout.Button(settings.PanelCollapsed ? "Show" : "Hide", m_Button))
+            {
+                settings.PanelCollapsed = !settings.PanelCollapsed;
+                Main.SaveSettings();
+            }
+            GUILayout.EndHorizontal();
+        }
+
+        private static string TitleOf(Build build) =>
+            (string.IsNullOrEmpty(build.Author) ? "" : build.Author + "'s ") + build.Companion;
+
+        private void DrawContent(UnitProgressionVM vm, BaseUnitEntity unit, Build build, float screenHeight)
+        {
                 Settings settings = Main.Settings;
                 // build is null only for the player character without a chosen build
                 bool choosing = build == null || (m_ChoosingFor == unit && build.IsPlayerBuild);
-                string title = settings.PanelCollapsed ? "Guide"
-                    : choosing ? "Choose a build"
-                    : (string.IsNullOrEmpty(build.Author) ? "" : build.Author + "'s ") + build.Companion;
-                GUILayout.BeginHorizontal();
-                GUILayout.Label(title, m_Title);
-                GUILayout.FlexibleSpace();
-                if (!settings.PanelCollapsed && !choosing && build.IsPlayerBuild && GUILayout.Button("Change", m_Button))
-                    m_ChoosingFor = unit;
-                if (!settings.PanelCollapsed && !choosing && GUILayout.Button(m_ShowAll ? "This level" : "Full plan", m_Button))
-                    m_ShowAll = !m_ShowAll;
-                if (GUILayout.Button(settings.PanelCollapsed ? "Show" : "Hide", m_Button))
+                DrawTitle(choosing ? "Choose a build" : TitleOf(build), () =>
                 {
-                    settings.PanelCollapsed = !settings.PanelCollapsed;
-                    Main.SaveSettings();
-                }
-                GUILayout.EndHorizontal();
+                    if (choosing)
+                        return;
+                    if (build.IsPlayerBuild && GUILayout.Button("Change", m_Button))
+                        m_ChoosingFor = unit;
+                    if (GUILayout.Button(m_ShowAll ? "This level" : "Full plan", m_Button))
+                        m_ShowAll = !m_ShowAll;
+                });
 
                 if (!settings.PanelCollapsed && choosing)
-                    DrawChooser(unit, build, screenHeight);
+                    DrawChooser(Advisor.CareersOf(unit), build, screenHeight, Main.ChoosePlayerBuild,
+                        "The choice is kept for this playthrough. Click the slot again to see the marks.");
                 else if (!settings.PanelCollapsed)
                 {
                     GUILayout.Label(string.Join("  >  ", build.Careers.Select(c => c.Name).ToArray()), m_Dim);
@@ -186,22 +224,59 @@ namespace LevelUpGuide
                     if (!string.IsNullOrEmpty(build.Background))
                         GUILayout.Label("Background: " + build.Background, m_Dim);
                 }
-                if (Event.current.type == EventType.Repaint)
-                    m_Height = GUILayoutUtility.GetLastRect().yMax + m_Box.padding.bottom;
-                GUI.DragWindow();
-            }
-            catch (ExitGUIException) { throw; }
-            catch (Exception e) { Main.Report("panel content", e); }
         }
 
-        /// <summary>The player character's build list: first the builds that fit the archetypes already taken.</summary>
-        private void DrawChooser(BaseUnitEntity unit, Build current, float screenHeight)
+        /// <summary>
+        /// Character creation: choose a build, then see what to pick in each step. The build is kept for the new game.
+        /// </summary>
+        private void DrawCharGenContent(float screenHeight)
         {
-            List<string> taken = Advisor.CareersOf(unit);
+            Build build = Main.PendingBuild();
+            bool choosing = build == null || m_ChoosingInCharGen;
+            DrawTitle(choosing ? "Choose a build" : TitleOf(build), () =>
+            {
+                if (!choosing && GUILayout.Button("Change", m_Button))
+                    m_ChoosingInCharGen = true;
+            });
+            if (Main.Settings.PanelCollapsed)
+                return;
+            if (choosing)
+            {
+                DrawChooser(null, build, screenHeight, Main.ChooseForNewGame,
+                    "The build is kept for the game you are creating. Level ups are guided from level 2.");
+                return;
+            }
+            GUILayout.Label("Pick in character creation:", m_Text);
+            ChargenInfo chargen = build.Chargen ?? new ChargenInfo();
+            DrawStep("Homeworld", chargen.Homeworld);
+            DrawStep("Origin", chargen.Origin);
+            DrawStep("Moment of triumph", chargen.Triumph);
+            DrawStep("Darkest hour", chargen.Darkest);
+            DrawStep("Archetype", build.Careers[0].Name);
+            DrawStep("Characteristics", chargen.Stats);
+            GUILayout.Label(string.Join("  >  ", build.Careers.Select(c => c.Name).ToArray()), m_Dim);
+            DrawUpcoming(build, 1, 3);
+            GUILayout.Label($"Source: {build.VideoTitle} ({build.VideoDate})", m_Dim);
+            GUILayout.Label("The build is kept for the game you are creating. Level ups are guided from level 2.", m_Dim);
+        }
+
+        private void DrawStep(string step, string pick)
+        {
+            if (!string.IsNullOrEmpty(pick))
+                GUILayout.Label($"{step}: {pick}", m_Text);
+        }
+
+        /// <summary>
+        /// The player character build list: first the builds that fit the archetypes already taken.
+        /// taken is null in character creation, where every build is open.
+        /// </summary>
+        private void DrawChooser(List<string> taken, Build current, float screenHeight, Action<Build> choose, string footer)
+        {
             List<Build> all = Main.Guide.PlayerBuilds.ToList();
-            List<Build> fitting = all.Where(b => b.Fits(taken)).ToList();
+            List<Build> fitting = taken == null ? all : all.Where(b => b.Fits(taken)).ToList();
             bool showAll = m_ShowAllBuilds || fitting.Count == 0;
-            GUILayout.Label(fitting.Count == 0 ? "No build matches your archetypes, so all builds are listed."
+            GUILayout.Label(taken == null ? "Builds for your character:"
+                : fitting.Count == 0 ? "No build matches your archetypes, so all builds are listed."
                 : showAll ? "All builds:" : "Builds that match your archetypes:", m_Text);
             m_ChooserScroll = GUILayout.BeginScrollView(m_ChooserScroll, GUILayout.Height(Mathf.Min(480f, screenHeight * 0.5f)));
             foreach (Build b in showAll ? all : fitting)
@@ -209,8 +284,8 @@ namespace LevelUpGuide
                 string careers = string.Join(" > ", b.Careers.Select(c => c.Name).ToArray());
                 if (GUILayout.Button($"{(b == current ? "> " : "")}{b.Companion}   ({careers})", m_Choice))
                 {
-                    Main.ChoosePlayerBuild(b);
-                    m_ChoosingFor = null;
+                    choose(b);
+                    EndChoosing();
                     m_ShowAll = false;
                 }
                 if (!string.IsNullOrEmpty(b.Note))
@@ -222,14 +297,20 @@ namespace LevelUpGuide
                 && GUILayout.Button(m_ShowAllBuilds ? "Only matching builds" : "Show all builds", m_Button))
                 m_ShowAllBuilds = !m_ShowAllBuilds;
             if (current != null && GUILayout.Button("Keep current", m_Button))
-                m_ChoosingFor = null;
+                EndChoosing();
             if (current != null && GUILayout.Button("No build", m_Button))
             {
-                Main.ChoosePlayerBuild(null);
-                m_ChoosingFor = null;
+                choose(null);
+                EndChoosing();
             }
             GUILayout.EndHorizontal();
-            GUILayout.Label("The choice is kept for this playthrough. Click the slot again to see the marks.", m_Dim);
+            GUILayout.Label(footer, m_Dim);
+        }
+
+        private void EndChoosing()
+        {
+            m_ChoosingFor = null;
+            m_ChoosingInCharGen = false;
         }
 
         private void DrawCurrent(UnitProgressionVM vm, BaseUnitEntity unit, Build build)

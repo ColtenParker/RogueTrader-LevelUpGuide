@@ -70,6 +70,7 @@ namespace LevelUpGuide
                 s_Harmony.UnpatchAll(s_Harmony.Id);
                 s_Harmony = null;
                 Panel.Remove();
+                ForgetPendingBuild(); // the patches that would end character creation properly are gone
             }
             Enabled = enable;
             return true;
@@ -83,6 +84,42 @@ namespace LevelUpGuide
         public static void ChoosePlayerBuild(Build build)
         {
             PlayerChoices.Set(Settings.PlayerBuilds, GameId, build?.PlayerId);
+            Advisor.Invalidate();
+            SaveSettings();
+        }
+
+        // The build chosen in character creation, before the new game has an id. Kept in memory only, so a crash or
+        // a closed game never carries it to another playthrough.
+        private static string s_PendingBuild;
+        private static bool s_CharGenCompleted;
+
+        public static Build PendingBuild() => Guide?.ForPlayer(s_PendingBuild);
+
+        public static void ChooseForNewGame(Build build) => s_PendingBuild = build?.PlayerId;
+
+        /// <summary>Character creation opened or closed without starting the game: forget its choice.</summary>
+        public static void ForgetPendingBuild()
+        {
+            s_PendingBuild = null;
+            s_CharGenCompleted = false;
+        }
+
+        /// <summary>The player confirmed character creation; the new game is about to start.</summary>
+        public static void CharGenCompleted() => s_CharGenCompleted = true;
+
+        public static bool IsCharGenCompleted => s_CharGenCompleted;
+
+        /// <summary>
+        /// Called when a new game has created its id. Only a game started from a completed character creation takes
+        /// the build chosen there; either way the choice is used up.
+        /// </summary>
+        public static void ApplyPendingBuild()
+        {
+            string pending = s_CharGenCompleted ? s_PendingBuild : null, gameId = GameId;
+            ForgetPendingBuild();
+            if (string.IsNullOrEmpty(pending) || gameId == null)
+                return;
+            PlayerChoices.Set(Settings.PlayerBuilds, gameId, pending);
             Advisor.Invalidate();
             SaveSettings();
         }

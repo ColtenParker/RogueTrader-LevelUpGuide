@@ -9,6 +9,11 @@ homeworld: Fortress World
 origin: Arbitrator
 choices: Vigilant
 background: Fortress world, Arbitrator (Vigilant), Apex of Brilliance, Grim Portents
+homeworldText: Fortress World
+originText: Arbitrator (Vigilant)
+triumph: Apex of Brilliance
+darkest: Grim Portents
+stats: BS +2 / Agility +2 / Perception +2
 note: Exceptionally strong lasgun / shotgun build
 2: Demolition
 4: Point-Blank

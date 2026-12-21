@@ -22,13 +22,17 @@ and the build for your character.
 
 ## Your character's build
 
-Open your character's level up screen: the panel lists the builds that match the archetypes your character already has.
-Click one to follow it. The choice is kept per playthrough, and **Change** in the panel (or the list in the mod manager
-window) switches it. After choosing, click the slot again to see the marks.
+Starting a new game: during character creation the panel lists all builds. Choose one and it shows what to pick in each
+step (homeworld, origin and its sub-choice, moment of triumph, darkest hour, archetype, characteristics). The build is
+kept for the game you create, and only for it: leaving character creation any other way drops the choice.
+
+In a game already running: open your character's level up screen, and the panel lists the builds that match the
+archetypes your character already has. Click one to follow it. The choice is kept per playthrough, and **Change** in the
+panel (or the list in the mod manager window) switches it. After choosing, click the slot again to see the marks.
 
 All 15 are Revan619's patch 1.7 builds, picked from the 71 on his sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones he
-rates as the strongest or the most new-player friendly, with every starting archetype covered. The guide starts at level 2;
-the panel shows the homeworld, origin, moment of triumph and darkest hour he used, which you choose at character creation.
+rates as the strongest or the most new-player friendly, with every starting archetype covered. The level up guide starts at level 2;
+level 1 is the archetype's first rank, which has no choice.
 A build only fits a character whose archetypes match it, so choose one before your first level up, or one that matches.
 
 | Starting archetype | Builds |

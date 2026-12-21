@@ -9,6 +9,11 @@ homeworld: Death World
 origin: Sanctioned Psyker
 choices: Pyromancer
 background: Death World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents
+homeworldText: Death World
+originText: Sanctioned Psyker (Pyromancer)
+triumph: Illustrious Glory
+darkest: Grim Portents
+stats: +2 WS / +2 AGL / +2 PER (Old fire tsunami build updated)
 note: Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)
 2: Medicae
 4: Death Warden

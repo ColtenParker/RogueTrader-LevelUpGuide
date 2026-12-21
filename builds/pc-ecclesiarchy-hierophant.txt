@@ -8,6 +8,11 @@ careers: Soldier > Bounty Hunter > Exemplar
 homeworld: Fortress World
 origin: Ministorum Priest
 background: Fortress World, Priest, Feat of Greatness, Grim Portents
+homeworldText: Fortress World
+originText: Ministorum Priest
+triumph: Feat of Greatness
+darkest: Grim Portents
+stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1
 note: Very strong Bolter / Flamer bounty hunter build
 2: Medicae
 4: Muzzle Velocity

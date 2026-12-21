@@ -9,6 +9,11 @@ homeworld: Imperial World
 origin: Sanctioned Psyker
 choices: Telepath
 background: Imperial World (Willpower), Sanctioned Psyker (Telepath), Apex of Brilliance, Grim Portents
+homeworldText: Imperial World (Willpower)
+originText: Sanctioned Psyker (Telepath)
+triumph: Apex of Brilliance
+darkest: Grim Portents
+stats: Intelligence +2 / Perception +2 / Willpower +2
 note: very OP staff caster
 2: Medicae
 4: Tide of Excellence

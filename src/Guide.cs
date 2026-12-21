@@ -24,6 +24,17 @@ namespace LevelUpGuide
             : Name;
     }
 
+    /// <summary>What a player character build picks in character creation, in the game's words.</summary>
+    public sealed class ChargenInfo
+    {
+        [JsonProperty("homeworld")] public string Homeworld;
+        [JsonProperty("origin")] public string Origin;
+        [JsonProperty("triumph")] public string Triumph;
+        [JsonProperty("darkest")] public string Darkest;
+        /// <summary>The characteristics to raise, as the build's author wrote them.</summary>
+        [JsonProperty("stats")] public string Stats;
+    }
+
     public sealed class CareerRef
     {
         [JsonProperty("guid")] public string Guid;
@@ -36,6 +47,7 @@ namespace LevelUpGuide
         [JsonProperty("player")] public string PlayerId;
         /// <summary>Player character builds: homeworld, origin, moment of triumph and darkest hour to pick.</summary>
         [JsonProperty("background")] public string Background;
+        [JsonProperty("chargen")] public ChargenInfo Chargen;
         [JsonProperty("companion")] public string Companion;
         [JsonProperty("blueprints")] public List<string> Blueprints = new List<string>();
         [JsonProperty("author")] public string Author = "cRPG Bro";

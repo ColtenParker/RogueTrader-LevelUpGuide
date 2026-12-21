@@ -298,7 +298,9 @@ def compile_build(game, path, problems):
         say(f"L{level}: never reached (companion joins at {start}): {levels[level]}")
 
     if player:
-        blueprints, extra = [], {"player": player, "background": meta.get("background", "")}
+        chargen = {k: meta[f] for k, f in (("homeworld", "homeworldText"), ("origin", "originText"),
+                                             ("triumph", "triumph"), ("darkest", "darkest"), ("stats", "stats"))}
+        blueprints, extra = [], {"player": player, "background": meta.get("background", ""), "chargen": chargen}
     else:
         # The game has extra unit blueprints per companion for its "start from chapter X" option.
         folder = game.path[meta["blueprint"]].rsplit("/", 1)[0] + "/"

@@ -9,6 +9,11 @@ homeworld: Forge World
 origin: Ministorum Priest
 choices: Subskin Armour
 background: Forge World (Subskin armour), Ministorum Priest, Feat of Greatness, Grim Portents
+homeworldText: Forge World (Subskin Armour)
+originText: Ministorum Priest
+triumph: Feat of Greatness
+darkest: Grim Portents
+stats: Weapon Skill + 2 / Strength +2 / Toughness +2
 note: Priest hammer build for obscene damage
 2: Carouse
 4: Twofold Zeal

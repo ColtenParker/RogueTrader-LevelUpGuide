@@ -9,6 +9,11 @@ homeworld: Fortress World
 origin: Sanctioned Psyker
 choices: Pyromancer
 background: Fortress World, Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents
+homeworldText: Fortress World
+originText: Sanctioned Psyker (Pyromancer)
+triumph: Illustrious Glory
+darkest: Grim Portents
+stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals
 note: very new player friendly gun wizard build
 2: Medicae
 4: Muzzle Velocity
