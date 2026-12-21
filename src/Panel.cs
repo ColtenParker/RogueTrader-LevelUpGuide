@@ -395,7 +395,7 @@ namespace LevelUpGuide
             if (chargen != null)
                 GUILayout.Label($"Character creation: {chargen.Homeworld}, {chargen.Origin}, {chargen.Triumph}, {chargen.Darkest}", m_Dim);
             if (!string.IsNullOrEmpty(b.Note))
-                GUILayout.Label("Revan619's note: " + b.Note, m_Dim);
+                GUILayout.Label("From Revan619's sheet: " + b.Note, m_Dim);
             GUILayout.BeginHorizontal();
             if (GUILayout.Button(b == current ? "Keep this build" : "Choose this build", m_Button))
             {

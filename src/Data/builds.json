@@ -6495,7 +6495,7 @@
     "origin": "Ministorum Priest",
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
-    "stats": "Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38"
+    "stats": "Weapon Skill +2, Agility +2, Perception +2. Peak Condition (Strength from your maximum wounds) and Anatomy Expert (maximum wounds from Medicae) do not update on their own as your Medicae and wounds grow; Revan619 takes Power Armour Proficiency at level 38 because of this."
    },
    "about": {
     "tagline": "A blood-soaked priest who dances through the enemy line with blades.",
@@ -6514,7 +6514,7 @@
    "videoTitle": "Arch-Cardinal - Trauma stack priest build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Trauma stack priest build",
+   "note": "A priest build that piles traumas (lasting injuries) on enemies.",
    "joinLevel": 0,
    "careers": [
     {
@@ -7215,7 +7215,7 @@
     "origin": "Ministorum Priest",
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
-    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
+    "stats": "Ballistic Skill +2, Agility +2, Perception +1, Willpower +1."
    },
    "about": {
     "tagline": "A war-priest with a heavy weapon who rains bullets on the battlefield.",
@@ -7234,7 +7234,7 @@
    "videoTitle": "Argenta at Home - Meme name but insanely OP heavy gunner build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Meme name but insanely OP heavy gunner build",
+   "note": "The name is a joke (it fights like Sister Argenta), but Revan619 rates it an extremely strong heavy weapon build.",
    "joinLevel": 0,
    "careers": [
     {
@@ -7952,7 +7952,7 @@
     "origin": "Commissar",
     "triumph": "Illustrious Glory",
     "darkest": "Brand of Shame",
-    "stats": "+2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)"
+    "stats": "Ballistic Skill +2, Agility +1, Perception +1, Fellowship +2. An Imperial World homeworld works too: then take Doing My Part at level 5 and Ready to Serve at level 30 (the guide follows the Hive World version)."
    },
    "about": {
     "tagline": "A Commissar who leads from the front with a pistol and keeps the troops in line.",
@@ -7971,7 +7971,7 @@
    "videoTitle": "Commissar General (Sebastian Yarrick) - Support pistol build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Support pistol build",
+   "note": "A support build that fights with a pistol.",
    "joinLevel": 0,
    "careers": [
     {
@@ -8308,7 +8308,7 @@
      "group": "CommonTalent",
      "feature": "3bef09aa0aae4b2aa044fffd7736a2f8",
      "name": "Grenadier",
-     "note": "Or Bolt Weapon Prof"
+     "note": "Or Bolter Weapon Proficiency"
     },
     {
      "level": 30,
@@ -8679,7 +8679,7 @@
     "origin": "Ministorum Priest",
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
-    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1"
+    "stats": "Ballistic Skill +2, Agility +2, Perception +1, Willpower +1."
    },
    "about": {
     "tagline": "A preacher with a bolter and a flamer who hunts the enemy's most dangerous fighters.",
@@ -8698,7 +8698,7 @@
    "videoTitle": "Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Very strong Bolter / Flamer bounty hunter build",
+   "note": "A very strong bounty hunter build with a bolter and a flamer.",
    "joinLevel": 0,
    "careers": [
     {
@@ -9401,7 +9401,7 @@
     "origin": "Ministorum Priest",
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
-    "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
+    "stats": "Weapon Skill +2, Strength +2, Toughness +2."
    },
    "about": {
     "tagline": "A war-priest with a giant hammer and a lot of faith.",
@@ -9420,7 +9420,7 @@
    "videoTitle": "Fist of the Emperor - Priest hammer build for obscene damage",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Priest hammer build for obscene damage",
+   "note": "A priest with a hammer, built for enormous damage.",
    "joinLevel": 0,
    "careers": [
     {
@@ -10145,7 +10145,7 @@
     "origin": "Sanctioned Psyker (Pyromancer)",
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
-    "stats": "WS +2 / Str +2 / Tgh +2"
+    "stats": "Weapon Skill +2, Strength +2, Toughness +2."
    },
    "about": {
     "tagline": "A walking flamethrower: a psyker in heavy armour who burns everything nearby.",
@@ -10165,7 +10165,7 @@
    "videoTitle": "Land Raider Redeemer - Tank Pyro Build (very new player friendly)",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Tank Pyro Build (very new player friendly)",
+   "note": "A tank with fire powers. Very friendly for new players.",
    "joinLevel": 0,
    "careers": [
     {
@@ -10869,7 +10869,7 @@
     "origin": "Crime Lord",
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
-    "stats": "Ballistic Skill +2 / Agility +2 / Intelligence +2"
+    "stats": "Ballistic Skill +2, Agility +2, Intelligence +2."
    },
    "about": {
     "tagline": "A precise killer with an arc rifle who deletes one target at a time.",
@@ -10888,7 +10888,7 @@
    "videoTitle": "Lightning Assassin - Arc rifle assassin build (very strong)",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Arc rifle assassin build (very strong)",
+   "note": "A very strong assassin build with an arc rifle.",
    "joinLevel": 0,
    "careers": [
     {
@@ -11597,7 +11597,7 @@
     "origin": "Navy Officer",
     "triumph": "Feat of Greatness",
     "darkest": "Grim Portents",
-    "stats": "Weapon Skill +2 / Strength +2 / Toughness +2"
+    "stats": "Weapon Skill +2, Strength +2, Toughness +2."
    },
    "about": {
     "tagline": "A void-ship boarding officer who kicks the door in first.",
@@ -11617,7 +11617,7 @@
    "videoTitle": "Imperial Navy Breacher - Tanky offensive frontline (new player friendly)",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Tanky offensive frontline (new player friendly)",
+   "note": "A tough front-line fighter that also hits hard. Friendly for new players.",
    "joinLevel": 0,
    "careers": [
     {
@@ -12335,7 +12335,7 @@
     "origin": "Sanctioned Psyker (Telepath)",
     "triumph": "Apex of Brilliance",
     "darkest": "Grim Portents",
-    "stats": "Intelligence +2 / Perception +2 / Willpower +2"
+    "stats": "Intelligence +2, Perception +2, Willpower +2."
    },
    "about": {
     "tagline": "A mind witch with a staff who tears enemies apart with psychic power.",
@@ -12354,7 +12354,7 @@
    "videoTitle": "Primaris-rogue Witch - very OP staff caster",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "very OP staff caster",
+   "note": "An extremely strong caster that fights with a psyker staff.",
    "joinLevel": 0,
    "careers": [
     {
@@ -12554,7 +12554,7 @@
      "group": "UltimateUpgradeAbility",
      "feature": "089494e4a5984f73893bb3ae782c372c",
      "name": "Dismantling Attack (Upgrade II)",
-     "note": "Or IV"
+     "note": "Or Upgrade IV"
     },
     {
      "level": 16,
@@ -13083,7 +13083,7 @@
     "origin": "Sanctioned Psyker (Pyromancer)",
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
-    "stats": "+2 WS / +2 AGL / +2 PER (Old fire tsunami build updated)"
+    "stats": "Weapon Skill +2, Agility +2, Perception +2."
    },
    "about": {
     "tagline": "A fire witch who fights up close and sets everything around you ablaze.",
@@ -13102,7 +13102,7 @@
    "videoTitle": "Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)",
+   "note": "Revan619's update of the old \"fire tsunami\" build, made to solo the game during DLC 1. Owlcat has since nerfed it several times, aiming at this build and the video that showed it.",
    "joinLevel": 0,
    "careers": [
     {
@@ -13809,7 +13809,7 @@
     "origin": "Sanctioned Psyker (Sanctic)",
     "triumph": "Apex of Brilliance",
     "darkest": "Shadow of Torment",
-    "stats": "Weapon Skill + 2 / Strength +2 / Toughness +2"
+    "stats": "Weapon Skill +2, Strength +2, Toughness +2."
    },
    "about": {
     "tagline": "A living shield of faith who keeps every enemy's attention on you.",
@@ -13828,7 +13828,7 @@
    "videoTitle": "Saint’s Bulwark - Party Tank zealot",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Party Tank zealot",
+   "note": "A zealot who tanks for the whole party.",
    "joinLevel": 0,
    "careers": [
     {
@@ -14529,7 +14529,7 @@
     "origin": "Sanctioned Psyker (Pyromancer)",
     "triumph": "Illustrious Glory",
     "darkest": "Grim Portents",
-    "stats": "Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals"
+    "stats": "Ballistic Skill +2, Agility +2, Perception +1, Willpower +1. Psyker staffs still count as melee weapons for talents and abilities."
    },
    "about": {
     "tagline": "A gun wizard: guns first, fire spells second.",
@@ -14548,7 +14548,7 @@
    "videoTitle": "Spells & Shells (Formally Lina the Slayer) - very new player friendly gun wizard build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "very new player friendly gun wizard build",
+   "note": "Guns plus psychic powers. Very friendly for new players.",
    "joinLevel": 0,
    "careers": [
     {
@@ -15012,7 +15012,7 @@
      "group": "CommonTalent",
      "feature": "d90301a8393f49149882c774ed73b1a3",
      "name": "Subtle Manipulation",
-     "note": "Or SR"
+     "note": "Or Sacred Rituals"
     },
     {
      "level": 39,
@@ -15267,7 +15267,7 @@
     "origin": "Sanctioned Psyker (Sanctic)",
     "triumph": "Apex of Brilliance",
     "darkest": "Grim Portents",
-    "stats": "Ballistic Skill +2 / Agility +2 / Perception +2"
+    "stats": "Ballistic Skill +2, Agility +2, Perception +2."
    },
    "about": {
     "tagline": "The Emperor's chosen: an arc-rifle gunner who calls down holy psychic power.",
@@ -15287,7 +15287,7 @@
    "videoTitle": "The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)",
+   "note": "An arc rifle build using Turbo Charge and Wrath of the Emperor. Revan619 rates it the highest end-game damage build, but it only comes into its own in act 3.",
    "joinLevel": 0,
    "careers": [
     {
@@ -15989,7 +15989,7 @@
     "origin": "Arbitrator (Vigilant)",
     "triumph": "Apex of Brilliance",
     "darkest": "Grim Portents",
-    "stats": "BS +2 / Agility +2 / Perception +2"
+    "stats": "Ballistic Skill +2, Agility +2, Perception +2."
    },
    "about": {
     "tagline": "An Adeptus Arbites judge who collects what the enemy owes, with a lasgun and a shotgun.",
@@ -16010,7 +16010,7 @@
    "videoTitle": "The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "Exceptionally strong lasgun / shotgun build",
+   "note": "An exceptionally strong build with a lasgun and a shotgun.",
    "joinLevel": 0,
    "careers": [
     {
@@ -16711,7 +16711,7 @@
     "origin": "Astra Militarum Commander",
     "triumph": "Feat of Greatness",
     "darkest": "Brand of Shame",
-    "stats": "Ballistic Skill +2 / Perception +2 / Fellowship +2"
+    "stats": "Ballistic Skill +2, Perception +2, Fellowship +2."
    },
    "about": {
     "tagline": "An Imperial Guard commander who wins battles with a plan.",
@@ -16730,7 +16730,7 @@
    "videoTitle": "Trench Strategist - New Player friendly buffer",
    "videoId": "",
    "videoDate": "patch 1.7 (DLC 4)",
-   "note": "New Player friendly buffer",
+   "note": "A support build that buffs the whole party. Friendly for new players.",
    "joinLevel": 0,
    "careers": [
     {

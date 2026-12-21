@@ -13,8 +13,10 @@ homeworldText: Voidborn
 originText: Sanctioned Psyker (Sanctic)
 triumph: Apex of Brilliance
 darkest: Grim Portents
-stats: Ballistic Skill +2 / Agility +2 / Perception +2
-note: Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
+stats: Ballistic Skill +2, Agility +2, Perception +2.
+note: An arc rifle build using Turbo Charge and Wrath of the Emperor. Revan619 rates it the highest end-game damage build, but it only comes into its own in act 3.
+sheetStats: Ballistic Skill +2 / Agility +2 / Perception +2
+sheetNote: Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
 tagline: The Emperor's chosen: an arc-rifle gunner who calls down holy psychic power.
 plays: Soldier into Master Tactician as a Sanctic psyker: buff the team (Inspire, Linchpin), then charge up huge hits with Hammer of the Emperor and your arc rifle.
 compare: Revan619 calls it the highest end-game damage build, but it peaks in act 3, so the early game is slower. Spells & Shells is the simpler gun-and-psyker option.

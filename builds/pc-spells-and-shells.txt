@@ -13,8 +13,10 @@ homeworldText: Fortress World
 originText: Sanctioned Psyker (Pyromancer)
 triumph: Illustrious Glory
 darkest: Grim Portents
-stats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals
-note: very new player friendly gun wizard build
+stats: Ballistic Skill +2, Agility +2, Perception +1, Willpower +1. Psyker staffs still count as melee weapons for talents and abilities.
+note: Guns plus psychic powers. Very friendly for new players.
+sheetStats: Ballistic Skill +2 / Agility +2 / Perception +1 / Willpower +1 (Psyker staffs still count as melee for talents/abilities) - SR: Sacred Rituals
+sheetNote: very new player friendly gun wizard build
 tagline: A gun wizard: guns first, fire spells second.
 plays: Soldier into Arch-Militant with Pyromancy and Sanctic powers: shoot with Rapid Fire most turns, and add Firestorm or Molten Beam when enemies bunch up.
 compare: Simpler than The Star Child: straightforward damage from the start instead of team buffs and a late payoff. Revan619 calls it very new-player friendly.
@@ -55,7 +57,7 @@ level: beginner
 35: U2
 36: Degraded Defence ; Rack and Ruin
 37: Awareness ; Preferred Targets
-38: BS ; Subtle Manipulation ~Or SR
+38: BS ; Subtle Manipulation ~Or Sacred Rituals
 39: Sanctic Powers ; Awareness
 40: Extermination ; Contempt for the Weak
 41: BS ; Enough Bullets for Everyone

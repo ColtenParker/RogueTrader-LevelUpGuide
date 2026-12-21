@@ -128,3 +128,68 @@ DESCRIPTIONS = {
                 "Warp is a real risk. Spells & Shells mixes in guns instead.",
         range="ranged", roles="damage", psyker="yes", level="advanced"),
 }
+
+# Revan619's characteristics line and note for each build, reworded in plain language (the sheet's own text stays in
+# the build files as sheetStats and sheetNote). Only what the sheet says: nothing is added.
+SHEET_PLAIN = {
+    "arch-cardinal": dict(
+        stats="Weapon Skill +2, Agility +2, Perception +2. Peak Condition (Strength from your maximum wounds) and "
+              "Anatomy Expert (maximum wounds from Medicae) do not update on their own as your Medicae and wounds "
+              "grow; Revan619 takes Power Armour Proficiency at level 38 because of this.",
+        note="A priest build that piles traumas (lasting injuries) on enemies."),
+    "argenta-at-home": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +1, Willpower +1.",
+        note="The name is a joke (it fights like Sister Argenta), but Revan619 rates it an extremely strong heavy "
+             "weapon build."),
+    "commissar-general": dict(
+        stats="Ballistic Skill +2, Agility +1, Perception +1, Fellowship +2. An Imperial World homeworld works too: "
+              "then take Doing My Part at level 5 and Ready to Serve at level 30 (the guide follows the Hive World "
+              "version).",
+        note="A support build that fights with a pistol."),
+    "ecclesiarchy-hierophant": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +1, Willpower +1.",
+        note="A very strong bounty hunter build with a bolter and a flamer."),
+    "fist-of-the-emperor": dict(
+        stats="Weapon Skill +2, Strength +2, Toughness +2.",
+        note="A priest with a hammer, built for enormous damage."),
+    "land-raider-redeemer": dict(
+        stats="Weapon Skill +2, Strength +2, Toughness +2.",
+        note="A tank with fire powers. Very friendly for new players."),
+    "lightning-assassin": dict(
+        stats="Ballistic Skill +2, Agility +2, Intelligence +2.",
+        note="A very strong assassin build with an arc rifle."),
+    "navy-breacher": dict(
+        stats="Weapon Skill +2, Strength +2, Toughness +2.",
+        note="A tough front-line fighter that also hits hard. Friendly for new players."),
+    "primaris-rogue-witch": dict(
+        stats="Intelligence +2, Perception +2, Willpower +2.",
+        note="An extremely strong caster that fights with a psyker staff."),
+    "revans-pyromancer": dict(
+        stats="Weapon Skill +2, Agility +2, Perception +2.",
+        note="Revan619's update of the old \"fire tsunami\" build, made to solo the game during DLC 1. Owlcat has "
+             "since nerfed it several times, aiming at this build and the video that showed it."),
+    "saints-bulwark": dict(
+        stats="Weapon Skill +2, Strength +2, Toughness +2.",
+        note="A zealot who tanks for the whole party."),
+    "spells-and-shells": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +1, Willpower +1. Psyker staffs still count as melee "
+              "weapons for talents and abilities.",
+        note="Guns plus psychic powers. Very friendly for new players."),
+    "star-child": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +2.",
+        note="An arc rifle build using Turbo Charge and Wrath of the Emperor. Revan619 rates it the highest end-game "
+             "damage build, but it only comes into its own in act 3."),
+    "tax-man": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +2.",
+        note="An exceptionally strong build with a lasgun and a shotgun."),
+    "trench-strategist": dict(
+        stats="Ballistic Skill +2, Perception +2, Fellowship +2.",
+        note="A support build that buffs the whole party. Friendly for new players."),
+}
+
+# Shorthand in the sheet's "or take this" alternatives, spelled out.
+ALTERNATIVES_PLAIN = {
+    "~Or SR": "~Or Sacred Rituals",
+    "~Or Bolt Weapon Prof": "~Or Bolter Weapon Proficiency",
+    "~Or IV": "~Or Upgrade IV",
+}

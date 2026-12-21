@@ -13,8 +13,10 @@ homeworldText: Imperial World (Willpower)
 originText: Sanctioned Psyker (Telepath)
 triumph: Apex of Brilliance
 darkest: Grim Portents
-stats: Intelligence +2 / Perception +2 / Willpower +2
-note: very OP staff caster
+stats: Intelligence +2, Perception +2, Willpower +2.
+note: An extremely strong caster that fights with a psyker staff.
+sheetStats: Intelligence +2 / Perception +2 / Willpower +2
+sheetNote: very OP staff caster
 tagline: A mind witch with a staff who tears enemies apart with psychic power.
 plays: Operative into Overseer as a Telepath: weaken and expose enemies, then hit them with psychic powers, Pyromancy and Biomancy early and Psychic Assault and Mind Rupture later.
 compare: Revan619 calls it very overpowered, but it relies almost entirely on psychic powers, so Perils of the Warp is a real risk. Spells & Shells mixes in guns instead.
@@ -34,7 +36,7 @@ level: advanced
 12: Biomancy ; Second Sight
 13: Fresh Target ; INT
 14: INT ; Psyker Majoris
-15: U2 ~Or IV
+15: U2 ~Or Upgrade IV
 16: Psyber-Raven Proficiency
 17: Strategic Adaptation
 18: Warp Buffer

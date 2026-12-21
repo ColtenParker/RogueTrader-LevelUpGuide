@@ -12,8 +12,10 @@ homeworldText: Death World
 originText: Navy Officer
 triumph: Feat of Greatness
 darkest: Grim Portents
-stats: Weapon Skill +2 / Strength +2 / Toughness +2
-note: Tanky offensive frontline (new player friendly)
+stats: Weapon Skill +2, Strength +2, Toughness +2.
+note: A tough front-line fighter that also hits hard. Friendly for new players.
+sheetStats: Weapon Skill +2 / Strength +2 / Toughness +2
+sheetNote: Tanky offensive frontline (new player friendly)
 tagline: A void-ship boarding officer who kicks the door in first.
 plays: Warrior into Arch-Militant in heavy armour with a melee weapon: charge in (Daring Breach, Reckless Rush), hit hard and soak the return fire. Late in the build Taunting Scream pulls enemies onto you. Tough and simple.
 compare: Unlike Land Raider Redeemer there are no psychic powers: pure weapon fighting. Revan619 calls it new-player friendly.

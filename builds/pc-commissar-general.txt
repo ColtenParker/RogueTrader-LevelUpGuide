@@ -12,8 +12,10 @@ homeworldText: Hive World
 originText: Commissar
 triumph: Illustrious Glory
 darkest: Brand of Shame
-stats: +2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)
-note: Support pistol build
+stats: Ballistic Skill +2, Agility +1, Perception +1, Fellowship +2. An Imperial World homeworld works too: then take Doing My Part at level 5 and Ready to Serve at level 30 (the guide follows the Hive World version).
+note: A support build that fights with a pistol.
+sheetStats: +2 Ballistic Skill / Agility +1 / Perception +1 / Fellowship +2 (works imperial world changing 5 to doing my part, 30 to ready to serve)
+sheetNote: Support pistol build
 tagline: A Commissar who leads from the front with a pistol and keeps the troops in line.
 plays: Officer into Master Tactician: most turns go into giving allies extra moves and buffs (Move, Move, Move!, Inspire), then you shoot with your pistol. Your heroic act, Orchestrated Firestorm, sets up one big coordinated volley. You win by making the rest of the party act more.
 compare: Unlike Trench Strategist you buff specific allies and set up one big coordinated volley, instead of placing zones on the battlefield.
@@ -46,7 +48,7 @@ level: standard
 27: U3
 28: Against All Odds
 29: Commerce ~Or Lore (Imperium) ; AGI
-30: Grenadier ~Or Bolt Weapon Prof ; Fervour
+30: Grenadier ~Or Bolter Weapon Proficiency ; Fervour
 31: Support the advance
 32: AGI ; Commerce ~Or Lore (Imperium)
 33: Personal Involvement

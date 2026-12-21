@@ -9,7 +9,7 @@ import sys
 
 import openpyxl
 
-from pc_descriptions import DESCRIPTIONS
+from pc_descriptions import ALTERNATIVES_PLAIN, DESCRIPTIONS, SHEET_PLAIN
 from revan_import import FIXED, RENAME, pick
 
 # shortened or misspelt names in the player character tab -> the game's names
@@ -110,9 +110,9 @@ def main():
         shown = lambda base, sub: base + (f" ({SUBCHOICES.get(sub, sub.title())})" if sub else "")
         lines += [f"homeworldText: {shown(HOMEWORLDS[home], home_sub)}", f"originText: {shown(ORIGINS[origin], origin_sub)}",
                   f"triumph: {str(bg['triumph']).strip()}", f"darkest: {str(bg['darkest']).strip()}",
-                  "stats: " + " ".join(str(bg["stats"] or "").split())]
-        if desc.strip():
-            lines.append("note: " + desc.strip())
+                  "stats: " + SHEET_PLAIN[bid]["stats"], "note: " + SHEET_PLAIN[bid]["note"],
+                  # the sheet's own wording, kept for reference; the mod shows the plain versions above
+                  "sheetStats: " + " ".join(str(bg["stats"] or "").split()), "sheetNote: " + desc.strip()]
         about = DESCRIPTIONS[bid]  # this mod's own description, see pc_descriptions.py
         lines += [f"{key}: {about[key]}" for key in ("tagline", "plays", "compare", "range", "roles", "psyker", "level")]
         for lv in sorted(levels):
@@ -126,7 +126,10 @@ def main():
             if (bid, lv) in OVERRIDES:
                 lines.append(f"{lv}: {OVERRIDES[bid, lv]}")
             elif ps:
-                lines.append(f"{lv}: " + " ; ".join(ps))
+                line = " ; ".join(ps)
+                for short, plain in ALTERNATIVES_PLAIN.items():
+                    line = line.replace(short, plain)
+                lines.append(f"{lv}: {line}")
         path = pathlib.Path(out) / f"pc-{bid}.txt"
         path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         print(bid, "<-", key[:60], careers, len(levels), "levels")

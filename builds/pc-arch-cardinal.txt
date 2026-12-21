@@ -12,8 +12,10 @@ homeworldText: Death World
 originText: Ministorum Priest
 triumph: Feat of Greatness
 darkest: Grim Portents
-stats: Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38
-note: Trauma stack priest build
+stats: Weapon Skill +2, Agility +2, Perception +2. Peak Condition (Strength from your maximum wounds) and Anatomy Expert (maximum wounds from Medicae) do not update on their own as your Medicae and wounds grow; Revan619 takes Power Armour Proficiency at level 38 because of this.
+note: A priest build that piles traumas (lasting injuries) on enemies.
+sheetStats: Weapon Skill +2 / Agility +2 / Perception +2 | peak condition and Anatomy expert wont auto update so add PA 38
+sheetNote: Trauma stack priest build
 tagline: A blood-soaked priest who dances through the enemy line with blades.
 plays: Bladedancer melee: dash from enemy to enemy, and every hit piles wounds and traumas on them. The Executioner side turns that suffering into more damage and fear. Priest litanies (Hatred, Purification) buff you before you dive in.
 compare: Same archetypes as Revan's Pyromancer, but no psychic powers: your damage comes from blades and stacking injuries, not fire, so there is no risk of Perils of the Warp.
