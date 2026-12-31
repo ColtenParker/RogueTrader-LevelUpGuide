@@ -1,0 +1,43 @@
+author: Revan619
+source: Arch-Cardinal - Trauma stack priest build
+helm 1: Face of the Sovereign
+helm 2: Mechanicus Respirator
+helm 3: Carmine Crown
+helm 4: Carmine Crown
+armour 1: Death World Origin Light Flak Armour
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Death World Origin Enforcer Light Carapace
+armour 4: Death World Origin Enforcer Light Carapace
+cloak 1: Reaper Cape
+cloak 2: Pack of Reagents
+cloak 3: Pack of Reagents
+cloak 4: Pack of Reagents
+neck 2: Anatomist's Amulet
+neck 3: Anatomist's Amulet
+neck 4: The Vial of Falstow
+acc1 1: Blood Drinker
+acc1 2: Chirurgeon's Manual
+acc1 3: Chirurgeon's Manual
+acc1 4: Voidborn's Pride
+acc2 2: Diagnostor
+acc2 3: Diagnostor
+acc2 4: Diagnostor
+gloves 1: Gloves of Endurance
+gloves 2: Augmented Gloves
+gloves 3: Augmented Gloves
+gloves 4: Augmented Gloves
+boots 1: Skirmisher Boots
+boots 2: Inertia Boots
+boots 3: Inertia Boots
+boots 4: Inertia Boots
+set1main 1: Noble Sword
+set1main 2: Anver Chainsword
+set1main 4: "Sol Pattern Elite Power Sword"
+set1off 1: Wrath of Saint Drusus
+set1off 2: Karkalla's Honour
+set1off 4: Auto-Striking Power Sword
+set2main 4: Righteous Justice
+optical alt: Focal Emitter MK-I / Focal Emitter MKII
+somatic alt: Neural System Graft MK Warrior / Neural System Graft MKII
+dextral alt: Chymist Combat Infuser MK Soldier / Chymist Combat Infuser
+musculoskeletal alt: Skullcrushers

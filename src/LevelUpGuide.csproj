@@ -18,7 +18,7 @@
     <GameDll Include="UnityEngine;UnityEngine.CoreModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule" />
     <GameDll Include="Unity.TextMeshPro;Code;RogueTrader.GameCore;StateHasher;Newtonsoft.Json" />
     <GameDll Include="Owlcat.Runtime.Core;Owlcat.Runtime.UI;Owlcat.Runtime.UniRx;UniRx" />
-    <GameDll Include="Kingmaker.Enums;Kingmaker.UnitLogic.Enums;Kingmaker.EntitySystem.Stats.Base;Kingmaker.PubSubSystem.Core.Interfaces;Utility.DotNetExtensions" />
+    <GameDll Include="Kingmaker.Enums;Kingmaker.UnitLogic.Enums;Kingmaker.EntitySystem.Stats.Base;Kingmaker.PubSubSystem.Core.Interfaces;Utility.DotNetExtensions;Kingmaker.UI.Models.Tooltip.Base;Kingmaker.Utility.FlagCountable" />
     <Reference Include="@(GameDll)">
       <HintPath>$(ManagedPath)\%(Identity).dll</HintPath>
       <Private>False</Private>
@@ -33,11 +33,12 @@
   <ItemGroup>
     <None Include="Info.json" CopyToOutputDirectory="Always" />
     <None Include="Data\builds.json" Link="builds.json" CopyToOutputDirectory="Always" />
+    <None Include="Data\gear.json" Link="gear.json" CopyToOutputDirectory="Always" />
   </ItemGroup>
 
   <!-- dotnet build -c Release -p:Install=true  also copies the mod into the game's mod folder -->
   <Target Name="InstallMod" AfterTargets="Build" Condition="'$(Install)' == 'true'">
-    <Copy SourceFiles="$(OutDir)LevelUpGuide.dll;$(OutDir)Info.json;$(OutDir)builds.json" DestinationFolder="$(ModsPath)\LevelUpGuide" />
+    <Copy SourceFiles="$(OutDir)LevelUpGuide.dll;$(OutDir)Info.json;$(OutDir)builds.json;$(OutDir)gear.json" DestinationFolder="$(ModsPath)\LevelUpGuide" />
   </Target>
 
 </Project>

@@ -1,0 +1,51 @@
+author: Revan619
+source: Heinrix van Calox - Inquisition Interrogator
+helm 1: Tactical Goggles
+helm 2: Mechanicus Respirator
+helm 3: Mechanicus Respirator
+helm 4: Eyes of Joyeuse
+helm alt: The Master's Visage / "Psy Rating Helms"
+armour 1: Casing Chestplate
+armour 2: Zarkovian Soldier's Armour
+armour 3: Zarkovian Soldier's Armour
+armour 4: Adherent of Mankind
+armour alt: "Any power Armour"
+cloak 1: Rogue Trader's Cloak
+cloak 2: Swashbuckler Cloak / Pack of Reagents
+cloak 3: Swashbuckler Cloak / Pack of Reagents
+cloak 4: Swashbuckler Cloak / Pack of Reagents
+cloak alt: Malpian Shroud
+neck 2: Daemon Tool / Anatomist's Amulet
+neck 3: Daemon Tool / Anatomist's Amulet
+neck 4: Starmist Scarf / Daemon Tool / Psy Focus
+neck alt: Invigorating Resolve / Starmist Scarf / Tainted Amulet
+acc1 2: Spirit Drape
+acc1 3: Spirit Drape
+acc1 4: Spirit Drape / Hand of Offence
+acc1 alt: Spirit Drape / Warp Surge Brooch
+acc2 2: Warp Surge Brooch / Diagnostor
+acc2 3: Warp Surge Brooch
+acc2 4: Warp Surge Brooch
+acc2 alt: Hand of Offence
+gloves 1: Avenger Gauntlets
+gloves 2: Augmented Gloves / The Hand of Avolius
+gloves 3: Augmented Gloves / The Hand of Avolius
+gloves 4: Augmented Gloves / The Hand of Avolius
+gloves alt: Inevitable Demise
+boots 2: Inertia Boots
+boots 3: Inertia Boots
+boots 4: Inertia Boots
+boots alt: Void Veteran Boots
+set1main 1: Soulsiphon
+set1main 2: Cursebringer
+set1main 3: Cursebringer
+set1main 4: Incinerator
+set1off 1: Veilrender
+set1off 2: Veilrender
+set1off 3: Veilrender
+set1off 4: Cursebringer
+set2main 1: "Psyker Staff" / Charged Staff
+set2main 2: Charged Staff / Heavy Rock Saw
+set2main 3: Charged Staff / Heavy Rock Saw
+set2main 4: Solar Staff / Well-Maintained Heavy Rock Saw
+set2main alt: "Rock Saws"

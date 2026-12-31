@@ -1,0 +1,49 @@
+author: Revan619
+source: Revan's Pyromancer - Build I made to solo the game during dlc 1 (owlcat have released several nerfs specifically for this build and the video that showcased it)
+helm 1: Tactical Goggles
+helm 2: Mechanicus Respirator / Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Eyes of Joyeuse / Carmine Crown
+armour 1: Death World Origin Light Flak Armour
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Adherent of Mankind
+armour 4: Sanguine Judgement / Adherent of Mankind
+cloak 1: Von Valancius Cloak
+cloak 2: Swashbuckler Cloak
+cloak 3: Swashbuckler Cloak
+cloak 4: Swashbuckler Cloak
+neck 1: Daemon Tool
+neck 2: Daemon Tool
+neck 3: Daemon Tool
+neck 4: Starmist Scarf / Daemon Tool
+acc1 2: Warp Surge Brooch
+acc1 3: Warp Surge Brooch / Hand of Offence
+acc1 4: Hand of Offence / Warp Surge Brooch
+acc2 2: Spirit Drape
+acc2 3: Spirit Drape
+acc2 4: Spirit Drape
+gloves 1: Avenger Gauntlets
+gloves 2: Augmented Gloves
+gloves 3: Augmented Gloves / The Hand of Avolius
+gloves 4: The Hand of Avolius
+boots 1: Skirmisher Boots
+boots 2: Inertia Boots
+boots 3: Inertia Boots
+boots 4: Inertia Boots
+set1main 1: Noble Sword
+set1main 2: Cursebringer
+set1main 3: Cursebringer
+set1main 4: Incinerator
+set1off 1: Veilrender
+set1off 2: Awakened Nightmare
+set1off 3: Awakened Nightmare
+set1off 4: Cursebringer
+set2main 1: "Psyker Staff"
+set2main 2: Charged Staff
+set2main 3: Charged Staff
+set2main 4: Solar Staff
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+somatic alt: Neural System Graft MK Warrior / Neural System Graft MK Assassin
+cortical alt: Telemetric Logis Analyser MK Officer / Telemetric Logis Analyser MK I / Telemetric Logis Analyser MK II
+dextral alt: Pneumatic Assault Grapple MK 'Warrior'
+musculoskeletal alt: Skullcrushers

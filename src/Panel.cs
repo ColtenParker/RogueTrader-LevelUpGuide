@@ -13,7 +13,7 @@ using UnityEngine.UI;
 namespace LevelUpGuide
 {
     /// <summary>Small movable window on the level up screen: the current pick, its note, and what comes next.</summary>
-    public sealed class Panel : MonoBehaviour
+    public sealed partial class Panel : MonoBehaviour
     {
         private const float Width = 400f;
         private const int WindowId = 0x4C5547; // "LUG"
@@ -81,6 +81,10 @@ namespace LevelUpGuide
                 m_ClickBlocker.gameObject.SetActive(visible);
             try { AutoSelect.Tick(); }
             catch (Exception e) { Main.Report("auto select", e); }
+            try { GearEquip.Tick(); }
+            catch (Exception e) { Main.Report("equip best", e); }
+            try { GearAlerts.Tick(); }
+            catch (Exception e) { Main.Report("loot alert", e); }
         }
 
         /// <summary>The level up window on screen, or null. Character creation does not count.</summary>
@@ -107,11 +111,15 @@ namespace LevelUpGuide
                 m_Preview = null; // a build's details page is never carried over to another window
                 m_PreviewIn = showing;
             }
-            if (!Main.Enabled || !Main.Settings.ShowPanel)
+            if (!Main.Enabled)
                 return;
             try
             {
                 UnitProgressionVM vm = OpenLevelUp();
+                if (vm == null && CharGen == null && DrawGear())
+                    return;
+                if (!Main.Settings.ShowPanel)
+                    return;
                 if (vm == null)
                 {
                     if (CharGen != null && CharGen.IsMainCharacter.Value && Main.PlayableBuilds().Count > 0)
@@ -132,7 +140,7 @@ namespace LevelUpGuide
         }
 
         /// <summary>The movable window; content draws inside it and gets the screen height in panel units.</summary>
-        private void DrawWindow(Action<float> content)
+        private void DrawWindow(Action<float> content, bool gear = false)
         {
             MakeStyles();
             Settings settings = Main.Settings;
@@ -141,18 +149,26 @@ namespace LevelUpGuide
             GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale, scale, 1f));
             try
             {
-                float width = settings.PanelCollapsed ? 150f : Width;
+                float width = (gear ? settings.GearPanelCollapsed : settings.PanelCollapsed) ? 150f : Width;
                 float screenWidth = Screen.width / scale, screenHeight = Screen.height / scale;
                 var rect = new Rect(
-                    Mathf.Clamp(settings.PanelX, 0f, Mathf.Max(0f, screenWidth - width)),
-                    Mathf.Clamp(settings.PanelY, 0f, Mathf.Max(0f, screenHeight - 60f)),
+                    Mathf.Clamp(gear ? settings.GearPanelX : settings.PanelX, 0f, Mathf.Max(0f, screenWidth - width)),
+                    Mathf.Clamp(gear ? settings.GearPanelY : settings.PanelY, 0f, Mathf.Max(0f, screenHeight - 60f)),
                     width, 0f);
                 Rect moved = GUILayout.Window(WindowId, rect, id => DrawFrame(content, screenHeight),
                     GUIContent.none, m_Box, GUILayout.Width(width));
                 if (moved.x != rect.x || moved.y != rect.y)
                 {
-                    settings.PanelX = moved.x;
-                    settings.PanelY = moved.y;
+                    if (gear)
+                    {
+                        settings.GearPanelX = moved.x;
+                        settings.GearPanelY = moved.y;
+                    }
+                    else
+                    {
+                        settings.PanelX = moved.x;
+                        settings.PanelY = moved.y;
+                    }
                     m_Dragging = true;
                 }
                 if (Event.current.type == EventType.Repaint && m_ClickBlocker != null)
@@ -185,17 +201,24 @@ namespace LevelUpGuide
         }
 
         /// <summary>The title row: the title, extra buttons while open, and Hide/Show.</summary>
-        private void DrawTitle(string title, Action buttons)
+        private void DrawTitle(string title, Action buttons, bool gear = false)
         {
             Settings settings = Main.Settings;
+            bool collapsed = gear ? settings.GearPanelCollapsed : settings.PanelCollapsed;
             GUILayout.BeginHorizontal();
-            GUILayout.Label(settings.PanelCollapsed ? "Guide" : title, m_Title);
+            GUILayout.Label(collapsed ? (gear ? "Gear" : "Guide") : title, m_Title);
             GUILayout.FlexibleSpace();
-            if (!settings.PanelCollapsed)
+            if (!collapsed)
                 buttons?.Invoke();
-            if (GUILayout.Button(settings.PanelCollapsed ? "Show" : "Hide", m_Button))
+            if (GUILayout.Button(collapsed ? "Show" : "Hide", m_Button))
             {
-                settings.PanelCollapsed = !settings.PanelCollapsed;
+                if (gear)
+                    {
+                    settings.GearPanelCollapsed = !collapsed;
+                    m_GearBuiltAt = -10f;
+                }
+                else
+                    settings.PanelCollapsed = !collapsed;
                 Main.SaveSettings();
             }
             GUILayout.EndHorizontal();

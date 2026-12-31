@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 version=$(python -c "import json; print(json.load(open('src/Info.json', encoding='utf-8-sig'))['Version'])")
 stage=zz-local/release/stage
 rm -rf "$stage" && mkdir -p "$stage/LevelUpGuide"
-cp src/bin/Release/LevelUpGuide.dll src/bin/Release/Info.json src/bin/Release/builds.json LICENSE "$stage/LevelUpGuide/"
+cp src/bin/Release/LevelUpGuide.dll src/bin/Release/Info.json src/bin/Release/builds.json src/bin/Release/gear.json LICENSE "$stage/LevelUpGuide/"
 zip="zz-local/release/LevelUpGuide-$version.zip"
 rm -f "$zip"
 python -c "

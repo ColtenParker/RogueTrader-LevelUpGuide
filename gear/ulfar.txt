@@ -1,0 +1,32 @@
+author: Revan619
+source: Ulfar Thunderlung - Grey Hunter (Typhoon Bolter)
+helm 3: Red Wolf Skull
+helm 4: Laughing Wolf Helm
+armour 3: Wolfskin
+armour 4: Might of Fenris Armour
+armour alt: Holy Power Armour
+cloak 3: Wolf Pelt Cloak
+cloak 4: Shroud of Dauntlessness
+cloak alt: Skjald's Furs
+neck 3: Blessed Bolter Casing / For the Defence of Cadia
+neck 4: Blessed Bolter Casing / Dog Tag
+neck alt: Fury Incarnate / Wolf Tooth Necklace / Fang of the Wolf
+acc1 3: Litany of Exhaustion / Seal of the Purifier
+acc1 4: Echo of Victory
+acc1 alt: Helbrute Horn Trophy
+acc2 3: Pair Holster / Book of war prayers
+acc2 4: Pair Holster
+acc2 alt: Bayonet Chain Knife
+gloves 3: Astartes Power Gloves
+gloves 4: Blood Ice Gauntlets
+boots 3: Astartes Power Boots
+boots 4: Icebreaker Sabatons
+set1main 3: Astartes Bolt Pistol
+set1main 4: [Mezoa-Pattern] Astartes Bolt Pistol
+set1main alt: Wrath of the Nameless Brother
+set1off 3: Astartes Chainsword / Astartes Combat Knife
+set1off 4: Angel's Descent Astartes Chainsword
+set1off alt: Xenophase Sword / Grin of the Iron Wolf
+set2main 3: Astartes Bolter
+set2main 4: Astartes Typhoon Bolter
+set2main alt: Annihilating Astartes Bolter

@@ -1,0 +1,42 @@
+author: Revan619
+source: Lightning Assassin - Arc rifle assassin build (very strong)
+helm 2: Self-Calibrating Goggles
+helm 3: Self-Calibrating Goggles
+helm 4: Self-Calibrating Helmet
+armour 1: Death World Origin Light Flak Armour
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Death World Origin Enforcer Light Carapace
+armour 4: Death World Origin Enforcer Light Carapace
+neck 1: Hypnotising Pendant
+neck 2: Hypnotising Pendant / Dog Tag
+neck 3: Hypnotising Pendant / Dog Tag
+neck 4: Dashing Aquila / Dog Tag
+acc1 1: Metronome
+acc1 2: Pair Holster
+acc1 3: Pair Holster
+acc1 4: Pair Holster
+acc2 2: Enemy Finder
+acc2 3: Iron Cape
+acc2 4: Notes on weaknesses
+gloves 1: Stalker Gloves
+gloves 2: Marksman Bracers
+gloves 3: Marksman Bracers
+gloves 4: Marksman Bracers
+boots 1: Warmonger Boots
+boots 2: Warmonger Boots
+boots 3: Sharpshooter Boots
+boots 4: Sharpshooter Boots
+set1main 1: Arc Rifle
+set1main 2: Alpha's Arc Rifle
+set1main 3: Alpha's Arc Rifle
+set1main 4: Corpuscarii Oath
+set2main 1: Blast Wave
+set2main 2: Promise of Retribution
+set2main 3: Promise of Retribution
+set2main 4: Promise of Retribution
+set2off 2: Promise of Freedom
+set2off 3: Promise of Freedom
+set2off 4: Promise of Freedom
+somatic alt: Weapon Optimiser MKI / Weapon Optimiser MKII
+cortical alt: Telemetric Logis-Analyser MK-I / Telemetric Logis-Analyser MK-II
+musculoskeletal alt: Adaptive Servo-Struts MK 'Operative'

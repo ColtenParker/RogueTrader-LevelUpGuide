@@ -1,0 +1,47 @@
+author: Revan619
+source: The Tax Man (Update and rework of the old mandalorian build) - Exceptionally strong lasgun / shotgun build
+helm 1: Pinpointing Visor
+helm 2: Adeptus Arbites Helmet
+helm 3: Adeptus Arbites Helmet
+helm 4: Steel guidance
+armour 1: Death World Origin Light Flak Armour
+armour 2: War World Origin Enforcer Carapace
+armour 3: War World Origin Enforcer Carapace
+armour 4: Hive world Origin Voidsmen Armour / Warrior Armour
+cloak 1: Camouflage Robe
+cloak 2: Cloak of Hatred / Tactical Backpack
+cloak 3: Cloak of Hatred / Tactical Backpack
+cloak 4: Cloak of Hatred / Tempestus Carapace Elite Backpack
+neck 2: Ironclad Argument
+neck 3: Ironclad Argument
+neck 4: Ironclad Argument / The Vial of Falstow
+acc1 1: Mark of the Ruler
+acc1 2: Hadd-Pattern Data-Loom
+acc1 3: Hadd-Pattern Data-Loom
+acc1 4: Portable Motive Force Storage
+acc2 1: Book of war prayers
+acc2 2: Force Field Emitter
+acc2 3: Force Field Emitter
+acc2 4: Demolition Instructions
+gloves 1: Relished Anguish
+gloves 2: Relished Anguish
+gloves 3: Marksman Bracers
+gloves 4: Elastic Gloves / Compensator Gloves
+boots 2: Warmonger Boots
+boots 3: Warmonger Boots
+boots 4: Heavy Breacher's Boots / Navy Breacher Boots
+set1main 1: Blast Wave
+set1main 2: Nullifying Shotgun
+set1main 3: Mars Pattern Shotgun
+set1main 4: Double-Barreled Shotgun
+set1off 1: Reflective Shield
+set1off 2: Insulator Shield
+set1off 3: Insulator Shield
+set1off 4: Gunnery Shield
+set2main 1: Modified Lasgun
+set2main 2: Assault Lasgun
+set2main 3: Eroding Autogun
+set2main 4: Necrontech Hot Shot Lasgun
+optical alt: Focal Emitter MK Soldier
+somatic alt: Weapon Optimiser MKI / Weapon Optimiser MKII
+dextral alt: Hand of the Righteous

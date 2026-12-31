@@ -1,0 +1,34 @@
+author: Revan619
+source: Eogunn Februs - Grand Manipulus
+helm 2: Monocular of Ballistic Calculation
+helm 3: Monocular of Ballistic Calculation
+helm 4: Pain-Point Analyser
+helm alt: Commander's Monocle
+neck 2: Medal Of Alacrity
+neck 3: Medal Of Alacrity
+neck 4: Medal Of Alacrity
+neck alt: Omnissiah Holy Symbol / Synaptic Coagulator
+acc1 2: Touch of the Omnissiah
+acc1 3: Black Signet of the Inquisition
+acc1 4: Black Signet of the Inquisition
+acc1 alt: Touch of the Omnissiah
+acc2 2: Portative Manipulator
+acc2 3: Hadd-Pattern Data Loom
+acc2 4: Charge Collector
+acc2 alt: Cogni-Simulacrum EF-Ultima-Octodecimum
+gloves 2: Grenadier's Gloves
+gloves 3: Marksman Bracers
+gloves 4: Abyss Spinner Gloves
+gloves alt: Marksman Bracers
+set1main 2: Meltagun
+set1main 3: Meltagun
+set1main 4: [Sol-Pattern] Meltagun
+set2main 2: Alpha's Arc Rifle
+set2main 3: Alpha's Arc Rifle
+set2main 4: Arc Rifle Mindstorm
+optical alt: Line-Support Augur Array
+somatic alt: Lectro-Integrated Celling
+cortical alt: Telemetric Logis-Analyser MK Officer
+sinistral alt: Remote Revitaliser MK Officer
+dextral alt: Transonic Cannon / Magnarail Lance / Modified Magnarail Lance
+musculoskeletal alt: Grav-Core Circuit

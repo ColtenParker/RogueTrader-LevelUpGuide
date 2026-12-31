@@ -1,0 +1,48 @@
+author: cRPG Bro
+source: Solomorne & Glaito Dual 2H Shotguns Houndmaster Build
+helm 2: Adeptus Arbites Helmet
+armour 2: Death World Origin Armoured Bodyglove / Armour of Hidden Promise
+armour 3: Phantom Killer Bodyglove
+armour 4: Phantom Killer Bodyglove
+cloak 2: Cloak of Hatred
+neck 2: Trajectory Optimiser / Ironclad Argument
+neck 3: The Vial of Falstow
+neck 4: The Vial of Falstow
+acc1 2: Vigilance
+acc1 3: Demolition Instructions
+acc1 4: Demolition Instructions
+acc2 2: Martyr's Penance
+acc2 3: Portable Motive Force Storage / Arbitrator's Signal Ring
+acc2 4: Portable Motive Force Storage / Arbitrator's Signal Ring
+gloves 2: Stabilising Bracers
+gloves 3: Elastic Gloves
+gloves 4: Elastic Gloves
+boots 2: Warmonger Boots
+boots 3: Navy Breacher Boots
+boots 4: Navy Breacher Boots
+set1main 2: Nullifying Shotgun / Shredder Shotgun
+set1off 2: Crescendo
+set2main 2: Deadly Repeater
+set1main 3: Double-Barreled Shotgun
+set1main 4: Double-Barreled Shotgun
+set2main 3: Stupor
+set2main 4: Stupor
+pet 2: Living Snare / Protective Instinct
+pet 4: Heel Protocol / Steel Predator MK-II
+dextral alt: Hand of Penance
+optical alt: Master-Link Visors
+somatic alt: Adaptive Hemo-Filter MK-I
+fill: Revan619's Solomorne Anthar - Cyber-Master Leashmaster
+*helm 3: Adeptus Arbites Helmet
+*helm 4: Gunslinger's Helmet
+*helm alt: Steel guidance
+*armour alt: Warrior Armour
+*cloak 3: Cloak of Hatred
+*cloak 4: Tempestus Carapace Elite Backpack
+*cloak alt: Cloak of Hatred
+*neck alt: Ruby Splash
+*acc1 alt: Seal of the Purifier
+*gloves alt: Elastic Gloves / Gloves of Rapid Desolation
+*boots alt: Recoil Warboots
+*pet 3: Wrath of the Meek
+*sinistral alt: Hand of Penance

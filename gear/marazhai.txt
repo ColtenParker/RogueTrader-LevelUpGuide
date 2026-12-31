@@ -1,0 +1,30 @@
+author: Revan619
+source: Dracon Marazhai - Kabalite Assassin
+helm 3: Self-Calibrating goggles
+helm 4: Self-Calibrating goggles
+armour 3: Incubus Blade Armour
+armour 4: Wych's Last Cry
+armour alt: Gift of the Grave Lotus
+cloak 3: Navy Swashbuckler's Coat
+cloak 4: Swiftshroud Cloak
+cloak alt: Cloak of Bloodthirst
+neck 3: Dog Tag
+neck 4: Slicing Symbol
+acc1 3: Iron Cape
+acc1 4: Litany of Exhaustion
+acc1 alt: Accelerator
+acc2 3: Brinkwalker Pendant
+acc2 4: Notes On Weaknesses
+acc2 alt: Iron Cape
+gloves 3: Undying Rage
+gloves 4: Riposte Gloves
+gloves alt: Undying Rage
+boots 3: Blitz Boots
+boots 4: Blitz Boots
+set1main 3: Interrogator's Dagger / Serrated Glimmersteel Blade
+set1main 4: Lilaethan's Fury
+set1off 3: Serrated Glimmersteel Blade
+set1off 4: Hekatarii Blade of Bloodthirst
+set2main 3: Bloodseeker Klaive
+set2main 4: Djin Blade of Yremeryss
+set2off 4: Insatiable Djin Blade

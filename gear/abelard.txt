@@ -1,0 +1,55 @@
+author: cRPG Bro
+source: Updated Abelard 1H & Shield Damage/Tank God Build
+helm 1: Helm of Determination / Helmet of the Devoted Protector
+helm 2: The Guardian Crown
+helm 3: Marshal's Helmet of the Koronus Expanse / The Guardian Crown
+helm 4: Marshal's Helmet of the Koronus Expanse / The Guardian Crown
+armour 1: Casing Chestplate
+armour 2: Fortress World Origin Tempestus Carapace
+armour 3: Adherent of Mankind / War World Origin Tempestus Elite Carapace
+armour 4: Adherent of Mankind / War World Origin Tempestus Elite Carapace
+cloak 1: Xenopelt Cloak
+cloak 2: Malpian Shroud
+neck 1: Grace of the Oblivious
+neck 2: Invigorating Resolve
+acc1 1: Mark of the Ruler
+acc1 2: Vigilance
+acc1 3: Saint Cognatius's Scriptures
+acc1 4: Saint Cognatius's Scriptures
+acc2 1: First Aid Manual
+acc2 2: Martyr's Penance
+acc2 3: Tactica Imperialis Excerpt ~ critical damage only with pistols / Military Combi-Tool / Book of War Prayers
+acc2 4: Tactica Imperialis Excerpt ~ critical damage only with pistols / Military Combi-Tool / Book of War Prayers
+gloves 1: Relished Anguish
+gloves 2: Augmented Gloves
+boots 1: Pneumo Boots
+boots 2: Inertia Boots
+set1main 1: Noble Sword / Balanced Maul
+set1off 1: Reflective Shield
+set1main 2: Heavy Maul
+set1off 2: Heavy Shield
+set2main 2: Heavy Emergency Cutter / "Any rock saw"
+set1main 3: Heavy Maul
+set1off 3: Solid Shield
+set1main 4: Heavy Maul
+set1off 4: Solid Shield
+fill: Revan619's Abelard the Defender
+*helm alt: Tactical Genius / Retinal Analyser
+*armour alt: "Any Power Armour"
+*cloak 3: Malpian Shroud
+*cloak 4: Malpian Shroud
+*neck 3: Invigorating Resolve
+*neck 4: Invigorating Resolve
+*gloves 3: Adaptive Gloves
+*gloves 4: Adaptive Gloves
+*gloves alt: Augmented Gloves
+*boots 3: Pneumo Boots
+*boots 4: Void Veteran Boots
+*boots alt: Inertia Boots
+*set1main alt: Excruciating Shriek / Torturer
+*set2main 1: Balanced Maul
+*set2main 3: Heavy Emergency Cutter
+*set2main 4: Well-Maintained Heavy Rock Saw
+*set2main alt: Piety's Charge
+*set2off 1: Stronghold
+*optical alt: Focal Emitter MK-I / Focal Emitter MKII

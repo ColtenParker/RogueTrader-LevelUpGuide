@@ -1,0 +1,56 @@
+author: Revan619
+source: Kibellah - Death Cult Executioner
+helm 1: Face of the Sovereign
+helm 2: Mechanicus Respirator
+helm 3: Mechanicus Respirator
+helm 4: Carmine Crown
+armour 1: Light Spinner's breastplate
+armour 2: Spinner's Breastplate / Condensed Carapace
+armour 3: Spinner's Breastplate / Condensed Carapace
+armour 4: Condensed Carapace / Shadow of the undying One
+armour alt: Adherent of Mankind
+cloak 1: Reaper Cape
+cloak 2: Pack of Reagents / Swashbuckler Cloak
+cloak 3: Bladedancer's Mantle / Swashbuckler Cloak
+cloak 4: Bladedancer's Mantle / Swashbuckler Cloak
+cloak alt: Bladedancer's Mantle / High Spinner Cloak
+neck 1: Martyr's Bone Charm
+neck 2: Anatomist's Amulet
+neck 3: Anatomist's Amulet
+neck 4: The Vial of Falstow
+neck alt: Invigorating Resolve / "Malpain Shroud Cloak"
+acc1 1: Blood Drinker
+acc1 2: Chirurgeon's Manual
+acc1 3: Chirurgeon's Manual
+acc1 4: Voidborn's Pride
+acc1 alt: Seal of the Purifier
+acc2 2: Diagnostor
+acc2 3: Diagnostor
+acc2 4: Diagnostor
+acc2 alt: Iron Cape
+gloves 1: Crimson Oblivion
+gloves 2: The Hand of Avolius / Executioner's Gauntlets
+gloves 3: The Hand of Avolius / Executioner's Gauntlets
+gloves 4: The Hand of Avolius / Executioner's Gauntlets
+gloves alt: Inevitable Demise
+boots 1: Skirmisher Boots
+boots 2: Skirmisher Boots
+boots 3: Skirmisher Boots / Fencing Boots
+boots 4: Navy Breacher Boots
+boots alt: Inertia Boots / Void Veteran Boots
+set1main 1: Noble Sword
+set1main 2: Severed Hand
+set1main 3: Sharpened Venom Blade
+set1main 4: Imminent Torment
+set1off 1: Wrath of Saint Drusus
+set1off 2: Exotic Venom Blade
+set1off 3: Blackhaze Venom Blade
+set1off 4: Imminent Torment
+set2main 2: Bloodthirster
+set2main 3: Bloodthirster
+set2main 4: Well-Maintained Heavy Rock Saw
+set2main alt: Well-Maintained Heavy Rock Saw
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+somatic alt: Neural System Graft MK Warrior / Neural System Graft MKII
+dextral alt: Relic Augment / Chymist Combat Infuser
+musculoskeletal alt: Skullcrushers

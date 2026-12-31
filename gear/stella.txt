@@ -1,0 +1,51 @@
+author: Revan619
+source: Stella the Miraculist - Conduit of the Emperor
+helm 2: Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Ethereal Visor
+helm alt: The Master's Visage
+armour 2: Breacher's Armour
+armour 3: Adherent of Mankind
+armour 4: Adherent of Mankind
+armour alt: Thunder Bearer / Psyker's Breastplate
+cloak 2: Cloak of Hatred
+cloak 3: Cloak of Hatred
+cloak 4: Cloak of Hatred
+cloak alt: Blood Fury Cloak
+neck 2: Requiemator
+neck 3: Requiemator
+neck 4: Psy Focus
+neck alt: Starmist Scarf / Tainted Amulet
+acc1 2: Saint Cognatius's Scriptures / Chains of Domination
+acc1 3: Hand of Offence
+acc1 4: Hand of Offence
+acc1 alt: Saint Cognatius's Scriptures / Bladewings
+acc2 2: Warp Surge Brooch
+acc2 3: Warp Surge Brooch
+acc2 4: Warp Surge Brooch
+acc2 alt: Grimoire of the void / Chains of Domination
+gloves 2: Augmented Gloves
+gloves 3: Careful Hands
+gloves 4: Firm Hands
+gloves alt: Warp Conductor Gloves / Inevitable Demise
+boots 2: Sororitas Boots / Impulse Boots
+boots 3: Sororitas Boots / Impulse Boots
+boots 4: Sororitas Boots / Impulse Boots
+boots alt: Bonecrushers / Breacher Boots / Pilgrim's Tread
+set1main 2: Poing Gauche
+set1main 3: Lawbringer
+set1main 4: The Crunch
+set1main alt: Torturer
+set1off 2: Kindling Wrath / Earthbreaker
+set1off 3: Poing Gauche
+set1off 4: Poing Gauche
+set1off alt: The Crunch
+set2main 2: The Hammer of Epiphany
+set2main 3: The Hammer of Epiphany
+set2main 4: Piety's Charge
+set2main alt: Emperor's Will
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+somatic alt: Adaptive Hemo-Filter MK-I / Adaptive Hemo-Filter MK-II
+cortical alt: Telemetric Logis-Analyser
+sinistral alt: Manus Contundens
+dextral alt: Hand of the Righteous

@@ -1,0 +1,34 @@
+author: Revan619
+source: Primaris-rogue Witch - very OP staff caster
+helm 1: Analyst's Helmet
+helm 2: Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Ghost Helm
+armour 1: Psychic Bodyglove
+cloak 1: Phantom Cloak
+cloak 2: Singed Cape
+cloak 3: Singed Cape
+cloak 4: Singed Cape
+neck 1: Missionary Oath
+neck 2: Vortex Pendant
+neck 3: Vortex Pendant
+neck 4: Vortex Pendant
+acc1 2: Spirit Drape
+acc1 3: Spirit Drape
+acc1 4: Spirit Drape
+acc2 2: Warp Surge Brooch
+acc2 3: Warp Surge Brooch
+acc2 4: Warp Surge Brooch
+gloves 1: Stalker Gloves
+gloves 4: Abyssal Conduit
+boots 2: Psyker's Footwear
+boots 3: Psyker's Footwear
+boots 4: Boots of Decay
+set1main 1: Psychic Staff / Charged Staff
+set1main 2: Charged Staff
+set1main 3: Blood Drinker Staff
+set1main 4: Blood Drinker Staff
+set2main 1: Long-las
+set2main 2: Charged Staff
+set2main 3: Charged Staff
+set2main 4: Staff of Shock and Awe

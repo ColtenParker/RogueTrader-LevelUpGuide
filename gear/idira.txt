@@ -1,0 +1,52 @@
+author: Revan619
+source: Idira Tlass - Primaris-rogue Witch
+helm 1: Analyst's Helmet
+helm 2: Dark Visionary Hood / Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Thassertium Mask
+helm alt: Ethereal Visor / Tamer of the Empyrean / Ghost Helm
+armour 1: Psychic Bodyglove
+armour 2: Headhunter Light Carapace
+armour 3: Headhunter Light Carapace
+armour 4: Psyker's Breastplate
+armour alt: Chaos Bodyglove
+cloak 1: Phantom Cloak
+cloak 2: Singed Cape
+cloak 3: Singed Cape
+cloak 4: Singed Cape
+neck 1: Missionary Oath
+neck 2: Vortex Pendant
+neck 3: Vortex Pendant
+neck 4: Vortex Pendant
+neck alt: Starmist Scarf / Tainted Amulet
+acc1 2: Spirit Drape
+acc1 3: Spirit Drape / Grimoire of the Void
+acc1 4: Spirit Drape / Grimoire of the Void
+acc1 alt: Commander's Chrono / Ring of a thousand voices
+acc2 2: Warp Surge Brooch / Experimental Psy-Amplifier
+acc2 3: Warp Surge Brooch
+acc2 4: Warp Surge Brooch / Hand of Offence
+acc2 alt: Experimental Psy-Amplifier / Warp Reflex Ring
+gloves 1: Stalker Gloves
+gloves 2: Warp Conductor Gloves
+gloves 3: Warp Conductor Gloves
+gloves 4: Warp Conductor Gloves
+gloves alt: Abyssal Conduit
+boots 2: Psyker's Footwear / Skirmisher Boots
+boots 3: Psyker's Footwear / Skirmisher Boots
+boots 4: Skirmisher Boots
+boots alt: Boots of Decay
+set1main 1: Psychic Staff / Charged Staff
+set1main 2: Charged Staff
+set1main 3: Blood Drinker Staff
+set1main 4: Blood Drinker Staff
+set1main alt: Detachment from Death
+set2main 1: Long-las
+set2main 2: Staff of Blood / Staff of Mindsight
+set2main 3: Charged Staff
+set2main 4: Staff of Shock and Awe
+pet 2: Grave Chill
+pet 3: Grave Chill
+pet 4: Grave Chill
+pet alt: Warp Conductive Frame / Ether Wind
+cortical alt: Grey Hood

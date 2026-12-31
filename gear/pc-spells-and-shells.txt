@@ -1,0 +1,45 @@
+author: Revan619
+source: Spells & Shells (Formally Lina the Slayer) - very new player friendly gun wizard build
+helm 1: Pinpointing Visor
+helm 2: Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Eyes of Joyeuse / Ghost Helm / Ethereal Visor
+armour 1: Synskin / Psychic Bodyglove
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Death World Origin Enforcer Light Carapace
+armour 4: Greatcoat of Krieg
+cloak 1: Camouflage Robe
+cloak 2: Malpian Shroud / Tactical Backpack
+cloak 3: Malpian Shroud / Tactical Backpack
+cloak 4: Malpian Shroud / Tactical Backpack
+neck 2: Invigorating Resolve / Chain of Crystals
+neck 3: Invigorating Resolve / Chain of Crystals
+neck 4: Invigorating Resolve / Starmist Scarf
+acc1 1: Mark of the Ruler
+acc1 2: Warp Surge Brooch
+acc1 3: Warp Surge Brooch
+acc1 4: Warp Surge Brooch
+acc2 1: Book of war prayers
+acc2 2: Chains of Domination
+acc2 3: Hand of Offence
+acc2 4: Hand of Offence
+gloves 1: Stalker Gloves / Stabilising Bracers
+gloves 2: Recoil Gloves
+gloves 3: Gloves of Rapid Desolation
+gloves 4: Compensator Gloves / "Abyssal Gloves"
+boots 1: Skirmisher Boots
+boots 2: Warmonger Boots / Psyker's Footwear
+boots 3: Recoil Warboots
+boots 4: Caligae of Saint Keefe
+set1main 1: Modified Lasgun
+set1main 2: Hot Shot Lasgun
+set1main 3: Mezoa-Pattern Lasgun
+set1main 4: Necrontech Hot Shot Lasgun
+set2main 1: Charged Staff
+set2main 2: Charged Staff
+set2main 3: Charged Staff
+set2main 4: Sanctified Staff / Solar Staff
+optical alt: Focal Emitter MK Soldier
+somatic alt: Weapon Optimiser MK-I / Weapon Optimiser MK-II
+cortical alt: Cerebral Inverter MK-II
+dextral alt: Hand of the Righteous

@@ -1,0 +1,42 @@
+author: Revan619
+source: Trench Strategist - New Player friendly buffer
+helm 1: Ancient Terra Monocle
+helm 2: Commander's Monocle
+helm 3: Commander's Monocle
+helm 4: Commander's Monocle
+armour 1: Death World Origin Light Flak Armour
+armour 2: Breacher's Armour
+armour 3: Breacher's Armour
+armour 4: Hive World Origin Voidsmen Armour
+cloak 1: Commander Cloak
+cloak 2: Tactical Backpack
+cloak 3: Tactical Backpack
+cloak 4: Tempestus Carapace Elite Backpack
+neck 1: Medal of alacrity
+neck 2: Medal of alacrity / Chartist's Pendant
+neck 3: Medal of alacrity / Chartist's Pendant
+neck 4: Medal of alacrity / Chartist's Pendant
+acc1 2: Saint Cognatius's Scriptures
+acc1 3: Commander's Notes
+acc1 4: Commander's Notes
+acc2 2: Black Signet of the Inquisition
+acc2 3: Black Signet of the Inquisition
+acc2 4: Black Signet of the Inquisition
+gloves 1: Noble Silk Gloves
+gloves 2: Thrice Pioneer's Bracers
+gloves 3: Gloves of Rapid Desolation
+gloves 4: Gloves of Rapid Desolation
+boots 2: Adrenaline Warboots
+boots 3: Adrenaline Warboots
+boots 4: Adrenaline Warboots
+set1main 1: Modified Lasgun
+set1main 2: Hot Shot Lasgun
+set1main 3: Mezoa-Pattern Lasgun
+set1main 4: Necrontech Hot Shot Lasgun
+set2main 1: Long-las / Blast Wave
+set2main 2: Nullifying Shotgun
+set2main 3: Mars Pattern Shotgun
+set2main 4: Scoped Shotgun
+optical alt: Tactical Analyser
+somatic alt: Weapon Optimiser MK-I / Weapon Optimiser MK-II
+cortical alt: Telemetric Logis Analyser / Telemetric Logis-Analyser MK 'Officer'

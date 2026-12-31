@@ -28,6 +28,9 @@ internal static class Program
             return path == null ? null : Assembly.UnsafeLoadFrom(path);
         };
         Logic(File.ReadAllText(Path.Combine(args[0], "builds.json")));
+        GearChecks(GuideData.Parse(File.ReadAllText(Path.Combine(args[0], "builds.json"))),
+            GearData.Parse(File.ReadAllText(Path.Combine(args[0], "gear.json"))));
+        HandChecks.Run(GearData.Parse(File.ReadAllText(Path.Combine(args[0], "gear.json"))), Check);
         Hooks(Path.Combine(args[0], "LevelUpGuide.dll"));
         Console.WriteLine(s_Failed == 0 ? "All passed." : s_Failed + " failed.");
         return s_Failed == 0 ? 0 : 1;
@@ -152,6 +155,61 @@ internal static class Program
             .All(a => exact(a).Length > 0));
     }
 
+    private static void GearChecks(GuideData guide, GearData gear)
+    {
+        foreach (Build b in guide.Builds)
+        {
+            GearBuild g = gear.For(b);
+            Check($"{b.Companion}: has a gear list and weights", g != null && g.Bis.Count > 10 && g.Weights.Count > 20);
+            Check($"{b.Companion}: every listed item exists", g.Bis.SelectMany(x => x.Items).SelectMany(e => e.Guids).All(x => gear.Item(x) != null));
+            Check($"{b.Companion}: values its listed Act 4 weapons", g.List("set1main", "4").SelectMany(e => e.Guids)
+                .All(x => g.Score(gear.Item(x), gear, s => WeightEdits.Get(null, g, s)) > 0f));
+        }
+        Check("30 gear lists, one per build", gear.Builds.Count == guide.Builds.Count);
+
+        GearBuild abelard = gear.Builds["abelard"], argenta = gear.Builds["argenta"];
+        Func<string, string> id = name => gear.Items.First(i => i.Value.Name == name).Key;
+        Check("BIS label joins acts", abelard.Match(id("Malpian Shroud")).Label == "BIS Act 2-4");
+        Check("BIS label, one act", abelard.Match(id("Xenopelt Cloak")).Label == "BIS Act 1");
+        Check("alternative only", abelard.Match(id("Tactical Genius")).Label == "BIS alternative");
+        Check("filled slots are marked", abelard.Match(id("Adaptive Gloves")).Fill && !abelard.Match(id("Pneumo Boots")).Fill);
+        Check("unlisted item", abelard.Match(id("Commissar Cap")) == null && abelard.Match(null) == null);
+        Check("BIS now or later", abelard.Match(id("Xenopelt Cloak")).NowOrLater(1) && !abelard.Match(id("Xenopelt Cloak")).NowOrLater(2));
+
+        Func<string, float> one = s => 1f;
+        GearItem gloves = gear.Item(id("Augmented Gloves"));
+        Check("Augmented Gloves: +10 WS, +5 STR", gloves.Stats["WS"] == 10f && gloves.Stats["STR"] == 5f && !gloves.Special);
+        Check("score is stat times weight", abelard.Score(gloves, gear, s => s == "WS" ? 2f : 0f) == 20f);
+        Check("a melee build has no use for a gun", abelard.Score(gear.Item(id("Shuriken Pistol")), gear, one) == null);
+        Check("a build without a shield has no use for one", argenta.Score(gear.Item(id("Heavy Shield")), gear, one) == null
+            && abelard.Score(gear.Item(id("Heavy Shield")), gear, one) > 0f);
+        var bolter = new GearItem { Kind = "weapon", Range = "Ranged", Family = "none", Type = "none", Stats = { { "WeaponDamage", 10f } } };
+        Check("a weapon of another kind counts for less", Math.Abs(argenta.Score(bolter, gear, one).Value - 6f) < 0.01f);
+
+        var edits = new List<string>();
+        WeightEdits.Set(edits, abelard, "WS", 2.5f);
+        Check("weight can be changed for one build", WeightEdits.Get(edits, abelard, "WS") == 2.5f
+            && WeightEdits.Get(edits, argenta, "WS") == argenta.Weights["WS"] && WeightEdits.Any(edits, abelard));
+        WeightEdits.Set(edits, abelard, "WS", -1f);
+        Check("weight never goes below zero", WeightEdits.Get(edits, abelard, "WS") == 0f && edits.Count == 1);
+        WeightEdits.Set(edits, abelard, "WS", abelard.Weights["WS"]);
+        Check("setting the build's own weight clears the change", edits.Count == 0);
+        WeightEdits.Set(edits, abelard, "STR", 9f);
+        WeightEdits.Set(edits, argenta, "BS", 9f);
+        WeightEdits.Reset(edits, abelard);
+        Check("reset clears one build only", edits.Count == 1 && WeightEdits.Get(edits, argenta, "BS") == 9f);
+
+        Func<string, float, bool, bool, GearCandidate<string>> c = (guid, score, worn, special) =>
+            new GearCandidate<string> { Item = guid, Guid = guid, Score = score, Worn = worn, Special = special };
+        var list = new[] { new GearEntry { Guids = { "first" } }, new GearEntry { Guids = { "second" } } };
+        Check("listed item beats any score", GearChoice.Pick(new[] { c("junk", 99f, false, false), c("second", 0f, false, true) }, list).Item == "second");
+        Check("list order decides", GearChoice.Pick(new[] { c("second", 5f, true, false), c("first", 0f, false, false) }, list).Item == "first");
+        Check("higher score wins without a listed item", GearChoice.Pick(new[] { c("a", 5f, true, false), c("b", 6f, false, false) }, list).Item == "b");
+        Check("equal score keeps the worn item", GearChoice.Pick(new[] { c("a", 5f, false, false), c("b", 5f, true, false) }, list).Item == "b");
+        Check("a worn effect is not traded for a few points", GearChoice.Pick(new[] { c("a", 0f, true, true), c("b", 6f, false, false) }, list).Item == "a");
+        Check("empty slot, nothing of value", GearChoice.Pick(new[] { c("a", 0f, false, true) }, list) == null);
+    }
+
     private static void Hooks(string dll)
     {
         Assembly mod = Assembly.LoadFrom(dll);
@@ -164,7 +222,7 @@ internal static class Program
             types = e.Types.Where(t => t != null).ToArray();
         }
         var patches = types.Where(t => t.GetCustomAttributes<HarmonyPatch>().Any()).ToList();
-        Check("found the patch classes", patches.Count == 10);
+        Check("found the patch classes", patches.Count == 13);
         foreach (Type patch in patches)
         {
             try
@@ -179,6 +237,7 @@ internal static class Program
         {
             RuntimeHelpers.RunClassConstructor(mod.GetType("LevelUpGuide.Advisor").TypeHandle);
             RuntimeHelpers.RunClassConstructor(mod.GetType("LevelUpGuide.AutoSelect").TypeHandle);
+            RuntimeHelpers.RunClassConstructor(mod.GetType("LevelUpGuide.GearEquip").TypeHandle);
             Check("private fields of the level up slots exist", true);
         }
         catch (Exception e) { Check("private fields: " + e.GetBaseException().Message, false); }

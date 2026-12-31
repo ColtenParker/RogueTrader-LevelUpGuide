@@ -1,0 +1,54 @@
+author: Revan619
+source: Pasqal Haneumann - Dominus (Plasma battery)
+helm 1: Deck Officer's Helmet
+helm 2: Self-Calibrating goggles
+helm 3: Analyst's Helmet
+helm 4: Self-Calibrating Helmet
+helm alt: Enhanced Data-Tether Mask / Banisher's Hood
+armour 1: War World Origin Flak Chestplate
+armour 2: Adaptive Flak Vest
+armour 3: Adaptive Flak Vest
+armour 4: [Hive world Origin] Voidsmen Armour
+armour alt: Dragon Scale Power Armour ~ requires peak condition
+cloak 1: Emergency Injector
+cloak 2: Zealot Cloak
+cloak 3: Xeno Emitter
+cloak 4: Xeno Emitter
+cloak alt: Von Valancius Cloak
+neck 1: Hypnotising Pendant
+neck 2: Tarnished Breacher's Aquila
+neck 3: Dog Tag / Sage Necklace
+neck 4: Synaptic Coagulator
+neck alt: Dog Tag
+acc1 1: Metronome
+acc1 2: Metronome / Portable Cogitator
+acc1 3: Metronome / Portable Cogitator
+acc1 4: Vid-Capture Relay
+acc1 alt: False Reader's ring / Bead of Might ~ motive-force overload
+acc2 2: Bead of Concentration / Shifting Combi-Tool
+acc2 3: Bead of Concentration / Shifting Combi-Tool
+acc2 4: Long-Range Aim Lens
+acc2 alt: Prey Scanner
+gloves 1: Sniper Gloves
+gloves 2: Plasmashaper Gloves
+gloves 3: Plasmashaper Gloves
+gloves 4: Plasmashaper Gloves
+gloves alt: Inevitable Demise
+boots 1: Warmonger Boots
+boots 2: Sororitas Boots / Warmonger Boots
+boots 3: Sharpshooter Boots
+boots 4: Inertia Boots
+boots alt: Sharpshooter Boots / Sororitas Boots / Skirmisher Boots
+set1main 1: Omnissian Axe
+set1main 2: C-Delphim Pattern Omnissian Axe
+set1main 3: C-Delphim Pattern Omnissian Axe
+set1main 4: Tech-Militant's Omnissian Axe
+set1main alt: Omnissiah's Providence
+set2main 1: Plasma Gun / Sniper Rifle
+set2main 2: The Glow of Dead Stars
+set2main 3: Stella Neutrona
+set2main 4: Ragefire Plasma Gun
+set2main alt: Ancient Plasma Rifle
+optical alt: Ballistic Calculator / Cerebral Holo-Ocular / Ballistic Calculator ~ can kill allies
+somatic alt: Weapon Optimiser MKI / Weapon Optimiser MKII
+cortical alt: Cerebral Inverter MK I / Cerebral Inverter MK Hunter

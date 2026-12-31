@@ -1,0 +1,59 @@
+author: Revan619
+source: Saint’s Bulwark - Party Tank zealot
+helm 1: Tactical Goggles
+helm 2: Vostroyan Hat
+helm 3: Vostroyan Hat
+helm 4: Eyes of Joyeuse
+helm alt: "Psy Helms"
+armour 1: Ceramite Storm Trooper Carapace
+armour 2: Radiant Chestplate
+armour 3: Adherent of Mankind
+armour 4: Adherent of Mankind
+armour alt: "Power Armour"
+cloak 1: Von Valancius Cloak
+cloak 2: Malpian Shroud / Cloak of Retribution
+cloak 3: Malpian Shroud / Cloak of Retribution
+cloak 4: Cloak of Hatred / Malpian Shroud
+cloak alt: Swashbuckler Cloak
+neck 1: Denial of Nightmares
+neck 2: Invigorating Resolve / Requiemator
+neck 3: Invigorating Resolve / Requiemator
+neck 4: Requiemator / Invigorating Resolve
+neck alt: Strength of Will
+acc1 1: Theodora's Rosary
+acc1 2: Peculiar Trinket
+acc1 3: Peculiar Trinket
+acc1 4: Saint Cognatius's Scriptures
+acc1 alt: Hand of Offence
+acc2 2: Litany of Defiance
+acc2 3: Litany of Defiance
+acc2 4: Bladewings
+acc2 alt: Warp Surge Brooch
+gloves 1: Relished Anguish
+gloves 2: Adaptive Gloves
+gloves 3: Adaptive Gloves
+gloves 4: Firm Hands
+gloves alt: Inevitable Demise
+boots 1: Skirmisher Boots / Warmonger Boots
+boots 2: Impulse Boots / Breacher Boots
+boots 3: Bruiser Boots
+boots 4: Impulse Boots / Breacher Boots
+boots alt: Bonecrushers
+set1main 1: Unquenchable Fury
+set1main 2: Poing Gauche
+set1main 3: Lawbringer
+set1main 4: The Crunch
+set1main alt: Torturer
+set1off 1: Balanced Maul
+set1off 2: Kindling Wrath
+set1off 3: Poing Gauche
+set1off 4: Poing Gauche
+set1off alt: The Crunch
+set2main 2: The Hammer of Epiphany
+set2main 3: The Hammer of Epiphany
+set2main 4: Piety's Charge
+set2main alt: Emperor's Will
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+somatic alt: Subdermal Compensator
+cortical alt: Telemetric Logis-Analyser
+dextral alt: Hand of the Righteous

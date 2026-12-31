@@ -1,0 +1,51 @@
+author: Revan619
+source: Imperial Navy Breacher - Tanky offensive frontline (new player friendly)
+helm 1: Helm of Determination
+helm 2: The Guardian Crown
+helm 3: The Guardian Crown
+helm 4: The Guardian Crown
+armour 1: Ceramite Storm Trooper Carapace
+armour 2: Fortress World Origin Tempestus Carapace
+armour 3: Adherent of Mankind
+armour 4: Sanguine Judgement
+cloak 1: Xenopelt Cloak
+cloak 2: Malpian Shroud
+cloak 3: Malpian Shroud
+cloak 4: Malpian Shroud
+neck 1: Grace of the Oblivious
+neck 2: Invigorating Resolve
+neck 3: Invigorating Resolve
+neck 4: Invigorating Resolve
+acc1 1: First Aid Manual
+acc1 2: First Aid Manual
+acc1 3: First Aid Manual
+acc1 4: Helbrute Horn Trophy
+acc2 2: Combat Manipulator
+acc2 3: Combat Manipulator
+acc2 4: Blades Clone Field
+gloves 1: Relished Anguish
+gloves 2: Adaptive Gloves
+gloves 3: Adaptive Gloves
+gloves 4: Adaptive Gloves
+boots 1: Pneumo Boots
+boots 2: Pneumo Boots
+boots 3: Pneumo Boots
+boots 4: Void Veteran Boots
+set1main 1: "Sol Pattern Chainsword"
+set1main 2: Carnage
+set1main 3: Excruciating Shriek
+set1main 4: Tearing Vengeance
+set1off 1: Balanced Maul / Power Pick
+set1off 2: Epiphany
+set1off 3: Epiphany
+set1off 4: Excruciating Shriek
+set1off alt: Carnage
+set2main 1: Retobi-Pattern Greatsword
+set2main 2: Wrath of the Vile Rabble / Heavy Maul
+set2main 3: Wrath of the Vile Rabble / Heavy Maul
+set2main 4: Well-Maintained Heavy Rock Saw / Heavy Maul
+set2off 2: Blade of Sorrow / "Shield"
+set2off 3: Blade of Sorrow / "Shield"
+set2off 4: "Shield"
+optical alt: Focal Emitter MK-I / Focal Emitter MKII
+somatic alt: Galvanic Carapace ~ super optional

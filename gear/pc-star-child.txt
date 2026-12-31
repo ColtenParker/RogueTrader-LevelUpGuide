@@ -1,0 +1,44 @@
+author: Revan619
+source: The Star Child - Arc Rifle Turbo Charge Wrath of the Emperor build (highest end game damage build but main power spike is act 3)
+helm 1: Tactical Goggles
+helm 2: Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Eyes of Joyeuse
+armour 1: Death World Origin Light Flak Armour
+armour 2: Breacher's Armour
+armour 3: Breacher's Armour
+armour 4: Breacher's Armour / Warrior Armour
+cloak 1: Camouflage Robe
+cloak 2: Malpian Shroud
+cloak 3: Malpian Shroud
+cloak 4: Malpian Shroud / Lady Theodora's Mantle
+neck 2: Invigorating Resolve
+neck 3: Invigorating Resolve
+neck 4: Invigorating Resolve / Starmist Scarf / Onslaught Amulet
+acc1 1: Book of war prayers
+acc1 2: Warp Surge Brooch / Grimoire of the Void
+acc1 3: Warp Surge Brooch / Grimoire of the Void
+acc1 4: Warp Surge Brooch / Grimoire of the Void
+acc2 1: Metronome
+acc2 2: Spirit Drape
+acc2 3: Spirit Drape / Long Range Aim Lens
+acc2 4: Spirit Drape / Long Range Aim Lens
+gloves 1: Sniper Gloves
+gloves 2: Marksman Bracers
+gloves 3: Marksman Bracers
+gloves 4: Marksman Bracers / Abyssal Conduit
+boots 1: Skirmisher Boots
+boots 2: Warmonger Boots
+boots 3: Sharpshooter Boots / Blitz Boots
+boots 4: Caligae of Saint Keefe / Blitz Boots
+set1main 1: Arc Rifle
+set1main 2: Alpha's Arc Rifle
+set1main 3: Alpha's Arc Rifle
+set1main 4: Arc Rifle Mindstorm / Corpuscarii Oath
+set2main 1: Psychic Staff
+set2main 2: Sanctified Staff
+set2main 3: Sanctified Staff
+set2main 4: Sanctified Staff
+somatic alt: Weapon Optimiser / Adaptive Hemo-Filter
+cortical alt: Cerebral Inverter MK Tactician
+dextral alt: Hand of the Righteous ~ optional as can debuff allies

@@ -1,0 +1,45 @@
+author: Revan619
+source: Commissar General (Sebastian Yarrick) - Support pistol build
+helm 1: Ancient Terra Monocle
+helm 2: Commander's Monocle
+helm 3: Commissar Cap
+helm 4: Commissar Cap
+armour 1: Death World Origin Light Flak Armour
+armour 2: Breacher's Armour
+armour 3: Breacher's Armour
+armour 4: [Hive world Origin] Voidsmen Armour / Warrior Armour
+cloak 1: Von Valancius Cloak
+cloak 2: Tactical Backpack
+cloak 3: Tactical Backpack
+cloak 4: Tempestus Carapace Elite Backpack
+neck 1: Amulet of the Indomitable Spirit / Medal of Alacrity
+neck 2: Medal of Alacrity / Chartist's Pendant
+neck 3: Medal of Alacrity / Chartist's Pendant
+neck 4: Medal of Alacrity / Onslaught Amulet
+acc1 1: Theodora's Rosary
+acc1 2: Pair Holster
+acc1 3: Pair Holster
+acc1 4: Pair Holster
+acc2 2: Saint Cognatius's Scriptures
+acc2 3: Saint Cognatius's Scriptures
+acc2 4: Commander's Chrono
+gloves 1: Thrice-Pioneer's Bracers
+gloves 2: Deflection Gloves
+gloves 3: Gloves of Rapid Desolation
+gloves 4: Gloves of Rapid Desolation
+boots 2: Commissar Boots
+boots 3: Commissar Boots / Recoil Warboots
+boots 4: Commissar Boots / Recoil Warboots
+set1main 1: Ripper Autopistol
+set1main 2: Mezoa-Pattern Autopistol
+set1main 3: Mezoa-Pattern Autopistol
+set1main 4: Daredevil Pistol
+set1off 1: Hot Shot Laspistol
+set1off 2: Quick-Firing Laspistol
+set1off 3: Beggar's Weapon
+set1off 4: Quick-firing laspistol
+set2main 1: Modified Lasgun
+set2main 2: Hunting Rifle
+set2main 3: Sharpshooter Rifle
+set2main 4: Anti-Vehicle Revolver
+set2off 4: Beggar's Weapon

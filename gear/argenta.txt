@@ -1,0 +1,51 @@
+author: Revan619
+source: Sister Argenta - Retributor (Highest Burst Damage build in the game)
+helm 1: Pinpointing Visor
+helm 2: Gunslinger's Helmet
+helm 3: Corruption Eradicator Helmet
+helm 4: Corruption Eradicator Helmet
+helm alt: Gunslinger's Helmet
+armour 1: Synskin
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Death World Origin Enforcer Light Carapace
+armour 4: "One Star Power Armour"
+cloak 1: Camouflage Robe
+cloak 2: Cape of Righteous Fury
+cloak 3: Tactical Backpack
+cloak 4: Tactical Backpack
+neck 2: Blessed Bolter Casing
+neck 3: Blessed Bolter Casing
+neck 4: Blessed Bolter Casing
+neck alt: Martyr's Reliquary / Ruby Splash / Fury Incarnate
+acc1 1: Mark of the Ruler
+acc1 2: Chains of Domination
+acc1 3: Chains of Domination
+acc1 4: Rosary of Righteous Retribution
+acc1 alt: Echo of Victory / Chains of Domination
+acc2 1: Book of war prayers
+acc2 2: Enemy Finder
+acc2 3: Enemy Finder / Iron Cape
+acc2 4: Bead of Might / Echo of Victory
+acc2 alt: Bead of Might ~ requires Motive-Force Overload
+gloves 1: Stabilising Bracers / Relished Anguish
+gloves 2: Recoil Gloves
+gloves 3: Recoil Gloves
+gloves 4: Compensator Gloves
+gloves alt: Gloves of Rapid Desolation / Inevitable Demise
+boots 1: Warmonger Boots
+boots 2: Breezecatcher boots / Sororitas Boots
+boots 3: Recoil Warboots
+boots 4: Caligae of Saint Keefe
+boots alt: Recoil Warboots
+set1main 1: Modified Bolter
+set1main 2: Heavy Bolter
+set1main 3: Heavy Bolter
+set1main 4: Improved Heavy Bolter
+set2main 1: Blast wave / Flamer
+set2main 2: Fiery Retribution
+set2main 3: Fiery Retribution
+set2main 4: Judex
+set2main alt: Purging Fury
+optical alt: Focal Emitter MK Soldier
+somatic alt: Weapon Optimiser MKI / Weapon Optimiser MK AM
+dextral alt: Hand of the Righteous

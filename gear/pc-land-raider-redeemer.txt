@@ -1,0 +1,53 @@
+author: Revan619
+source: Land Raider Redeemer - Tank Pyro Build (very new player friendly)
+helm 1: Deck Officer's Helmet
+helm 2: Mechanicus Respirator / Thassertium Mask
+helm 3: Thassertium Mask
+helm 4: Eyes of Joyeuse
+armour 1: Ceramite Storm Trooper Carapace
+armour 2: Zarkovian Soldier's Armour
+armour 3: Adherent of Mankind
+armour 4: Adherent of Mankind
+cloak 1: Xenopelt Cloak
+cloak 2: Malpian Shroud
+cloak 3: Malpian Shroud
+cloak 4: Malpian Shroud
+neck 1: Grace of the Oblivious
+neck 2: Invigorating Resolve
+neck 3: Invigorating Resolve
+neck 4: Invigorating Resolve
+acc1 1: First Aid Manual
+acc1 2: Warp Surge Brooch / First Aid Manual
+acc1 3: Warp Surge Brooch
+acc1 4: Commander's Chrono / Warp Surge Brooch
+acc2 2: Diagnostor
+acc2 3: Hand of Offence / Diagnostor
+acc2 4: Hand of Offence / Diagnostor
+gloves 1: Gloves of Endurance
+gloves 2: Augmented Gloves / Adaptive Gloves
+gloves 3: Augmented Gloves / Adaptive Gloves
+gloves 4: Augmented Gloves / Adaptive Gloves
+boots 1: Pneumo Boots
+boots 2: Pneumo Boots
+boots 3: Fencing Boots / Pneumo Boots
+boots 4: Void Veteran Boots
+set1main 1: Power Pick
+set1main 2: Veilrender / Epiphany
+set1main 3: Cursebringer
+set1main 4: Incinerator
+set1off 1: Stronghold
+set1off 2: Old Shield
+set1off 3: Flames of Retribution
+set1off 4: Meragon Shield / Intimidating Growl
+set2main 1: Noble Sword / Veilrender
+set2main 2: Veilrender / Awakened Nightmare
+set2main 3: Heavy Emergency Cutter
+set2main 4: Well-Maintained Heavy Rock Saw
+set2off 1: Stronghold
+set2off 2: Old Shield
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+somatic alt: Adaptive Hemo-Filter MK-I / Adaptive Hemo-Filter MK-II
+cortical alt: Telemetric Logis Analyser MK Officer / Telemetric Logis Analyser MK I / Telemetric Logis Analyser MK II
+sinistral alt: Hand of the Cursed
+dextral alt: Relic Augment / Chymist Combat Infuser
+musculoskeletal alt: Skullcrushers

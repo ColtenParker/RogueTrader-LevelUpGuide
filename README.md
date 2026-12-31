@@ -20,6 +20,35 @@ offers another pick from the same build. Mercenaries are left alone.
 Options are in the mod manager window (Ctrl+F10): marks on/off, automatic selection on/off, panel on/off, panel size and position,
 and the build for your character.
 
+## Gear guide
+
+**New in 3.0.0 and not yet tested in the game.** Make a manual save before you use its equip buttons.
+
+Since 3.0.0 the mod also says which gear suits each character, based on the build they follow. It covers your character
+(once you chose a build) and every companion you recruited, including those left on the ship.
+
+- **Item tooltips** end with a line per character the item is good for: `BIS Act 2` when it is on the build's gear list, or its
+  score next to the worn item's. If someone cannot wear it yet, the line says why.
+- **Item icons** in the inventory, loot windows, vendors and cargo get a gold diamond for BIS or a green arrow for an upgrade.
+  Only items someone can wear now are marked.
+- **A message** appears when you pick up something a character wants, or send it to cargo. The item still goes.
+- **The gear plan** on the inventory screen (a small "Gear" bar until you click **Show**) lists what the build wants per slot
+  and act, and whether you have it.
+  - **Equip best** puts on this act's listed items first, then the highest scores. It only uses the shared inventory and never
+    takes anything another character wears. The panel shows each change before you click.
+  - **Unequip all** clears the character you are viewing. Quick slots, implants and pet gear stay.
+  - **Stat weights** shows what each stat is worth for the build. You can change them, and reset them.
+
+Each part can be turned off in the mod manager window (Ctrl+F10).
+
+**What the score cannot tell you:** it adds up the bonuses that always apply. Many items are worn for a special effect
+instead, and those effects are not scored; the tooltip says so. That is why a worn helmet, cloak, neck item, accessory, gloves
+or boots with such an effect is only replaced by a listed item. The starting weights are this mod's own estimate from
+what each build raises, not the build author's.
+
+The gear lists are Revan619's "End of Act suggestion" tables. Abelard, Jae and Solomorne use the items cRPG Bro names in
+their videos; slots he leaves open are filled from Revan619's closest version and marked `*`.
+
 ## Your character's build
 
 Starting a new game: during character creation the panel lists the builds. Choose one and it shows what to pick in each
@@ -128,6 +157,18 @@ python tools/revan_pc_import.py <sheet.xlsx> builds
 A player build file has `player: <id>`, `homeworld:`, `origin:` and `choices:` (Forge World implant, psyker discipline,
 Arbitrator type) instead of `blueprint:`. The compiler starts it from those character creation choices.
 
+## Gear lists
+
+`gear/<build>.txt` holds each build's list; the format is described at the top of `tools/gear_import.py`.
+
+```
+python -X utf8 tools/gear_import.py <sheet.xlsx> builds gear
+./compile-gear.sh <blueprints.pkl>
+```
+
+The import overwrites the lists, except the lines without `*` in `abelard.txt`, `jae.txt` and `solomorne.txt`, which come from
+the videos. The compiler refuses a name the game does not have in that slot, and reads every item's stats from the game's data.
+
 ## Scripts
 
 - `./test.sh` builds the mod and runs the checks that do not need the game running
@@ -137,5 +178,5 @@ To uninstall, delete `UnityModManager/LevelUpGuide` in the game's LocalLow folde
 
 ## License
 
-The code and tools are MIT licensed (see `LICENSE`). The build picks in `builds/` and `src/Data/builds.json` are the work
+The code and tools are MIT licensed (see `LICENSE`). The build picks and gear lists in `builds/`, `gear/` and `src/Data/` are the work
 of Revan619 and cRPG Bro and belong to them; the license covers the code only.

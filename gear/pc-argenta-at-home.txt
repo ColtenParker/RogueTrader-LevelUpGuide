@@ -1,0 +1,44 @@
+author: Revan619
+source: Argenta at Home - Meme name but insanely OP heavy gunner build
+helm 1: Pinpointing Visor
+helm 2: Gunslinger's Helmet
+helm 3: Gunslinger's Helmet
+helm 4: Gunslinger's Helmet
+armour 1: Death World Origin Light Flak Armour
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Adherent of Mankind
+armour 4: "Artificer Power Armour"
+cloak 1: Camouflage Robe
+cloak 2: Cape of Righteous Fury
+cloak 3: Tactical Backpack
+cloak 4: Tactical Backpack
+neck 2: Blessed Bolter Casing
+neck 3: Blessed Bolter Casing
+neck 4: Blessed Bolter Casing
+acc1 1: Mark of the Ruler
+acc1 2: Chains of Domination
+acc1 3: Chains of Domination
+acc1 4: Chains of Domination
+acc2 1: Book of war prayers
+acc2 2: Enemy Finder
+acc2 3: Enemy Finder
+acc2 4: Bead of Might
+gloves 1: Relished Anguish
+gloves 2: Recoil Gloves
+gloves 3: Recoil Gloves
+gloves 4: Compensator Gloves
+boots 1: Warmonger Boots
+boots 2: Breezecatcher boots
+boots 3: Recoil Warboots
+boots 4: Caligae of Saint Keefe
+set1main 1: Modified Bolter
+set1main 2: Heavy Bolter
+set1main 3: Heavy Bolter
+set1main 4: Improved Heavy Bolter
+set2main 1: Blast Wave
+set2main 2: Nullifying Shotgun
+set2main 3: Mars Pattern Shotgun
+set2main 4: Scoped Shotgun
+optical alt: Focal Emitter MK Soldier
+somatic alt: Weapon Optimiser MKI / Weapon Optimiser MK AM
+dextral alt: Hand of the Righteous

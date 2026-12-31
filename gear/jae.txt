@@ -1,0 +1,43 @@
+author: cRPG Bro
+source: Updated Jae Dual Pistols Eaglemancer Build
+helm 2: Helm of Determination
+helm 3: Commissar Cap
+helm 4: Commissar Cap
+armour 2: Spinner's Breastplate ~ he says any armour works
+armour 3: Duellist Uniform / Phantom Killer Bodyglove
+armour 4: Duellist Uniform / Phantom Killer Bodyglove
+cloak 2: Tactical Backpack
+cloak 3: Tactical Backpack
+cloak 4: Tactical Backpack
+neck 2: Chartist's Pendant
+acc1 2: Pair Holster
+acc1 3: Tactica Imperialis Excerpt
+acc1 4: Tactica Imperialis Excerpt
+acc2 2: Saint Cognatius's Scriptures / Heart of the Nameless
+acc2 3: Saint Cognatius's Scriptures / Pair Holster
+acc2 4: Saint Cognatius's Scriptures / Pair Holster
+gloves 2: Marksman Bracers / Sniper Gloves
+gloves 3: Gloves of Rapid Desolation
+gloves 4: Gloves of Rapid Desolation
+boots 2: Commissar Boots / Skirmisher Boots / Warmonger Boots
+boots 3: Recoil Warboots
+boots 4: Recoil Warboots
+set1main 2: Shuriken Pistol / Promise of Retribution / Foehammer / Quick-Firing Laspistol
+set1off 2: Shuriken Pistol / Promise of Freedom / Foehammer
+set2main 2: Alpha's Arc Rifle
+set1main 3: Upgraded Shuriken Pistol / Anti-Vehicle Revolver
+set1off 3: Upgraded Shuriken Pistol / Bone Shatterer
+set2main 3: Arc Rifle Mindstorm / Alpha's Arc Rifle
+set1main 4: Upgraded Shuriken Pistol / Anti-Vehicle Revolver
+set1off 4: Upgraded Shuriken Pistol / Bone Shatterer
+set2main 4: Arc Rifle Mindstorm / Alpha's Arc Rifle
+pet 2: Enhanced Optics / Air Support
+pet 3: Sky Hunter MK-II
+pet 4: Sky Hunter MK-II
+fill: Revan619's Jae the Technician
+*neck 3: Trajectory Optimiser
+*neck 4: Onslaught Amulet
+*acc2 alt: Portative Manipulator / Ring of Honeyed Words
+*optical alt: Tactical Analyser
+*somatic alt: Jae's Cervical Node ~ causes bleed / Jae's Cervical Node
+*sinistral alt: The Hand That feeds

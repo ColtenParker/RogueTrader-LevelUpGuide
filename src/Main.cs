@@ -20,6 +20,16 @@ namespace LevelUpGuide
         public float PanelX = 40f;
         public float PanelY = 140f;
         public float PanelScale = 1f;
+        public bool GearTooltip = true;
+        public bool GearMarks = true;
+        public bool GearAlerts = true;
+        public bool GearPanel = true;
+        // Starts as a small "Gear" bar, so it does not cover the inventory until it is wanted.
+        public bool GearPanelCollapsed = true;
+        public float GearPanelX = 40f;
+        public float GearPanelY = 140f;
+        /// <summary>Stat weights the player changed, see WeightEdits.</summary>
+        public List<string> GearWeights = new List<string>();
         /// <summary>The player character build of each playthrough, see PlayerChoices.</summary>
         public List<string> PlayerBuilds = new List<string>();
 
@@ -31,6 +41,8 @@ namespace LevelUpGuide
         public static bool Enabled { get; private set; }
         public static Settings Settings { get; private set; }
         public static GuideData Guide { get; private set; }
+        /// <summary>Null when gear.json could not be read: the level up guide works without it.</summary>
+        public static GearData Gear { get; private set; }
 
         private static UnityModManager.ModEntry s_Entry;
         private static Harmony s_Harmony;
@@ -41,6 +53,8 @@ namespace LevelUpGuide
             s_Entry = modEntry;
             Settings = UnityModManager.ModSettings.Load<Settings>(modEntry);
             Guide = GuideData.Parse(File.ReadAllText(Path.Combine(modEntry.Path, "builds.json")));
+            try { Gear = GearData.Parse(File.ReadAllText(Path.Combine(modEntry.Path, "gear.json"))); }
+            catch (Exception e) { Report("gear.json", e); }
             modEntry.OnToggle = OnToggle;
             modEntry.OnGUI = OnGUI;
             modEntry.OnSaveGUI = entry => Settings.Save(entry);
@@ -64,12 +78,14 @@ namespace LevelUpGuide
                 }
                 s_Harmony = harmony;
                 Panel.Create();
+                GearAlerts.Create();
             }
             else if (!enable && s_Harmony != null)
             {
                 s_Harmony.UnpatchAll(s_Harmony.Id);
                 s_Harmony = null;
                 Panel.Remove();
+                GearAlerts.Remove();
                 ForgetPendingBuild(); // the patches that would end character creation properly are gone
             }
             Enabled = enable;
@@ -198,6 +214,10 @@ namespace LevelUpGuide
             Settings.MarkPicks = GUILayout.Toggle(Settings.MarkPicks, " Mark the guide's pick in the level up list");
             Settings.AutoSelect = GUILayout.Toggle(Settings.AutoSelect, " Select the guide's pick for me when I open a slot (you still confirm the level up)");
             Settings.ShowPanel = GUILayout.Toggle(Settings.ShowPanel, " Show the guide panel on the level up screen");
+            Settings.GearTooltip = GUILayout.Toggle(Settings.GearTooltip, " Say in item tooltips who the item is good for");
+            Settings.GearMarks = GUILayout.Toggle(Settings.GearMarks, " Mark item icons: gold diamond for BIS, green arrow for an upgrade");
+            Settings.GearAlerts = GUILayout.Toggle(Settings.GearAlerts, " Tell me when I pick up, or send to cargo, something a character wants");
+            Settings.GearPanel = GUILayout.Toggle(Settings.GearPanel, " Show the gear plan on the inventory screen");
             GUILayout.BeginHorizontal();
             GUILayout.Label($"Panel size: {Settings.PanelScale:0.0}x", GUILayout.Width(130));
             Settings.PanelScale = GUILayout.HorizontalSlider(Settings.PanelScale, 0.6f, 2f, GUILayout.Width(200));
@@ -207,6 +227,8 @@ namespace LevelUpGuide
                 Settings.PanelX = defaults.PanelX;
                 Settings.PanelY = defaults.PanelY;
                 Settings.PanelScale = defaults.PanelScale;
+                Settings.GearPanelX = defaults.GearPanelX;
+                Settings.GearPanelY = defaults.GearPanelY;
             }
             GUILayout.FlexibleSpace();
             GUILayout.EndHorizontal();

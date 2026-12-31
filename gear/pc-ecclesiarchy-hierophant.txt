@@ -1,0 +1,41 @@
+author: Revan619
+source: Ecclesiarchy Hierophant - Very strong Bolter / Flamer bounty hunter build
+helm 1: Pinpointing Visor
+helm 2: Gunslinger's Helmet
+helm 3: Gunslinger's Helmet
+helm 4: Gunslinger's Helmet
+armour 1: Death World Origin Light Flak Armour
+armour 2: Death World Origin Enforcer Light Carapace
+armour 3: Death World Origin Enforcer Light Carapace
+armour 4: Death World Origin Enforcer Light Carapace
+cloak 1: Camouflage Robe
+cloak 2: Tactical Backpack
+cloak 3: Tactical Backpack
+cloak 4: Tempestus Carapace Elite Backpack
+neck 2: Blessed Bolter Casing / Dog Tag
+neck 3: Blessed Bolter Casing / Dog Tag
+neck 4: Blessed Bolter Casing / Dog Tag
+acc1 2: Chains of Domination
+acc1 3: Chains of Domination
+acc1 4: Chains of Domination
+acc2 2: Enemy Finder
+acc2 3: Enemy Finder
+acc2 4: Enemy Finder
+gloves 1: Stabilising Bracers
+gloves 2: Recoil Gloves
+gloves 3: Gloves of rapid desolation
+gloves 4: Compensator Gloves
+boots 1: Warmonger Boots
+boots 2: Warmonger Boots
+boots 3: Recoil Warboots
+boots 4: Caligae of Saint Keefe
+set1main 1: Modified Bolter
+set1main 2: Storm Bolter / Precise Bolter
+set1main 3: Storm Bolter
+set1main 4: Hymn of Vehemence
+set2main 1: Blast Wave
+set2main 2: Infernical
+set2main 4: Mars-Pattern Flamer
+optical alt: Focal Emitter MK Soldier
+somatic alt: Weapon Optimiser MK-I / Weapon Optimiser MK-II
+dextral alt: Hand of the Righteous

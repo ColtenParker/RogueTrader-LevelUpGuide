@@ -1,0 +1,37 @@
+author: Revan619
+source: Yrliet Lanaevyss - Outcast Ranger
+helm 2: Outcast's Visor
+helm 3: Outcast's Visor
+helm 4: Outcast's Visor
+armour 2: The Hunter-Father's Armour
+armour 3: The Hunter-Father's Armour
+armour 4: Cold Blood
+armour alt: Khaine's Revenge
+cloak 2: Cameleoline Cloak
+cloak 3: Cameleoline Cloak
+cloak 4: Cape of righteous fury
+neck 2: Wraithbone Necklace
+neck 3: Wraithbone Necklace
+neck 4: Wraithbone Necklace
+neck alt: Amulet of the Sundered Kin
+acc1 2: Target Designator
+acc1 3: Prey Scanner
+acc1 4: Prey Scanner
+acc2 2: Portative Manipulator
+acc2 3: Aeldari Ranger Sight
+acc2 4: Shimmershield Resonator
+acc2 alt: Elder Flow
+gloves 2: Apex Predator's Gloves
+gloves 3: Apex Predator's Gloves
+gloves 4: Improved Shimmershield
+gloves alt: Marksman Bracers
+boots 2: Ergo Boots
+boots 3: Sharpshooter Boots
+boots 4: Sharpshooter Boots
+set1main 2: Wanderer's Portent
+set1main 3: Wanderer's Portent
+set1main 4: Lullaby of Sha'eil
+set1main alt: Gift of Kurnous
+set2main 2: Silence of Sha'eil
+set2main 3: Ynnealith
+set2main 4: Wanderer's Portent

@@ -1,0 +1,58 @@
+author: Revan619
+source: Fist of the Emperor - Priest hammer build for obscene damage
+helm 1: Tactical Goggles
+helm 2: The Guardian Crown
+helm 3: The Guardian Crown
+helm 4: The Guardian Crown
+helm alt: Tactical Genius / Tiara of the Immaterium
+armour 1: Ceramite Storm Trooper Carapace
+armour 2: Fortress World Origin Tempestus Carapace
+armour 3: Adherent of Mankind
+armour 4: Adherent of Mankind
+armour alt: "Power Armour"
+cloak 1: Von Valancius Cloak
+cloak 2: Cloak of Hatred / Malpian Shroud
+cloak 3: Cloak of Hatred / Malpian Shroud
+cloak 4: Cloak of Hatred / Malpian Shroud
+cloak alt: Swashbuckler Cloak
+neck 2: Requiemator / Invigorating Resolve
+neck 3: Requiemator / Invigorating Resolve
+neck 4: Requiemator / Invigorating Resolve
+neck alt: Strength of Will
+acc1 1: Theodora's Rosary
+acc1 2: Saint Cognatius's Scriptures
+acc1 3: Saint Cognatius's Scriptures
+acc1 4: Saint Cognatius's Scriptures
+acc1 alt: Litany of Defiance
+acc2 2: Chains of Domination
+acc2 3: Chains of Domination
+acc2 4: Bladewings
+acc2 alt: Bead of Might
+gloves 1: Relished Anguish
+gloves 2: Augmented Gloves
+gloves 3: Careful Hands
+gloves 4: Firm Hands
+gloves alt: Inevitable Demise
+boots 1: Skirmisher Boots / Warmonger Boots
+boots 2: Impulse Boots / Breacher Boots
+boots 3: Impulse Boots / Breacher Boots
+boots 4: Impulse Boots / Breacher Boots
+boots alt: Bonecrushers / Pilgrim's Tread
+set1main 1: Unquenchable Fury
+set1main 2: Poing Gauche
+set1main 3: Lawbringer
+set1main 4: The Crunch
+set1main alt: Torturer
+set1off 1: Balanced Maul
+set1off 2: Kindling Wrath / Earthbreaker
+set1off 3: Poing Gauche
+set1off 4: Poing Gauche
+set1off alt: The Crunch
+set2main 2: The Hammer of Epiphany
+set2main 3: The Hammer of Epiphany
+set2main 4: Fist of the Emperor
+set2main alt: Piety's Charge / Emperor's Will
+optical alt: Focal Emitter MK-I / Focal Emitter MK-II
+cortical alt: Telemetric Logis-Analyser
+dextral alt: Hand of the Righteous
+musculoskeletal alt: Skullcrushers
