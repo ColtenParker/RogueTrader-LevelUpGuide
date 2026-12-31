@@ -55,6 +55,17 @@ DESCRIPTIONS = {
         compare="Same archetypes as Ecclesiarchy Hierophant, but lasgun and shotgun with Arbites flavour instead of "
                 "bolter, flamer and prayers.",
         range="ranged", roles="damage", psyker="no", level="standard"),
+    "judge-dreadd": dict(
+        tagline="An Adeptus Arbites judge with a shotgun, a riot shield and a cyber-mastiff.",
+        plays="Soldier into Overseer: until level 16 you are a close-range shotgunner (Point-Blank, Concentrated Fire). "
+              "Then the cyber-mastiff joins you. Send it at an enemy with Apprehend!: Chain-Maw makes each of its hits "
+              "on that enemy hurt more, and later Relentless Pursuit makes your own shots hurt it more too. Strategic "
+              "Adaptation strengthens your next attack while the dog is healthy. Shotgun Mastery lets you hold a "
+              "two-handed shotgun in one hand, which leaves the other free for a shield.",
+        compare="Same homeworld, origin and starting archetype as The Tax Man, but you fight beside a cyber-mastiff "
+                "instead of hunting bounties. Primaris-rogue Witch is also an Overseer, with a psyber-raven and "
+                "psychic powers.",
+        range="ranged", roles="damage", psyker="no", level="standard"),
     "commissar-general": dict(
         tagline="A Commissar who leads from the front with a pistol and keeps the troops in line.",
         plays="Officer into Master Tactician: most turns go into giving allies extra moves and buffs (Move, Move, "
@@ -155,6 +166,10 @@ SHEET_PLAIN = {
     "fist-of-the-emperor": dict(
         stats="Weapon Skill +2, Strength +2, Toughness +2.",
         note="A priest with a hammer, built for enormous damage."),
+    "judge-dreadd": dict(
+        stats="Ballistic Skill +2, Agility +2, Perception +2.",
+        note="A stronger version of Solomorne's build, focused on shotguns and the cyber-mastiff. You can drop the "
+             "Rapid Fire talents to focus on grenade launchers instead."),
     "land-raider-redeemer": dict(
         stats="Weapon Skill +2, Strength +2, Toughness +2.",
         note="A tank with fire powers. Very friendly for new players."),

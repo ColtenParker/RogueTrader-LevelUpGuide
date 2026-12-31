@@ -10137,6 +10137,745 @@
    ]
   },
   {
+   "companion": "Judge Dreadd",
+   "player": "judge-dreadd",
+   "background": "Fortress world, Arbitrator (Vigilant), Apex of Brilliance, Grim Portents",
+   "chargen": {
+    "homeworld": "Fortress World",
+    "origin": "Arbitrator (Vigilant)",
+    "triumph": "Apex of Brilliance",
+    "darkest": "Grim Portents",
+    "stats": "Ballistic Skill +2, Agility +2, Perception +2."
+   },
+   "about": {
+    "tagline": "An Adeptus Arbites judge with a shotgun, a riot shield and a cyber-mastiff.",
+    "plays": "Soldier into Overseer: until level 16 you are a close-range shotgunner (Point-Blank, Concentrated Fire). Then the cyber-mastiff joins you. Send it at an enemy with Apprehend!: Chain-Maw makes each of its hits on that enemy hurt more, and later Relentless Pursuit makes your own shots hurt it more too. Strategic Adaptation strengthens your next attack while the dog is healthy. Shotgun Mastery lets you hold a two-handed shotgun in one hand, which leaves the other free for a shield.",
+    "compare": "Same homeworld, origin and starting archetype as The Tax Man, but you fight beside a cyber-mastiff instead of hunting bounties. Primaris-rogue Witch is also an Overseer, with a psyber-raven and psychic powers.",
+    "range": "ranged",
+    "level": "standard",
+    "roles": [
+     "damage"
+    ],
+    "psyker": false
+   },
+   "dlc": [
+    "c8d8f708659d4aa9a2c87869337fc66e"
+   ],
+   "blueprints": [],
+   "author": "Revan619",
+   "videoTitle": "Judge Dreadd - Stronger solomorne build focusing on shotguns and cyber-mastiff (can drop rapid fire talents to focus on grenade launchers)",
+   "videoId": "",
+   "videoDate": "patch 1.7 (DLC 4)",
+   "note": "A stronger version of Solomorne's build, focused on shotguns and the cyber-mastiff. You can drop the Rapid Fire talents to focus on grenade launchers instead.",
+   "joinLevel": 0,
+   "careers": [
+    {
+     "guid": "06f4f78a9c1a472b85cd79a9a142153d",
+     "name": "Soldier"
+    },
+    {
+     "guid": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "name": "Overseer"
+    },
+    {
+     "guid": "bcefe9c41c7841c9a99b1dbac1793025",
+     "name": "Exemplar"
+    }
+   ],
+   "picks": [
+    {
+     "level": 2,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 2,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 4,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 4,
+     "group": "Talent",
+     "feature": "82483452ef5c4ab69ac78eb05dc6771b",
+     "name": "Point-Blank"
+    },
+    {
+     "level": 5,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 5,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 5,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 5,
+     "group": "Talent",
+     "feature": "ec180d57cee74c3ea7dd08b9b4b9e36c",
+     "name": "Demolition Engineer"
+    },
+    {
+     "level": 6,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 6,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 6,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 6,
+     "group": "ActiveAbility",
+     "feature": "b8e87a8bf8964ff099f1e0331341df47",
+     "name": "Concentrated Fire"
+    },
+    {
+     "level": 7,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 7,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 7,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 7,
+     "group": "CommonTalent",
+     "feature": "fd075ade6df7487caa77fc9231a5f6a7",
+     "name": "Lawful Intervention"
+    },
+    {
+     "level": 8,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 8,
+     "group": "Talent",
+     "feature": "927c143a334f4e61858ae73281893a6d",
+     "name": "Fired Up"
+    },
+    {
+     "level": 8,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 8,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 9,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 9,
+     "group": "UltimateUpgradeAbility",
+     "feature": "41a3973c344f488cb6a20e86eea10f26",
+     "name": "Firearm Mastery (Upgrade I)"
+    },
+    {
+     "level": 10,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 10,
+     "group": "Talent",
+     "feature": "8a4b29ac74844767b20a236f44ac02ee",
+     "name": "Swift Slaughter"
+    },
+    {
+     "level": 10,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 10,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 11,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 11,
+     "group": "ActiveAbility",
+     "feature": "27dc9a14aaca464a901dc6242123c154",
+     "name": "Rapid Fire"
+    },
+    {
+     "level": 11,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 11,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 12,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 12,
+     "group": "Attribute",
+     "feature": "2c1696055f6f4e4aa47f43eb3d7497f3",
+     "name": "Perception Advancement"
+    },
+    {
+     "level": 12,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 12,
+     "group": "CommonTalent",
+     "feature": "40edd34c2d9d4b2482603083309a3ecf",
+     "name": "Never Stop Believing"
+    },
+    {
+     "level": 13,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 13,
+     "group": "Talent",
+     "feature": "f367c24c77ed476b9cdc0688e505596b",
+     "name": "Unfaltering Fire"
+    },
+    {
+     "level": 13,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 13,
+     "group": "CommonTalent",
+     "feature": "b5c3a94695684d0c8575150db4c57b93",
+     "name": "Shield Mastery"
+    },
+    {
+     "level": 14,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 14,
+     "group": "CommonTalent",
+     "feature": "74ed98324c3b4e4aade31d4b69e16a90",
+     "name": "Shotgun Mastery"
+    },
+    {
+     "level": 14,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 14,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 15,
+     "career": "06f4f78a9c1a472b85cd79a9a142153d",
+     "rank": 15,
+     "group": "UltimateUpgradeAbility",
+     "feature": "8e4eb23499474cf38533579c11e30015",
+     "name": "Firearm Mastery (Upgrade IV)"
+    },
+    {
+     "level": 16,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 1,
+     "group": "PetKeystone",
+     "feature": "79d7b9273feb4554b09c82f69c0b62d6",
+     "name": "Cyber-Mastiff Proficiency"
+    },
+    {
+     "level": 17,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 2,
+     "group": "ActiveAbility",
+     "feature": "5e29fedc5a7e4a209d58d4bd75f94743",
+     "name": "Strategic Adaptation"
+    },
+    {
+     "level": 18,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 3,
+     "group": "Talent",
+     "feature": "946ebacf8b904f4ba3bf2dbd323d03b9",
+     "name": "Rite of Calibration"
+    },
+    {
+     "level": 19,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 4,
+     "group": "PetUltimateAbility",
+     "feature": "67bed913aca646fca8bef97d7cc0648f",
+     "name": "Overcharge"
+    },
+    {
+     "level": 20,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 5,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 21,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 6,
+     "group": "Talent",
+     "feature": "74735e03fb7c47b6a0577a6ce709ccbe",
+     "name": "Enhanced Augmetics"
+    },
+    {
+     "level": 21,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 6,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 22,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 7,
+     "group": "ActiveAbility",
+     "feature": "55e2edbbab9a434782a2ac39a8f18915",
+     "name": "Advanced Tracking"
+    },
+    {
+     "level": 22,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 7,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 23,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 8,
+     "group": "Talent",
+     "feature": "9255ed1cd60b4532ad060bfe102004b4",
+     "name": "Side by Side"
+    },
+    {
+     "level": 24,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 9,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 24,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 9,
+     "group": "CommonTalent",
+     "feature": "cd4ba7fabdd84963831c5f66af65d726",
+     "name": "Armour-Piercing"
+    },
+    {
+     "level": 25,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 10,
+     "group": "Talent",
+     "feature": "c3cffc6b88cb47f3867b194fbcdb8b03",
+     "name": "Chain-Maw"
+    },
+    {
+     "level": 26,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 11,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 26,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 11,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 27,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 12,
+     "group": "UltimateUpgradeAbility",
+     "feature": "1591b9435d53418db706216a7a9f6b9b",
+     "name": "Overcharge (Upgrade II)"
+    },
+    {
+     "level": 28,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 13,
+     "group": "Talent",
+     "feature": "3b54a01fdbcb4031a47fab20f93a3a98",
+     "name": "Law and Order"
+    },
+    {
+     "level": 28,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 13,
+     "group": "CommonTalent",
+     "feature": "012f8b14de2343e6ae893d4c021d7f88",
+     "name": "Public Sentencing"
+    },
+    {
+     "level": 29,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 14,
+     "group": "Attribute",
+     "feature": "2c1696055f6f4e4aa47f43eb3d7497f3",
+     "name": "Perception Advancement"
+    },
+    {
+     "level": 29,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 14,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 30,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 15,
+     "group": "ActiveAbility",
+     "feature": "ef69d99ee41d49f1bef7a6194f78dd38",
+     "name": "Consolidation"
+    },
+    {
+     "level": 31,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 16,
+     "group": "Talent",
+     "feature": "32f358f59a9f45a09bb2af0921171ae9",
+     "name": "Perimeter Defence"
+    },
+    {
+     "level": 31,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 16,
+     "group": "CommonTalent",
+     "feature": "3394e59a3d87445ca99a3b8bead0b315",
+     "name": "Mob Justice"
+    },
+    {
+     "level": 32,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 17,
+     "group": "Attribute",
+     "feature": "2c1696055f6f4e4aa47f43eb3d7497f3",
+     "name": "Perception Advancement"
+    },
+    {
+     "level": 32,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 17,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 33,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 18,
+     "group": "Talent",
+     "feature": "9d21b4451b5a4aacaf07be833ba6b54e",
+     "name": "Suppression Factor"
+    },
+    {
+     "level": 34,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 19,
+     "group": "CommonTalent",
+     "feature": "3bef09aa0aae4b2aa044fffd7736a2f8",
+     "name": "Grenadier"
+    },
+    {
+     "level": 35,
+     "career": "21b0fc8cfbe940ecbef0114d5d27b44a",
+     "rank": 20,
+     "group": "UltimateUpgradeAbility",
+     "feature": "6264c56fe39244f59300fc4b9989626e",
+     "name": "Overcharge (Upgrade I)"
+    },
+    {
+     "level": 36,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 1,
+     "group": "AscensionTalent",
+     "feature": "45e774330657494b97380598879a3e39",
+     "name": "Degraded Defence"
+    },
+    {
+     "level": 36,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 1,
+     "group": "FirstCareerTalent",
+     "feature": "2f173f0d030d45ecbc1759911b5b282a",
+     "name": "Rapid Reload"
+    },
+    {
+     "level": 37,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 2,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 37,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 2,
+     "group": "SecondCareerTalent",
+     "feature": "15749300bfc54a1ab7adc3f3cd718e11",
+     "name": "Brother-in-Arms"
+    },
+    {
+     "level": 38,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 3,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 38,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 3,
+     "group": "CommonTalent",
+     "feature": "aaeda42d064d48bf963fea6137fdd062",
+     "name": "Motive-Force Overload"
+    },
+    {
+     "level": 39,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 4,
+     "group": "FirstCareerAbility",
+     "feature": "f509573bad85478b8f36e6bd97c943e4",
+     "name": "Entrench"
+    },
+    {
+     "level": 39,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 4,
+     "group": "Skill",
+     "feature": "d97430f7f61848a59871e8f16387cad3",
+     "name": "Demolition"
+    },
+    {
+     "level": 40,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 5,
+     "group": "AscensionTalent",
+     "feature": "bf9b22a75fd94015aeece485e9a79319",
+     "name": "Eager Subordinates"
+    },
+    {
+     "level": 40,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 5,
+     "group": "SecondCareerTalent",
+     "feature": "cb6744a50f65438a8f20fd90efdbaff1",
+     "name": "Relentless Pursuit"
+    },
+    {
+     "level": 41,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 6,
+     "group": "Attribute",
+     "feature": "686bfe35a9cc42c39296c0fc79c2cad0",
+     "name": "Ballistic Skill Advancement"
+    },
+    {
+     "level": 41,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 6,
+     "group": "FirstCareerTalent",
+     "feature": "09204d361b6d4fb786842e43ac1979db",
+     "name": "Camaraderie"
+    },
+    {
+     "level": 42,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 7,
+     "group": "SecondCareerAbility",
+     "feature": "f43988eb304d448db74237fcc605f840",
+     "name": "Bite!"
+    },
+    {
+     "level": 42,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 7,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 43,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 8,
+     "group": "SecondCareerTalent",
+     "feature": "746b313499de4f8f9cab53aeced42d65",
+     "name": "Prepared Prosecution"
+    },
+    {
+     "level": 43,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 8,
+     "group": "CommonTalent",
+     "feature": "45449e93227647d2acc6dc38437ed1f0",
+     "name": "Residual Power"
+    },
+    {
+     "level": 44,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 9,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 44,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 9,
+     "group": "AscensionTalent",
+     "feature": "b1981e66383f42f2ac8953dcdb5eeaad",
+     "name": "Extermination"
+    },
+    {
+     "level": 46,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 11,
+     "group": "FirstCareerTalent",
+     "feature": "88e62a99868842bd9554971820fbd95b",
+     "name": "Rack and Ruin"
+    },
+    {
+     "level": 46,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 11,
+     "group": "Skill",
+     "feature": "216e39733904426f92ad1c2c56777acb",
+     "name": "Coercion"
+    },
+    {
+     "level": 47,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 12,
+     "group": "FirstCareerTalent",
+     "feature": "b2ec248dacf24d6ab6b29d368dbc216d",
+     "name": "Muzzle Velocity"
+    },
+    {
+     "level": 47,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 12,
+     "group": "Skill",
+     "feature": "1afa19d04a904df4a76248b913421352",
+     "name": "Medicae"
+    },
+    {
+     "level": 48,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 13,
+     "group": "SecondCareerTalent",
+     "feature": "1a7cc000087f47b49fee0f343fc57207",
+     "name": "Dependable Ally"
+    },
+    {
+     "level": 48,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 13,
+     "group": "Attribute",
+     "feature": "9cfe2afd83f14b1aa3c2f94e053396aa",
+     "name": "Agility Advancement"
+    },
+    {
+     "level": 49,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 14,
+     "group": "Attribute",
+     "feature": "2c1696055f6f4e4aa47f43eb3d7497f3",
+     "name": "Perception Advancement"
+    },
+    {
+     "level": 49,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 14,
+     "group": "Skill",
+     "feature": "1afa19d04a904df4a76248b913421352",
+     "name": "Medicae"
+    },
+    {
+     "level": 50,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 15,
+     "group": "AscensionTalent",
+     "feature": "3249a0b9235c4816a40c512b8d237b83",
+     "name": "Vital Points"
+    },
+    {
+     "level": 50,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 15,
+     "group": "FirstCareerTalent",
+     "feature": "1c82d5f20dfb4e8ab89f78a4adad66a5",
+     "name": "Enough Bullets for Everyone"
+    },
+    {
+     "level": 51,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 16,
+     "group": "SecondCareerTalent",
+     "feature": "2c0ee5315fac44cabd919fe24635ae72",
+     "name": "Binding Purpose"
+    },
+    {
+     "level": 51,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 16,
+     "group": "Skill",
+     "feature": "1afa19d04a904df4a76248b913421352",
+     "name": "Medicae"
+    },
+    {
+     "level": 52,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 17,
+     "group": "FirstOrSecondCareerTalent",
+     "feature": "ab891e29e2444ac0adc08e434d4ffa8c",
+     "name": "Fortress"
+    },
+    {
+     "level": 52,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 17,
+     "group": "CommonTalent",
+     "feature": "eae88f4723d34f1099b93ad9de870bba",
+     "name": "High Resistance"
+    },
+    {
+     "level": 53,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 18,
+     "group": "FirstOrSecondCareerAbility",
+     "feature": "a358b39479c644748a0c3211e99f3fe5",
+     "name": "Grisly Adjudication"
+    },
+    {
+     "level": 53,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 18,
+     "group": "Attribute",
+     "feature": "2c1696055f6f4e4aa47f43eb3d7497f3",
+     "name": "Perception Advancement"
+    },
+    {
+     "level": 54,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 19,
+     "group": "AscensionTalent",
+     "feature": "cb814f7f0cb54a0b898b72da5092e7ff",
+     "name": "Eager for Battle",
+     "note": "Or Cataclysm"
+    },
+    {
+     "level": 54,
+     "career": "bcefe9c41c7841c9a99b1dbac1793025",
+     "rank": 19,
+     "group": "FirstOrSecondCareerTalent",
+     "feature": "6268f2eb04fe44d5b1ca79c9f25a8637",
+     "name": "Integrity",
+     "note": "Or Alacrity"
+    }
+   ]
+  },
+  {
    "companion": "Land Raider Redeemer",
    "player": "land-raider-redeemer",
    "background": "Forge World (Subskin armour), Sanctioned Psyker (Pyromancer), Illustrious Glory, Grim Portents",

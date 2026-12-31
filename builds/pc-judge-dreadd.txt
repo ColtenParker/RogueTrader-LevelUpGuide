@@ -1,0 +1,77 @@
+player: judge-dreadd
+companion: Judge Dreadd
+author: Revan619
+video: Judge Dreadd - Stronger solomorne build focusing on shotguns and cyber-mastiff (can drop rapid fire talents to focus on grenade launchers)
+videoId: 
+date: patch 1.7 (DLC 4)
+careers: Soldier > Overseer > Exemplar
+homeworld: Fortress World
+origin: Arbitrator
+choices: Vigilant
+background: Fortress world, Arbitrator (Vigilant), Apex of Brilliance, Grim Portents
+homeworldText: Fortress World
+originText: Arbitrator (Vigilant)
+triumph: Apex of Brilliance
+darkest: Grim Portents
+stats: Ballistic Skill +2, Agility +2, Perception +2.
+note: A stronger version of Solomorne's build, focused on shotguns and the cyber-mastiff. You can drop the Rapid Fire talents to focus on grenade launchers instead.
+sheetStats: BS +2 / Agility +2 / Perception +2
+sheetNote: Stronger solomorne build focusing on shotguns and cyber-mastiff (can drop rapid fire talents to focus on grenade launchers)
+tagline: An Adeptus Arbites judge with a shotgun, a riot shield and a cyber-mastiff.
+plays: Soldier into Overseer: until level 16 you are a close-range shotgunner (Point-Blank, Concentrated Fire). Then the cyber-mastiff joins you. Send it at an enemy with Apprehend!: Chain-Maw makes each of its hits on that enemy hurt more, and later Relentless Pursuit makes your own shots hurt it more too. Strategic Adaptation strengthens your next attack while the dog is healthy. Shotgun Mastery lets you hold a two-handed shotgun in one hand, which leaves the other free for a shield.
+compare: Same homeworld, origin and starting archetype as The Tax Man, but you fight beside a cyber-mastiff instead of hunting bounties. Primaris-rogue Witch is also an Overseer, with a psyber-raven and psychic powers.
+range: ranged
+roles: damage
+psyker: no
+level: standard
+2: Demolition
+4: Point-Blank
+5: BS ; Demolition Engineer
+6: BS ; Concentrated fire
+7: AGI ; Lawful Intervention
+8: Fired up ; Demolition
+9: U1
+10: Swift Slaughter ; AGI
+11: Rapid Fire ; Coercion
+12: PER ; Never Stop Believing
+13: Unfaltering FIre ; Shield Mastery
+14: Shotgun Mastery ; Coercion
+15: U4
+16: Cyber-Mastiff Proficiency
+17: Strategic Adaptation
+18: Rite of Calibration
+19: Overcharge
+20: BS
+21: Enhanced Augmetics ; BS
+22: Advanced Tracking ; Demolition
+23: Side by Side
+24: AGI ; Armour-Piercing
+25: Chain-Maw
+26: AGI ; Demolition
+27: U2
+28: Law and Order ; Public Sentencing
+29: PER ; Coercion
+30: Consolidation
+31: Perimeter Defence ; Mob Justice
+32: PER ; Coercion
+33: Suppression Factor
+34: Grenadier
+35: U1
+36: Degraded Defence ; Rapid Reload
+37: Demolition ; Brother-In-Arms
+38: BS ; Motive-Force Overload
+39: Entrench ; Demolition
+40: Eager Subordinates ; Relentless Pursuit
+41: BS ; Camaraderie
+42: Bite! ; AGI
+43: Prepared Prosecution ; Residual Power
+44: Coercion ; Extermination
+46: Rack and Ruin ; Coercion
+47: Muzzle Velocity ; Medicae
+48: Dependable Ally ; AGI
+49: PER ; Medicae
+50: Vital Points ; Enough Bullets for Everyone
+51: Binding Purpose ; Medicae
+52: Fortress ; High Resistance
+53: Grisly Adjudication ; PER
+54: Eager for battle ~Or Cataclysm ; Integrity ~Or Alacrity

@@ -2,7 +2,7 @@
 
 Shows which option to take at every level up for each companion, following a themed build per companion: cRPG Bro's YouTube builds for Abelard, Jae and Solomorne,
 and Revan619's patch 1.7 builds for everyone else, chosen for which fits the character better.
-Since 2.0.0 it also guides your own character (the Rogue Trader) with one of 15 builds you choose.
+Since 2.0.0 it also guides your own character (the Rogue Trader) with one of 16 builds you choose.
 
 On the level up screen of a companion, or of your character once you chose a build:
 
@@ -39,15 +39,16 @@ Revan619's own note is shown too.
 Builds that need a DLC that is not active in your game (for an archetype or for the origin, such as the Arbitrator)
 are not listed.
 
-All 15 are Revan619's patch 1.7 builds, picked from the 71 on the sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones
-Revan619 rates as the strongest or the most new-player friendly, with every starting archetype covered. The level up guide starts at level 2;
+All 16 are Revan619's patch 1.7 builds, picked from the 71 on the sheet's "Rogue Trader 1.7 Builds (DLC4)" tab: the ones
+Revan619 rates as the strongest or the most new-player friendly, with every starting archetype covered, plus
+Judge Dreadd for playing with a cyber-mastiff (Overseer, needs the Lex Imperialis DLC). The level up guide starts at level 2;
 level 1 is the archetype's first rank, which has no choice.
 A build only fits a character whose archetypes match it, so choose one before your first level up, or one that matches.
 
 | Starting archetype | Builds |
 |---|---|
 | Officer | Trench Strategist, Commissar General |
-| Soldier | The Star Child, Argenta at Home, The Tax Man, Spells & Shells, Ecclesiarchy Hierophant |
+| Soldier | The Star Child, Argenta at Home, The Tax Man, Spells & Shells, Ecclesiarchy Hierophant, Judge Dreadd |
 | Warrior | Imperial Navy Breacher, Land Raider Redeemer |
 | Operative | Lightning Assassin, Primaris-rogue Witch |
 | Bladedancer | Revan's Pyromancer, Arch-Cardinal |
@@ -117,7 +118,7 @@ python -X utf8 tools/fix_caps.py <blueprints.pkl> builds/heinrix.txt builds/yrli
 `CHOSEN` at the top of `revan_import.py` says which of his versions each companion uses; change a title there to switch.
 The import overwrites the files of those companions only.
 
-Player character builds come from the other tab, and `CHOSEN` in `revan_pc_import.py` lists the 15 offered:
+Player character builds come from the other tab, and `CHOSEN` in `revan_pc_import.py` lists the 16 offered:
 
 ```
 python tools/revan_pc_import.py <sheet.xlsx> builds

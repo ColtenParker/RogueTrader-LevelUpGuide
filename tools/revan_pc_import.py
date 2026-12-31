@@ -39,6 +39,8 @@ CHOSEN = {
     "arch-cardinal": ("Arch-Cardinal", ""),
     "fist-of-the-emperor": ("Fist of the Emperor", ""),
     "saints-bulwark": ("Saint", ""),
+    # added 2026-12-30: the player build with a cyber-mastiff
+    "judge-dreadd": ("Judge Dreadd", ""),
 }
 
 # (build, level) -> picks, where the sheet's pick cannot be taken and the sheet's own alternative is used instead

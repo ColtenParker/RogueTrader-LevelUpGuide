@@ -37,7 +37,7 @@ internal static class Program
     {
         GuideData guide = GuideData.Parse(json);
         Check("14 companions", guide.CompanionBuilds.Count() == 14);
-        Check("15 player character builds", guide.PlayerBuilds.Count() == 15);
+        Check("16 player character builds", guide.PlayerBuilds.Count() == 16);
         Check("every build names its author", guide.Builds.All(b => !string.IsNullOrEmpty(b.Author)));
         foreach (Build b in guide.Builds)
         {
@@ -90,9 +90,11 @@ internal static class Program
                 && (b.About.Range == "melee" || b.About.Range == "ranged") && b.About.Roles.Count > 0
                 && new[] { "beginner", "standard", "advanced" }.Contains(b.About.Level));
         QuizChecks(guide);
-        Check("the Arbitrator origin's DLC is recorded for The Tax Man only",
-            guide.PlayerBuilds.Where(b => b.Dlc.Count > 0).Select(b => b.PlayerId).SequenceEqual(new[] { "tax-man" })
-            && guide.ForPlayer("tax-man").Dlc.SequenceEqual(new[] { "c8d8f708659d4aa9a2c87869337fc66e" }));
+        Check("the Arbitrator origin's DLC is recorded for Judge Dreadd and The Tax Man only",
+            guide.PlayerBuilds.Where(b => b.Dlc.Count > 0).Select(b => b.PlayerId).OrderBy(id => id)
+                .SequenceEqual(new[] { "judge-dreadd", "tax-man" })
+            && guide.PlayerBuilds.Where(b => b.Dlc.Count > 0)
+                .All(b => b.Dlc.SequenceEqual(new[] { "c8d8f708659d4aa9a2c87869337fc66e" })));
         var declined = new List<string>();
         PlayerChoices.Set(declined, "game1", PlayerChoices.NoBuild);
         Check("No build is remembered and is not a build",
