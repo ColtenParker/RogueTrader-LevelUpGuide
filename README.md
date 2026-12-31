@@ -49,6 +49,27 @@ what each build raises, not the build author's.
 The gear lists are Revan619's "End of Act suggestion" tables. Abelard, Jae and Solomorne use the items cRPG Bro names in
 their videos; slots he leaves open are filled from Revan619's closest version and marked `*`.
 
+## Voidship gear
+
+**New in 3.1.0 and not yet tested in the game.** Make a manual save before you use its equip button.
+
+On the voidship screen, click **Show** on the small "Gear" bar and choose a ship style: Broadside, Lance, Torpedo and bombers, or
+Ram. The choice is kept per playthrough. From then on ship parts get the same tooltip line, icon marks and messages as
+character gear, and the panel lists what each place on the ship should hold.
+
+- **Most fights / Aeldari and Drukhari** switches the plan. Against those two, Revan619 swaps to kinetic macro-cannons with
+  flak ammo, which ignores dodge.
+- **Equip best** installs the plan from your inventory. It is off during combat, and the panel shows each change first.
+- An arsenal that would do nothing on your ship, such as a fighter deck without torpedo tubes, is not marked or installed.
+- **Stat weights** works as it does for characters, with separate weights per style.
+
+BIS parts follow Revan619's advice in his [space combat guide](https://www.youtube.com/watch?v=HwNPaWBbQ1s). Some he names; for
+others he describes the kind, such as blast shields or fighters, and the list holds the parts of that kind. Parts marked `*`
+are this mod's own additions that fit his advice: the other strong long-range plasma batteries and kinetic macro-cannons. He shows
+one mixed loadout, not one per style, and names no act, so each style lists only his parts that suit it. He advises against
+ramming, so the Ram style is almost all score. Prow weapons, armour plating and engines have no list either. The
+weights are this mod's own estimate.
+
 ## Your character's build
 
 Starting a new game: during character creation the panel lists the builds. Choose one and it shows what to pick in each
@@ -167,7 +188,7 @@ python -X utf8 tools/gear_import.py <sheet.xlsx> builds gear
 ```
 
 The import overwrites the lists, except the lines without `*` in `abelard.txt`, `jae.txt` and `solomorne.txt`, which come from
-the videos. The compiler refuses a name the game does not have in that slot, and reads every item's stats from the game's data.
+the videos. `gear/ship.txt` is the voidship's list, with the time in the video for each line. The compiler refuses a name the game does not have in that slot, and reads every item's stats from the game's data.
 
 ## Scripts
 

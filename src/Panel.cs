@@ -116,7 +116,7 @@ namespace LevelUpGuide
             try
             {
                 UnitProgressionVM vm = OpenLevelUp();
-                if (vm == null && CharGen == null && DrawGear())
+                if (vm == null && CharGen == null && (DrawGear() || DrawShip()))
                     return;
                 if (!Main.Settings.ShowPanel)
                     return;
@@ -215,7 +215,7 @@ namespace LevelUpGuide
                 if (gear)
                     {
                     settings.GearPanelCollapsed = !collapsed;
-                    m_GearBuiltAt = -10f;
+                    m_GearBuiltAt = m_ShipBuiltAt = -10f;
                 }
                 else
                     settings.PanelCollapsed = !collapsed;

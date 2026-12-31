@@ -32,6 +32,8 @@ namespace LevelUpGuide
         public List<string> GearWeights = new List<string>();
         /// <summary>The player character build of each playthrough, see PlayerChoices.</summary>
         public List<string> PlayerBuilds = new List<string>();
+        /// <summary>The voidship style of each playthrough, see PlayerChoices.</summary>
+        public List<string> ShipStyles = new List<string>();
 
         public override void Save(UnityModManager.ModEntry modEntry) => Save(this, modEntry);
     }
@@ -217,7 +219,7 @@ namespace LevelUpGuide
             Settings.GearTooltip = GUILayout.Toggle(Settings.GearTooltip, " Say in item tooltips who the item is good for");
             Settings.GearMarks = GUILayout.Toggle(Settings.GearMarks, " Mark item icons: gold diamond for BIS, green arrow for an upgrade");
             Settings.GearAlerts = GUILayout.Toggle(Settings.GearAlerts, " Tell me when I pick up, or send to cargo, something a character wants");
-            Settings.GearPanel = GUILayout.Toggle(Settings.GearPanel, " Show the gear plan on the inventory screen");
+            Settings.GearPanel = GUILayout.Toggle(Settings.GearPanel, " Show the gear plan on the inventory and voidship screens");
             GUILayout.BeginHorizontal();
             GUILayout.Label($"Panel size: {Settings.PanelScale:0.0}x", GUILayout.Width(130));
             Settings.PanelScale = GUILayout.HorizontalSlider(Settings.PanelScale, 0.6f, 2f, GUILayout.Width(200));

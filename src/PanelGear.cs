@@ -187,7 +187,7 @@ namespace LevelUpGuide
 
         private void DrawGearWeights(GearBuild build, float screenHeight)
         {
-            GUILayout.Label("Points an item gets per 1 of each stat. They rank items that are not on the build's list.", m_Dim);
+            GUILayout.Label("Points an item gets per 1 of each stat. They rank items that are not on the list.", m_Dim);
             List<string> edits = Main.Settings.GearWeights;
             m_GearScroll = GUILayout.BeginScrollView(m_GearScroll, GUILayout.Height(Mathf.Min(560f, screenHeight * 0.55f)));
             foreach (string stat in build.Weights.Keys)
@@ -212,7 +212,7 @@ namespace LevelUpGuide
             }
             GUILayout.EndScrollView();
             GUI.enabled = WeightEdits.Any(edits, build);
-            if (GUILayout.Button("Reset to the build's weights", m_Button))
+            if (GUILayout.Button("Reset the weights", m_Button))
             {
                 WeightEdits.Reset(edits, build);
                 WeightsChanged();
@@ -223,7 +223,7 @@ namespace LevelUpGuide
         private void WeightsChanged()
         {
             GearAdvisor.Invalidate();
-            m_GearBuiltAt = -10f;
+            m_GearBuiltAt = m_ShipBuiltAt = -10f;
             Main.SaveSettings();
         }
 
@@ -236,7 +236,17 @@ namespace LevelUpGuide
             { "CritChance", "Critical chance %" }, { "CritDamage", "Critical damage %" }, { "DamagePercent", "Damage %" },
             { "Penetration", "Armour penetration %" }, { "WeaponDamage", "Weapon: average damage" },
             { "WeaponPenetration", "Weapon: penetration" }, { "RateOfFire", "Weapon: each extra shot" }, { "PsyRating", "Psy Rating" },
-            { "TechUse", "Tech-Use" }, { "LoreXenos", "Lore (Xenos)" }, { "LoreWarp", "Lore (Warp)" }, { "LoreImperium", "Lore (Imperium)" }
+            { "TechUse", "Tech-Use" }, { "LoreXenos", "Lore (Xenos)" }, { "LoreWarp", "Lore (Warp)" }, { "LoreImperium", "Lore (Imperium)" },
+            { "MacroDamage", "Macro-cannons: damage per salvo" }, { "MacroHit", "Macro-cannons: damage per shot" },
+            { "MacroRange", "Macro-cannons: range" }, { "LanceDamage", "Lances: damage" }, { "LanceRange", "Lances: range" },
+            { "WideArc", "Lances: wide firing arc" }, { "TorpedoDamage", "Torpedoes: damage per launch" },
+            { "ShieldFore", "Shield, front" }, { "ShieldSides", "Shield, sides" }, { "ShieldAft", "Shield, rear" },
+            { "ShieldBlast", "Shield: extra against blast" }, { "ShieldKinetic", "Shield: extra against kinetic" },
+            { "ShieldRam", "Shield kept when ramming" }, { "ArmourFore", "Plating, front" }, { "ArmourSides", "Plating, sides" },
+            { "ArmourAft", "Plating, rear" }, { "Evasion", "Evasion %" }, { "TurnDistance", "Shorter distance between turns" },
+            { "RamSpeed", "Extra movement when ramming" }, { "Hull", "Hull integrity" }, { "ShieldPercent", "Shield strength %" },
+            { "LanceDamagePercent", "Lance damage %" }, { "AttackCraft", "Arsenal: attack craft" },
+            { "LanceMode", "Arsenal: lance firing mode" }, { "MacroMode", "Arsenal: macro-cannon firing mode" }
         };
 
         private static string StatTitle(string stat) => s_StatTitles.TryGetValue(stat, out string title) ? title : stat;

@@ -1,4 +1,5 @@
-"""Compile gear/*.txt into src/Data/gear.json: each build's BIS list, and the scored stats of every item.
+"""Compile gear/*.txt into src/Data/gear.json: each build's BIS list, and the scored stats of every item. gear/ship.txt is
+the voidship's, see compile_ship.py.
 
 Usage: python -X utf8 tools/compile_gear.py <blueprints.pkl> <enGB.json> gear src/Data/builds.json src/Data/gear.json
 
@@ -14,6 +15,7 @@ import re
 import sys
 
 from compile_builds import Game, ref, typ
+from compile_ship import compile_ship
 from gear_import import AUGMENTS, norm
 
 KINDS = {"BlueprintItemEquipmentHead": "helm", "BlueprintItemArmor": "armour", "BlueprintItemEquipmentShoulders": "cloak",
@@ -249,14 +251,20 @@ def main():
         builds[key] = {"author": meta["author"], "source": meta["source"], "fill": meta.get("fill", ""), "weights": w,
                        "weapons": ["|".join(k) for k in kinds],
                        "bis": [{"slot": s, "act": a, "items": es} for (s, a), es in gear.items()]}
+    ship = compile_ship(game, pathlib.Path(src) / "ship.txt", problems)
     print(f"{len(items)} items, {sum(1 for i in items.values() if i['s'])} with scored stats, "
           f"{sum(1 for i in items.values() if i.get('x'))} with a special effect")
     print("\n".join(sorted(set(problems))) or "No problems.")
     if problems:
         sys.exit(1)
     text = json.dumps({"schema": 1, "builds": builds}, indent=1, ensure_ascii=False)[:-2]
-    text += ',\n "items": {\n' + ",\n".join(f'  "{g}": ' + json.dumps(i, ensure_ascii=False, separators=(",", ":"))
-                                            for g, i in sorted(items.items())) + "\n }\n}\n"
+
+    def table(entries):
+        return "{\n" + ",\n".join(f'  "{g}": ' + json.dumps(i, ensure_ascii=False, separators=(",", ":"))
+                                  for g, i in sorted(entries.items())) + "\n }"
+
+    text += ',\n "ship": ' + json.dumps({k: v for k, v in ship.items() if k != "items"}, indent=1, ensure_ascii=False)
+    text += ',\n "shipItems": ' + table(ship["items"]) + ',\n "items": ' + table(items) + "\n}\n"
     json.loads(text)
     pathlib.Path(out).write_text(text, encoding="utf-8")
 

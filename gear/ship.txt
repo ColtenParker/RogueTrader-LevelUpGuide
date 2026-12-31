@@ -1,0 +1,43 @@
+author: Revan619
+source: Rogue Trader Space Combat Guide - Beginner Friendly Ship Builds & Act 2 Void Combat (Unfair)
+link: https://www.youtube.com/watch?v=HwNPaWBbQ1s
+
+# The parts he names, as "slot situation: best / next best ~ note". Situation "any" is most fights; "aeldari" is his
+# loadout against Aeldari and Drukhari. A style's own line replaces the one under [all]; "-" removes it.
+# "*" marks a part that fits his advice but that he does not name.
+# He gives one mixed loadout, not one per style, so each style lists only the parts that suit it. The rest is scored.
+
+[all]
+# 03:36 "having blast shields is going to be your best bet"; also there: or the highest universal shield you have.
+# He describes the kinds; these are the parts of each kind.
+shield any: Archeotech Glimmer-Pattern Void Shield Array ~ blast shield / Triple Void Shield Array ~ highest universal shield / Glimmer-Pattern Void Shield Array ~ blast shield / Glimmer-Pattern Void Shield Array (Prototype) ~ blast shield
+# 04:08 not named: "I like this one because it increases the hit chance of your escorts". Only the X-38 does that.
+auger any: X-38 Auspex Multi-Band ~ also helps your escorts
+# 04:38 and 06:10 dual-module batteries with flak; 11:51 "use this with the short-range physical macro cannons"
+side aeldari: Stygian-Pattern Dual-Module Macro-Battery ~ fires twice, use with flak / *Triumph and Fury ~ use with flak / *Archeotech Macro Battery ~ use with flak / *Zealot ~ use with flak / *Stygies-Pattern Macro-Battery ~ use with flak / *Mars-Pattern Macro-Battery (Extended) ~ use with flak / *Mars-Pattern Macro-Battery ~ use with flak
+arsenal1 aeldari: Flak Ammo Arsenal (Upgrade) ~ ignores dodge / Flak Ammo Arsenal ~ ignores dodge
+
+[broadside]
+# 04:38 plasma batteries for range; 24:11 names the Hecutor. The two above it are the stronger long-range plasma batteries.
+side any: *Archeotech Plasma Battery ~ long range / *Howler Cannons ~ long range / Hecutor-Pattern Plasma Battery ~ long range
+# 06:10 and 06:41
+dorsal any: Small Plasma Macro-Cannon ~ most damage, weak against heavy armour / Melta Bomb Mortar ~ sets fires / Godsbane Lance Weapon ~ against heavy armour
+# 05:40 "fighters ASAP"; 05:09 the amplifier when flak is not in use
+arsenal1 any: Fighters Deck (Wrath Starfighters) / Fighters Deck (Fury Interceptors)
+arsenal2 any: Power Shield Amplifier ~ when not using flak
+arsenal2 aeldari: Fighters Deck (Wrath Starfighters) / Fighters Deck (Fury Interceptors)
+
+[lance]
+side any: *Archeotech Plasma Battery ~ long range / *Howler Cannons ~ long range / Hecutor-Pattern Plasma Battery ~ long range
+dorsal any: Godsbane Lance Weapon ~ against heavy armour
+
+[torpedo]
+side any: *Archeotech Plasma Battery ~ long range / *Howler Cannons ~ long range / Hecutor-Pattern Plasma Battery ~ long range
+dorsal any: Small Plasma Macro-Cannon ~ most damage, weak against heavy armour / Melta Bomb Mortar ~ sets fires / Godsbane Lance Weapon ~ against heavy armour
+arsenal1 any: Fighters Deck (Wrath Starfighters) / Fighters Deck (Fury Interceptors)
+arsenal2 any: Power Shield Amplifier ~ when not using flak
+arsenal2 aeldari: Fighters Deck (Wrath Starfighters) / Fighters Deck (Fury Interceptors)
+
+[ram]
+# 01:32 "I highly recommend not ramming because it takes down your shields"
+shield any: -

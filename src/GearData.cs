@@ -10,7 +10,8 @@ namespace LevelUpGuide
     public sealed class GearItem
     {
         [JsonProperty("n")] public string Name;
-        /// <summary>helm, armour, cloak, neck, acc, gloves, boots, weapon, shield, pet or augment</summary>
+        /// <summary>helm, armour, cloak, neck, acc, gloves, boots, weapon, shield, pet or augment; voidship parts start
+        /// with "ship-"</summary>
         [JsonProperty("k")] public string Kind;
         [JsonProperty("s")] public Dictionary<string, float> Stats = new Dictionary<string, float>();
         [JsonProperty("x")] public bool Special;
@@ -18,10 +19,14 @@ namespace LevelUpGuide
         [JsonProperty("family")] public string Family;
         [JsonProperty("type")] public string Type;
         [JsonProperty("two")] public bool TwoHanded;
+        /// <summary>Voidship weapons: Prow, Dorsal, Port, Starboard. For an arsenal, where the weapon it changes must sit.</summary>
+        [JsonProperty("slots")] public List<string> Slots = new List<string>();
+        /// <summary>Voidship parts that can be compared by score.</summary>
+        [JsonProperty("base")] public bool Base;
 
         /// <summary>Weapons, armour and shields always have base stats, so their scores can be compared even when they
         /// also have a special effect. Most other items are worn for their effect alone.</summary>
-        public bool HasBaseStats => Kind == "weapon" || Kind == "armour" || Kind == "shield";
+        public bool HasBaseStats => Base || Kind == "weapon" || Kind == "armour" || Kind == "shield";
     }
 
     /// <summary>One name on a build's gear list. Without guids it is advice such as "Any Power Armour".</summary>
@@ -76,11 +81,15 @@ namespace LevelUpGuide
 
     public sealed class GearBuild
     {
-        /// <summary>The key in gear.json: the companion's name in lower case, or "pc-" and the player build's id.</summary>
+        /// <summary>The key in gear.json: the companion's name in lower case, "pc-" and the player build's id, or "ship-"
+        /// and the voidship style.</summary>
         [JsonIgnore] public string Key;
         [JsonProperty("author")] public string Author;
         [JsonProperty("source")] public string Source;
         [JsonProperty("fill")] public string Fill;
+        /// <summary>Voidship styles only.</summary>
+        [JsonProperty("title")] public string Title;
+        [JsonProperty("about")] public string About;
         [JsonProperty("weights")] public Dictionary<string, float> Weights = new Dictionary<string, float>();
         /// <summary>"range|family|type" of the weapons on the list.</summary>
         [JsonProperty("weapons")] public List<string> Weapons = new List<string>();
@@ -130,11 +139,19 @@ namespace LevelUpGuide
         }
     }
 
+    public sealed class ShipData
+    {
+        [JsonProperty("link")] public string Link;
+        [JsonProperty("styles")] public Dictionary<string, GearBuild> Styles = new Dictionary<string, GearBuild>();
+    }
+
     public sealed class GearData
     {
         [JsonProperty("schema")] public int Schema;
         [JsonProperty("builds")] public Dictionary<string, GearBuild> Builds = new Dictionary<string, GearBuild>();
         [JsonProperty("items")] public Dictionary<string, GearItem> Items = new Dictionary<string, GearItem>();
+        [JsonProperty("ship")] public ShipData Ship = new ShipData();
+        [JsonProperty("shipItems")] public Dictionary<string, GearItem> ShipItems = new Dictionary<string, GearItem>();
 
         public static GearData Parse(string json)
         {
@@ -143,10 +160,14 @@ namespace LevelUpGuide
                 throw new InvalidOperationException("gear.json is empty or from another version of the mod");
             foreach (var pair in data.Builds)
                 pair.Value.Key = pair.Key;
+            foreach (var pair in data.Ship.Styles)
+                pair.Value.Key = "ship-" + pair.Key;
             return data;
         }
 
         public GearItem Item(string guid) => guid != null && Items.TryGetValue(guid, out GearItem item) ? item : null;
+
+        public GearItem ShipItem(string guid) => guid != null && ShipItems.TryGetValue(guid, out GearItem item) ? item : null;
 
         public GearBuild For(Build build) =>
             build != null && Builds.TryGetValue(build.IsPlayerBuild ? "pc-" + build.PlayerId : build.Companion.ToLowerInvariant(), out GearBuild gear)

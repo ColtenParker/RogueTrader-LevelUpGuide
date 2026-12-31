@@ -234,6 +234,8 @@ namespace LevelUpGuide
         /// <summary>The mark on the item's icon: only for items someone can wear now and does not have yet.</summary>
         public static Mark MarkFor(BlueprintItem blueprint)
         {
+            if (Main.Gear?.ShipItem(blueprint?.AssetGuid) != null)
+                return ShipAdvisor.MarkFor(blueprint);
             int act = Act;
             Mark mark = Mark.None;
             foreach (GearAdvice a in Advise(blueprint))
@@ -252,6 +254,8 @@ namespace LevelUpGuide
         public static List<string> TooltipLines(BlueprintItem blueprint)
         {
             const int Most = 6;
+            if (Main.Gear?.ShipItem(blueprint?.AssetGuid) != null)
+                return ShipAdvisor.TooltipLines(blueprint);
             GearItem item = Main.Gear?.Item(blueprint?.AssetGuid);
             var lines = new List<string>();
             if (item == null)
@@ -287,6 +291,8 @@ namespace LevelUpGuide
         /// <summary>"Argenta (BIS Act 2), Jae (upgrade)", or null when nobody gains from the item now or later.</summary>
         public static string WhoWants(BlueprintItem blueprint)
         {
+            if (Main.Gear?.ShipItem(blueprint?.AssetGuid) != null)
+                return ShipAdvisor.WhoWants(blueprint);
             int act = Act;
             string[] who = Advise(blueprint).Where(a => !a.Wearing
                     && ((a.Bis != null && a.Bis.NowOrLater(act)) || a.IsUpgrade))

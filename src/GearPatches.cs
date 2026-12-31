@@ -192,7 +192,7 @@ namespace LevelUpGuide
             {
                 if (!Main.Enabled || !Main.Settings.GearAlerts || Main.GameId == null || LoadingProcess.Instance.IsLoadingInProcess
                     || collection != Game.Instance.Player.Inventory || item?.HoldingSlot != null
-                    || Main.Gear?.Item(item?.Blueprint?.AssetGuid) == null)
+                    || (Main.Gear?.Item(item?.Blueprint?.AssetGuid) == null && Main.Gear?.ShipItem(item?.Blueprint?.AssetGuid) == null))
                     return;
                 s_New.Add(item);
                 s_SayAt = Time.unscaledTime + 0.4f; // taking everything adds the items one by one: say it once

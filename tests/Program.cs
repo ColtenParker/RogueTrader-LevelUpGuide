@@ -31,6 +31,7 @@ internal static class Program
         GearChecks(GuideData.Parse(File.ReadAllText(Path.Combine(args[0], "builds.json"))),
             GearData.Parse(File.ReadAllText(Path.Combine(args[0], "gear.json"))));
         HandChecks.Run(GearData.Parse(File.ReadAllText(Path.Combine(args[0], "gear.json"))), Check);
+        ShipChecks.Run(GearData.Parse(File.ReadAllText(Path.Combine(args[0], "gear.json"))), Check);
         Hooks(Path.Combine(args[0], "LevelUpGuide.dll"));
         Console.WriteLine(s_Failed == 0 ? "All passed." : s_Failed + " failed.");
         return s_Failed == 0 ? 0 : 1;

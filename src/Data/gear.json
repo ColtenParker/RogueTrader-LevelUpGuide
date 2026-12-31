@@ -19587,6 +19587,995 @@
    ]
   }
  },
+ "ship": {
+ "link": "https://www.youtube.com/watch?v=HwNPaWBbQ1s",
+ "styles": {
+  "broadside": {
+   "author": "Revan619",
+   "source": "Rogue Trader Space Combat Guide - Beginner Friendly Ship Builds & Act 2 Void Combat (Unfair)",
+   "title": "Broadside",
+   "about": "Macro-cannons on both sides and a gun on top. Turn your flank to the enemy.",
+   "weights": {
+    "MacroDamage": 1,
+    "MacroHit": 0.5,
+    "MacroRange": 3,
+    "LanceDamage": 0.6,
+    "LanceRange": 1,
+    "WideArc": 5,
+    "TorpedoDamage": 0.8,
+    "ShieldFore": 0.25,
+    "ShieldSides": 0.5,
+    "ShieldAft": 0.25,
+    "ShieldBlast": 0.35,
+    "ShieldKinetic": 0.2,
+    "ShieldRam": 0,
+    "ArmourFore": 2,
+    "ArmourSides": 6,
+    "ArmourAft": 2,
+    "HitChance": 1,
+    "CritChance": 1.5,
+    "Evasion": 1,
+    "Speed": 3,
+    "TurnDistance": 4,
+    "Acceleration": 1,
+    "Braking": 1,
+    "RamSpeed": 0,
+    "Hull": 0.2,
+    "ShieldPercent": 0.3,
+    "LanceDamagePercent": 0.1,
+    "AttackCraft": 5,
+    "LanceMode": 1,
+    "MacroMode": 4
+   },
+   "bis": [
+    {
+     "slot": "shield",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Glimmer-Pattern Void Shield Array",
+       "g": [
+        "a55a37e426394816971c599adc1eaf51"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Triple Void Shield Array",
+       "g": [
+        "9e57452e94c74ff780ddd7e4ed456a62"
+       ],
+       "note": "highest universal shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array",
+       "g": [
+        "b43c611fbcdc48c9a35bb2f8ac96bc73"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array (Prototype)",
+       "g": [
+        "8c430881d05148c983d90cb63723dfe4"
+       ],
+       "note": "blast shield"
+      }
+     ]
+    },
+    {
+     "slot": "auger",
+     "act": "any",
+     "items": [
+      {
+       "n": "X-38 Auspex Multi-Band",
+       "g": [
+        "b994673c37e642f0bd151ac71ca373c4"
+       ],
+       "note": "also helps your escorts"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Stygian-Pattern Dual-Module Macro-Battery",
+       "g": [
+        "cdbfe889c4cb431fa25317a53e9534bb"
+       ],
+       "note": "fires twice, use with flak"
+      },
+      {
+       "n": "Triumph and Fury",
+       "g": [
+        "7ef8cb18b35044fda24270c838a73b1d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Archeotech Macro Battery",
+       "g": [
+        "447d08b9463748c5a0d02c39ab568265"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Zealot",
+       "g": [
+        "58d255a12dd946129d166ee618687862"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Stygies-Pattern Macro-Battery",
+       "g": [
+        "4f1fc55e29314ddcbc3ee34b459db589"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery (Extended)",
+       "g": [
+        "f755371dfed041328d6059095b1b233a"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery",
+       "g": [
+        "7bdc12cf63124a86b41cc7ca929d015d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Flak Ammo Arsenal (Upgrade)",
+       "g": [
+        "939f0a321e144e1b80122a37d84f4056"
+       ],
+       "note": "ignores dodge"
+      },
+      {
+       "n": "Flak Ammo Arsenal",
+       "g": [
+        "251072d3f1a54a288d9e1860d87f32b6"
+       ],
+       "note": "ignores dodge"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Plasma Battery",
+       "g": [
+        "6686a316685046afad20fb7db7bbdfc6"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Howler Cannons",
+       "g": [
+        "d54a2746f45f4c8fbbcdad7c63867333"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Hecutor-Pattern Plasma Battery",
+       "g": [
+        "c7aae6b2140b414a8bc0d1b965f405c9"
+       ],
+       "note": "long range"
+      }
+     ]
+    },
+    {
+     "slot": "dorsal",
+     "act": "any",
+     "items": [
+      {
+       "n": "Small Plasma Macro-Cannon",
+       "g": [
+        "68ee047775cb4e56a9b4f89c9099539a"
+       ],
+       "note": "most damage, weak against heavy armour"
+      },
+      {
+       "n": "Melta Bomb Mortar",
+       "g": [
+        "35f3489eaebe435b94a648851eb23fca"
+       ],
+       "note": "sets fires"
+      },
+      {
+       "n": "Godsbane Lance Weapon",
+       "g": [
+        "0f6feb3b8ad14b61aa66cedf3f780805"
+       ],
+       "note": "against heavy armour"
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "any",
+     "items": [
+      {
+       "n": "Fighters Deck (Wrath Starfighters)",
+       "g": [
+        "5a26803f3bf644e2b47936d0edea2319"
+       ]
+      },
+      {
+       "n": "Fighters Deck (Fury Interceptors)",
+       "g": [
+        "d7093acbbec64c71a930fe87d86bccc8"
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "arsenal2",
+     "act": "any",
+     "items": [
+      {
+       "n": "Power Shield Amplifier",
+       "g": [
+        "0c43ab2c82ad4b458dc17aad4c2a50e5"
+       ],
+       "note": "when not using flak"
+      }
+     ]
+    },
+    {
+     "slot": "arsenal2",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Fighters Deck (Wrath Starfighters)",
+       "g": [
+        "5a26803f3bf644e2b47936d0edea2319"
+       ]
+      },
+      {
+       "n": "Fighters Deck (Fury Interceptors)",
+       "g": [
+        "d7093acbbec64c71a930fe87d86bccc8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lance": {
+   "author": "Revan619",
+   "source": "Rogue Trader Space Combat Guide - Beginner Friendly Ship Builds & Act 2 Void Combat (Unfair)",
+   "title": "Lance",
+   "about": "Lances from the front, at long range and with good aim.",
+   "weights": {
+    "MacroDamage": 0.5,
+    "MacroHit": 0.25,
+    "MacroRange": 1.5,
+    "LanceDamage": 1,
+    "LanceRange": 2,
+    "WideArc": 15,
+    "TorpedoDamage": 0.4,
+    "ShieldFore": 0.35,
+    "ShieldSides": 0.35,
+    "ShieldAft": 0.3,
+    "ShieldBlast": 0.35,
+    "ShieldKinetic": 0.2,
+    "ShieldRam": 0,
+    "ArmourFore": 5,
+    "ArmourSides": 3,
+    "ArmourAft": 2,
+    "HitChance": 1.5,
+    "CritChance": 1,
+    "Evasion": 1,
+    "Speed": 3,
+    "TurnDistance": 4,
+    "Acceleration": 1,
+    "Braking": 1,
+    "RamSpeed": 0,
+    "Hull": 0.2,
+    "ShieldPercent": 0.3,
+    "LanceDamagePercent": 0.6,
+    "AttackCraft": 3,
+    "LanceMode": 5,
+    "MacroMode": 2
+   },
+   "bis": [
+    {
+     "slot": "shield",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Glimmer-Pattern Void Shield Array",
+       "g": [
+        "a55a37e426394816971c599adc1eaf51"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Triple Void Shield Array",
+       "g": [
+        "9e57452e94c74ff780ddd7e4ed456a62"
+       ],
+       "note": "highest universal shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array",
+       "g": [
+        "b43c611fbcdc48c9a35bb2f8ac96bc73"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array (Prototype)",
+       "g": [
+        "8c430881d05148c983d90cb63723dfe4"
+       ],
+       "note": "blast shield"
+      }
+     ]
+    },
+    {
+     "slot": "auger",
+     "act": "any",
+     "items": [
+      {
+       "n": "X-38 Auspex Multi-Band",
+       "g": [
+        "b994673c37e642f0bd151ac71ca373c4"
+       ],
+       "note": "also helps your escorts"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Stygian-Pattern Dual-Module Macro-Battery",
+       "g": [
+        "cdbfe889c4cb431fa25317a53e9534bb"
+       ],
+       "note": "fires twice, use with flak"
+      },
+      {
+       "n": "Triumph and Fury",
+       "g": [
+        "7ef8cb18b35044fda24270c838a73b1d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Archeotech Macro Battery",
+       "g": [
+        "447d08b9463748c5a0d02c39ab568265"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Zealot",
+       "g": [
+        "58d255a12dd946129d166ee618687862"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Stygies-Pattern Macro-Battery",
+       "g": [
+        "4f1fc55e29314ddcbc3ee34b459db589"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery (Extended)",
+       "g": [
+        "f755371dfed041328d6059095b1b233a"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery",
+       "g": [
+        "7bdc12cf63124a86b41cc7ca929d015d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Flak Ammo Arsenal (Upgrade)",
+       "g": [
+        "939f0a321e144e1b80122a37d84f4056"
+       ],
+       "note": "ignores dodge"
+      },
+      {
+       "n": "Flak Ammo Arsenal",
+       "g": [
+        "251072d3f1a54a288d9e1860d87f32b6"
+       ],
+       "note": "ignores dodge"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Plasma Battery",
+       "g": [
+        "6686a316685046afad20fb7db7bbdfc6"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Howler Cannons",
+       "g": [
+        "d54a2746f45f4c8fbbcdad7c63867333"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Hecutor-Pattern Plasma Battery",
+       "g": [
+        "c7aae6b2140b414a8bc0d1b965f405c9"
+       ],
+       "note": "long range"
+      }
+     ]
+    },
+    {
+     "slot": "dorsal",
+     "act": "any",
+     "items": [
+      {
+       "n": "Godsbane Lance Weapon",
+       "g": [
+        "0f6feb3b8ad14b61aa66cedf3f780805"
+       ],
+       "note": "against heavy armour"
+      }
+     ]
+    }
+   ]
+  },
+  "torpedo": {
+   "author": "Revan619",
+   "source": "Rogue Trader Space Combat Guide - Beginner Friendly Ship Builds & Act 2 Void Combat (Unfair)",
+   "title": "Torpedo and bombers",
+   "about": "Torpedo tubes in the prow, with fighters and bombers launched from them.",
+   "weights": {
+    "MacroDamage": 0.8,
+    "MacroHit": 0.5,
+    "MacroRange": 2,
+    "LanceDamage": 0.6,
+    "LanceRange": 1,
+    "WideArc": 5,
+    "TorpedoDamage": 1.2,
+    "ShieldFore": 0.35,
+    "ShieldSides": 0.35,
+    "ShieldAft": 0.3,
+    "ShieldBlast": 0.35,
+    "ShieldKinetic": 0.2,
+    "ShieldRam": 0,
+    "ArmourFore": 5,
+    "ArmourSides": 3,
+    "ArmourAft": 2,
+    "HitChance": 1,
+    "CritChance": 1,
+    "Evasion": 1,
+    "Speed": 3,
+    "TurnDistance": 4,
+    "Acceleration": 1,
+    "Braking": 1,
+    "RamSpeed": 0,
+    "Hull": 0.2,
+    "ShieldPercent": 0.3,
+    "LanceDamagePercent": 0.1,
+    "AttackCraft": 10,
+    "LanceMode": 1,
+    "MacroMode": 2
+   },
+   "bis": [
+    {
+     "slot": "shield",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Glimmer-Pattern Void Shield Array",
+       "g": [
+        "a55a37e426394816971c599adc1eaf51"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Triple Void Shield Array",
+       "g": [
+        "9e57452e94c74ff780ddd7e4ed456a62"
+       ],
+       "note": "highest universal shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array",
+       "g": [
+        "b43c611fbcdc48c9a35bb2f8ac96bc73"
+       ],
+       "note": "blast shield"
+      },
+      {
+       "n": "Glimmer-Pattern Void Shield Array (Prototype)",
+       "g": [
+        "8c430881d05148c983d90cb63723dfe4"
+       ],
+       "note": "blast shield"
+      }
+     ]
+    },
+    {
+     "slot": "auger",
+     "act": "any",
+     "items": [
+      {
+       "n": "X-38 Auspex Multi-Band",
+       "g": [
+        "b994673c37e642f0bd151ac71ca373c4"
+       ],
+       "note": "also helps your escorts"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Stygian-Pattern Dual-Module Macro-Battery",
+       "g": [
+        "cdbfe889c4cb431fa25317a53e9534bb"
+       ],
+       "note": "fires twice, use with flak"
+      },
+      {
+       "n": "Triumph and Fury",
+       "g": [
+        "7ef8cb18b35044fda24270c838a73b1d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Archeotech Macro Battery",
+       "g": [
+        "447d08b9463748c5a0d02c39ab568265"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Zealot",
+       "g": [
+        "58d255a12dd946129d166ee618687862"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Stygies-Pattern Macro-Battery",
+       "g": [
+        "4f1fc55e29314ddcbc3ee34b459db589"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery (Extended)",
+       "g": [
+        "f755371dfed041328d6059095b1b233a"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery",
+       "g": [
+        "7bdc12cf63124a86b41cc7ca929d015d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Flak Ammo Arsenal (Upgrade)",
+       "g": [
+        "939f0a321e144e1b80122a37d84f4056"
+       ],
+       "note": "ignores dodge"
+      },
+      {
+       "n": "Flak Ammo Arsenal",
+       "g": [
+        "251072d3f1a54a288d9e1860d87f32b6"
+       ],
+       "note": "ignores dodge"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "any",
+     "items": [
+      {
+       "n": "Archeotech Plasma Battery",
+       "g": [
+        "6686a316685046afad20fb7db7bbdfc6"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Howler Cannons",
+       "g": [
+        "d54a2746f45f4c8fbbcdad7c63867333"
+       ],
+       "note": "long range",
+       "fill": true
+      },
+      {
+       "n": "Hecutor-Pattern Plasma Battery",
+       "g": [
+        "c7aae6b2140b414a8bc0d1b965f405c9"
+       ],
+       "note": "long range"
+      }
+     ]
+    },
+    {
+     "slot": "dorsal",
+     "act": "any",
+     "items": [
+      {
+       "n": "Small Plasma Macro-Cannon",
+       "g": [
+        "68ee047775cb4e56a9b4f89c9099539a"
+       ],
+       "note": "most damage, weak against heavy armour"
+      },
+      {
+       "n": "Melta Bomb Mortar",
+       "g": [
+        "35f3489eaebe435b94a648851eb23fca"
+       ],
+       "note": "sets fires"
+      },
+      {
+       "n": "Godsbane Lance Weapon",
+       "g": [
+        "0f6feb3b8ad14b61aa66cedf3f780805"
+       ],
+       "note": "against heavy armour"
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "any",
+     "items": [
+      {
+       "n": "Fighters Deck (Wrath Starfighters)",
+       "g": [
+        "5a26803f3bf644e2b47936d0edea2319"
+       ]
+      },
+      {
+       "n": "Fighters Deck (Fury Interceptors)",
+       "g": [
+        "d7093acbbec64c71a930fe87d86bccc8"
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "arsenal2",
+     "act": "any",
+     "items": [
+      {
+       "n": "Power Shield Amplifier",
+       "g": [
+        "0c43ab2c82ad4b458dc17aad4c2a50e5"
+       ],
+       "note": "when not using flak"
+      }
+     ]
+    },
+    {
+     "slot": "arsenal2",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Fighters Deck (Wrath Starfighters)",
+       "g": [
+        "5a26803f3bf644e2b47936d0edea2319"
+       ]
+      },
+      {
+       "n": "Fighters Deck (Fury Interceptors)",
+       "g": [
+        "d7093acbbec64c71a930fe87d86bccc8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "ram": {
+   "author": "Revan619",
+   "source": "Rogue Trader Space Combat Guide - Beginner Friendly Ship Builds & Act 2 Void Combat (Unfair)",
+   "title": "Ram",
+   "about": "Close in fast and hit with the prow. Revan619 advises against ramming, because it strips your shields.",
+   "weights": {
+    "MacroDamage": 1,
+    "MacroHit": 1,
+    "MacroRange": 0.5,
+    "LanceDamage": 0.6,
+    "LanceRange": 0.5,
+    "WideArc": 10,
+    "TorpedoDamage": 0.5,
+    "ShieldFore": 0.6,
+    "ShieldSides": 0.25,
+    "ShieldAft": 0.15,
+    "ShieldBlast": 0.25,
+    "ShieldKinetic": 0.25,
+    "ShieldRam": 80,
+    "ArmourFore": 8,
+    "ArmourSides": 1.5,
+    "ArmourAft": 1,
+    "HitChance": 0.5,
+    "CritChance": 0.5,
+    "Evasion": 1,
+    "Speed": 6,
+    "TurnDistance": 2,
+    "Acceleration": 1,
+    "Braking": 0.5,
+    "RamSpeed": 8,
+    "Hull": 0.5,
+    "ShieldPercent": 0.4,
+    "LanceDamagePercent": 0.1,
+    "AttackCraft": 2,
+    "LanceMode": 1,
+    "MacroMode": 2
+   },
+   "bis": [
+    {
+     "slot": "auger",
+     "act": "any",
+     "items": [
+      {
+       "n": "X-38 Auspex Multi-Band",
+       "g": [
+        "b994673c37e642f0bd151ac71ca373c4"
+       ],
+       "note": "also helps your escorts"
+      }
+     ]
+    },
+    {
+     "slot": "side",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Stygian-Pattern Dual-Module Macro-Battery",
+       "g": [
+        "cdbfe889c4cb431fa25317a53e9534bb"
+       ],
+       "note": "fires twice, use with flak"
+      },
+      {
+       "n": "Triumph and Fury",
+       "g": [
+        "7ef8cb18b35044fda24270c838a73b1d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Archeotech Macro Battery",
+       "g": [
+        "447d08b9463748c5a0d02c39ab568265"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Zealot",
+       "g": [
+        "58d255a12dd946129d166ee618687862"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Stygies-Pattern Macro-Battery",
+       "g": [
+        "4f1fc55e29314ddcbc3ee34b459db589"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery (Extended)",
+       "g": [
+        "f755371dfed041328d6059095b1b233a"
+       ],
+       "note": "use with flak",
+       "fill": true
+      },
+      {
+       "n": "Mars-Pattern Macro-Battery",
+       "g": [
+        "7bdc12cf63124a86b41cc7ca929d015d"
+       ],
+       "note": "use with flak",
+       "fill": true
+      }
+     ]
+    },
+    {
+     "slot": "arsenal1",
+     "act": "aeldari",
+     "items": [
+      {
+       "n": "Flak Ammo Arsenal (Upgrade)",
+       "g": [
+        "939f0a321e144e1b80122a37d84f4056"
+       ],
+       "note": "ignores dodge"
+      },
+      {
+       "n": "Flak Ammo Arsenal",
+       "g": [
+        "251072d3f1a54a288d9e1860d87f32b6"
+       ],
+       "note": "ignores dodge"
+      }
+     ]
+    }
+   ]
+  }
+ }
+},
+ "shipItems": {
+  "0358caa9041c469ab3bc3630ee9089bd": {"n":"Plasma Autoloader","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":null,"base":false,"s":{"Hull":30,"Speed":-1},"x":true},
+  "094a82bfc02e4ca8bde7475f2c03cfd5": {"n":"R–50 Auspex Multi-Band","k":"ship-auger","base":true,"s":{"HitChance":98,"CritChance":5}},
+  "0c43ab2c82ad4b458dc17aad4c2a50e5": {"n":"Power Shield Amplifier","k":"ship-arsenal","base":true,"s":{"ShieldPercent":20}},
+  "0cee00a6a2134ece976ee68b36b3b96d": {"n":"Lathe-Pattern 2a Engine","k":"ship-drive","base":true,"s":{"Speed":11,"TurnDistance":-3,"Acceleration":6,"Braking":3}},
+  "0f6feb3b8ad14b61aa66cedf3f780805": {"n":"Godsbane Lance Weapon","k":"ship-weapon","type":"Lances","slots":["Dorsal"],"family":"Energy","base":true,"s":{"LanceDamage":56.0,"LanceRange":10}},
+  "1957c3728cb143208016143e37355d5b": {"n":"\"Audacity of Janus\" Torpedo Launchers","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":88}},
+  "1a2ba3cdac504d7d8d0590619c669f37": {"n":"Mezoa Macro-Cannons","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Impact","base":true,"s":{"MacroDamage":28.0,"MacroHit":14.0,"MacroRange":6}},
+  "1cf4316e04ac40d99283bf10407b9e4f": {"n":"Jovian-Pattern Class 4.5 Drive","k":"ship-drive","base":true,"s":{"Speed":15,"TurnDistance":-3,"Acceleration":5,"Braking":1}},
+  "1e335a8345ea460590cfe21008d8b00b": {"n":"Jovian-Pattern Class 1 Drive","k":"ship-drive","base":true,"s":{"Speed":13,"TurnDistance":-3,"Acceleration":4,"Braking":1}},
+  "251072d3f1a54a288d9e1860d87f32b6": {"n":"Flak Ammo Arsenal","k":"ship-arsenal","base":true,"type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","s":{"MacroMode":1},"x":true},
+  "2612a899accd40faa1639661c2a1b7f0": {"n":"Wasteland Generator","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":95}},
+  "293b099f9f0c4760b8394febe3a22bc5": {"n":"Stygies-Pattern Melta Torpedo Tubes","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":160},"x":true},
+  "2e3aca0941e840ab8dd087be5c069a94": {"n":"Mark-100 Augur Array","k":"ship-auger","base":true,"s":{"HitChance":80,"CritChance":5}},
+  "31d94baf5a694af2b15bd7ba8443c9b7": {"n":"Mark-201.b Augur Array","k":"ship-auger","base":true,"s":{"HitChance":90,"CritChance":5}},
+  "32bc21de3caf412687e4f4de3a23e864": {"n":"Single Void Shield Array","k":"ship-shield","base":true,"s":{"ShieldFore":80,"ShieldSides":80.0,"ShieldAft":80}},
+  "35f3489eaebe435b94a648851eb23fca": {"n":"Melta Bomb Mortar","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Impact","base":true,"s":{"MacroDamage":84.0,"MacroHit":21.0,"MacroRange":7},"x":true},
+  "387ac3bcfda24f0282d76dcb291e709c": {"n":"Voidsunder Lance Battery","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":98.0,"LanceRange":10,"WideArc":1}},
+  "447d08b9463748c5a0d02c39ab568265": {"n":"Archeotech Macro Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":108.0,"MacroHit":27.0,"MacroRange":6}},
+  "45994a4472dc46cabe58844520968a06": {"n":"Military Ceramite Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":5,"ArmourSides":5.0,"ArmourAft":5}},
+  "46da27216d174414babb597e805c1e8b": {"n":"Galleon Adamantine Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":5,"ArmourSides":12.0,"ArmourAft":5}},
+  "4a37df78a79542b4a86c887d3206d7e6": {"n":"Servo Anathema Wing","k":"ship-arsenal","base":true,"type":"TorpedoTubes","slots":["Prow"],"s":{"AttackCraft":1},"x":true},
+  "4c71a22785914cb88757fcc2c87d2488": {"n":"Saturnine-Pattern Class 5 Engine","k":"ship-drive","base":true,"s":{"Speed":13,"TurnDistance":-3,"Acceleration":7,"Braking":3}},
+  "4f1fc55e29314ddcbc3ee34b459db589": {"n":"Stygies-Pattern Macro-Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":84.0,"MacroHit":21.0,"MacroRange":6}},
+  "4f32c4855420493f97bae8d3d1cc76c4": {"n":"Lathe-Pattern 3f Engine","k":"ship-drive","base":true,"s":{"Speed":14,"TurnDistance":-3,"Acceleration":4,"Braking":1},"x":true},
+  "522e1f583824401d9ed0c87099cfc3b8": {"n":"High Energy Focus Arsenal","k":"ship-arsenal","base":true,"type":"Lances","slots":["Prow"],"s":{"LanceMode":1},"x":true},
+  "542e6ce846474b268055d0e691536414": {"n":"Combat Composite Ship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":7,"ArmourSides":7.0,"ArmourAft":7},"x":true},
+  "55fd4aa2427846e9ac40f4c1879a31e6": {"n":"Deceiver Shifting Shield","k":"ship-shield","base":true,"s":{"ShieldFore":130,"ShieldSides":130.0,"ShieldAft":130,"ShieldRam":1}},
+  "57818d38b6924b6ba972af645664ecbb": {"n":"\"Fangs of Janus\" Macro-Weapons","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":132.0,"MacroHit":22.0,"MacroRange":5}},
+  "58d255a12dd946129d166ee618687862": {"n":"Zealot","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":72.0,"MacroHit":24.0,"MacroRange":8}},
+  "5a26803f3bf644e2b47936d0edea2319": {"n":"Fighters Deck (Wrath Starfighters)","k":"ship-arsenal","base":true,"type":"TorpedoTubes","slots":["Prow"],"s":{"AttackCraft":1},"x":true},
+  "5d299d01fd134fe483078c482ca97a59": {"n":"Deep Void Auger Array","k":"ship-auger","base":true,"s":{"HitChance":85,"CritChance":10},"x":true},
+  "5dec8e08030245c58941eedc22858afd": {"n":"Mars-Pattern Class 3 \"Typhoon\" Engine","k":"ship-drive","base":true,"s":{"Speed":19,"TurnDistance":-5,"Acceleration":6,"Braking":1}},
+  "605e2bc031ad41879407133d74ece3db": {"n":"Lathe-Pattern 2b Engine","k":"ship-drive","base":true,"s":{"Speed":12,"TurnDistance":-3,"Acceleration":6,"Braking":3}},
+  "6518daf8214046c9a928cafc8a06715a": {"n":"Thunderstrike Macro-Cannons","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Impact","base":true,"s":{"MacroDamage":42.0,"MacroHit":21.0,"MacroRange":6}},
+  "6686a316685046afad20fb7db7bbdfc6": {"n":"Archeotech Plasma Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":117.0,"MacroHit":39.0,"MacroRange":9}},
+  "668a503cc712464884af0134dd165975": {"n":"\"Second Sun\" Lance Battery","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":55.0,"LanceRange":15},"x":true},
+  "68ee047775cb4e56a9b4f89c9099539a": {"n":"Small Plasma Macro-Cannon","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Energy","base":true,"s":{"MacroDamage":80.0,"MacroHit":10.0,"MacroRange":7}},
+  "6c1c0e7901854ed7a40122a2890a4512": {"n":"Archeotech Phase Plating","k":"ship-armour","base":true,"s":{"Evasion":20,"ArmourFore":6,"ArmourSides":6.0,"ArmourAft":6}},
+  "6d04ff1e8ebf4ed39b44f0c4535737fd": {"n":"Fortis-Pattern Torpedo Tubes (Melta)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":108}},
+  "722fc682ec7d4e0386f28158c2ca8acf": {"n":"Crucible-Born Tempest","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Energy","base":true,"s":{"MacroDamage":52.0,"MacroHit":26.0,"MacroRange":9}},
+  "7924905692bb470c8053a4de76023478": {"n":"X-470 Ultimo Array","k":"ship-auger","base":true,"s":{"HitChance":90,"CritChance":20}},
+  "7ad832ebf46b4c9dbdf18c0c5a66dad1": {"n":"Eye of the Omnissiah","k":"ship-auger","base":true,"s":{"HitChance":92,"CritChance":15}},
+  "7bdc12cf63124a86b41cc7ca929d015d": {"n":"Mars-Pattern Macro-Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":56.0,"MacroHit":14.0,"MacroRange":6}},
+  "7ef8cb18b35044fda24270c838a73b1d": {"n":"Triumph and Fury","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":150.0,"MacroHit":30.0,"MacroRange":7}},
+  "843b3ed725d4470da4e7791fd86fb827": {"n":"Voidship Tech-Chains","k":"ship-armour","base":true,"s":{"ArmourFore":17,"ArmourSides":7.0,"ArmourAft":7}},
+  "8590b3c103be40779150b3176f81f827": {"n":"Galleon Ceramite Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":3,"ArmourSides":7.0,"ArmourAft":3}},
+  "8979e844fa504183a12b7104f8f7d1d0": {"n":"BG-15 Assault Scanners","k":"ship-auger","base":true,"s":{"HitChance":80,"CritChance":15}},
+  "8c430881d05148c983d90cb63723dfe4": {"n":"Glimmer-Pattern Void Shield Array (Prototype)","k":"ship-shield","base":true,"s":{"ShieldFore":70,"ShieldSides":70.0,"ShieldAft":70,"ShieldBlast":70.0}},
+  "8cc0fd797db848bf926d0a03379be032": {"n":"Lathe Grav-Culverin","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Impact","base":true,"s":{"MacroDamage":54.0,"MacroHit":27.0,"MacroRange":6}},
+  "8ccb8609532b4f33a3b1567073e94271": {"n":"Military Adamantine Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":9,"ArmourSides":9.0,"ArmourAft":9}},
+  "939f0a321e144e1b80122a37d84f4056": {"n":"Flak Ammo Arsenal (Upgrade)","k":"ship-arsenal","base":true,"type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","s":{"MacroMode":1},"x":true},
+  "95200d41fd964283b29c9c67880fe12a": {"n":"Starbreaker Lance Weapon (Prototype)","k":"ship-weapon","type":"Lances","slots":["Dorsal"],"family":"Energy","base":true,"s":{"LanceDamage":30.0,"LanceRange":10}},
+  "956299e20b7b4e0995b54dbed9206462": {"n":"Assault Ceramite Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":9,"ArmourSides":5.0,"ArmourAft":5}},
+  "9a8850f0b6604093a9ffbcfdcceeb00b": {"n":"Ryza-Pattern Plasma Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":63.0,"MacroHit":21.0,"MacroRange":9}},
+  "9c899527ffbd45c389a1e7e0f3437aa9": {"n":"Memory of The Daring","k":"ship-shield","base":true,"s":{"ShieldFore":125,"ShieldSides":125.0,"ShieldAft":125,"ShieldKinetic":125.0}},
+  "9e57452e94c74ff780ddd7e4ed456a62": {"n":"Triple Void Shield Array","k":"ship-shield","base":true,"s":{"ShieldFore":190,"ShieldSides":190.0,"ShieldAft":190}},
+  "9f77f8cf4f534a34a7de189f1c890ff6": {"n":"Incinerator Lance Battery","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":87.0,"LanceRange":15},"x":true},
+  "9f7a674c7d4942e5aef5ee7d859e2528": {"n":"Sunhammer Lance Battery","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":65.0,"LanceRange":10,"WideArc":1}},
+  "9fc21d62db054bc7ada8690a97af9776": {"n":"Torpedo Tubes (Unguided Melta)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":250},"x":true},
+  "a55a37e426394816971c599adc1eaf51": {"n":"Archeotech Glimmer-Pattern Void Shield Array","k":"ship-shield","base":true,"s":{"ShieldFore":140,"ShieldSides":140.0,"ShieldAft":140,"ShieldBlast":140.0}},
+  "a613f26771214d3a920c9375b3541ba6": {"n":"Belakan-Pattern Void Shield","k":"ship-shield","base":true,"s":{"ShieldFore":100,"ShieldSides":100.0,"ShieldAft":100},"x":true},
+  "a8238831a73e4ed982d7e81016858040": {"n":"Disruption Plasma Arsenal","k":"ship-arsenal","base":true,"type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","s":{"MacroMode":1},"x":true},
+  "ac6b7fde51814bbfa915a11e13d44cbb": {"n":"Ryza-Pattern Plasma Battery (Shortened)","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":42.0,"MacroHit":21.0,"MacroRange":9}},
+  "af76b20518564ddf9c6019d035dd979b": {"n":"Voss-Pattern Torpedo Tubes (Plasma)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":76}},
+  "b424e260a6204e8f8660c1f2ad7b5ce9": {"n":"Gryphonne-Pattern Torpedo Tubes (Plasma)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":95}},
+  "b43c611fbcdc48c9a35bb2f8ac96bc73": {"n":"Glimmer-Pattern Void Shield Array","k":"ship-shield","base":true,"s":{"ShieldFore":95,"ShieldSides":95.0,"ShieldAft":95,"ShieldBlast":95.0}},
+  "b4e5651474be44189b7e92927a62fe29": {"n":"Bombers Deck (Starhawk Bombers)","k":"ship-arsenal","base":true,"type":"TorpedoTubes","slots":["Prow"],"s":{"AttackCraft":1},"x":true},
+  "b73caa69e9b740258f8b4ebe0f2e1583": {"n":"Saturnine-Pattern Class 3 \"Battering\" Engine","k":"ship-drive","base":true,"s":{"RamSpeed":3,"Speed":12,"TurnDistance":-3,"Acceleration":8,"Braking":1}},
+  "b7e3298c2b984514b81523f47514cb68": {"n":"Maintenance Deck","k":"ship-arsenal","base":true,"s":{"Hull":10}},
+  "b994673c37e642f0bd151ac71ca373c4": {"n":"X-38 Auspex Multi-Band","k":"ship-auger","base":true,"s":{"HitChance":90,"CritChance":10},"x":true},
+  "be242f51ce154c2ca3f80bce46ddde1c": {"n":"Mezoa Lance Weapon","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":50.0,"LanceRange":15}},
+  "c26ad6be87b54c1bb9350c94bde88eb8": {"n":"Mars-Pattern Prow Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Prow"],"family":"Impact","base":true,"s":{"MacroDamage":56.0,"MacroHit":14.0,"MacroRange":6}},
+  "c42e9b3de7d04bf2810b91e102cc40cd": {"n":"Gryphonne-Pattern Torpedo Tube (Melta Torpedoes)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":135}},
+  "c460844586f04272a655c087501a2ab3": {"n":"Promethium Mortar","k":"ship-weapon","type":"Macrobatteries","slots":["Dorsal"],"family":"Impact","base":true,"s":{"MacroDamage":42.0,"MacroHit":14.0,"MacroRange":7},"x":true},
+  "c7aae6b2140b414a8bc0d1b965f405c9": {"n":"Hecutor-Pattern Plasma Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":99.0,"MacroHit":33.0,"MacroRange":9}},
+  "cd74c5d86f9f487e84667e3f4d422d7d": {"n":"Titanforge Lance Weapon","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":91.0,"LanceRange":15}},
+  "cdbfe889c4cb431fa25317a53e9534bb": {"n":"Stygian-Pattern Dual-Module Macro-Battery","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":84.0,"MacroHit":21.0,"MacroRange":6}},
+  "d224bd5903da49e2b11c5cf663bbf39b": {"n":"Military Plasteel Voidship Plating","k":"ship-armour","base":true,"s":{"ArmourFore":4,"ArmourSides":4.0,"ArmourAft":4}},
+  "d53287355883474ca75d5ee1d504b59f": {"n":"Compound Void Shield Array","k":"ship-shield","base":true,"s":{"ShieldFore":120,"ShieldSides":120.0,"ShieldAft":120}},
+  "d54a2746f45f4c8fbbcdad7c63867333": {"n":"Howler Cannons","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Energy","base":true,"s":{"MacroDamage":104.0,"MacroHit":26.0,"MacroRange":9}},
+  "d5be9c9aecd5413ca191812718e573ee": {"n":"Repulsor Shield","k":"ship-shield","base":true,"s":{"ShieldFore":80,"ShieldSides":80.0,"ShieldAft":80,"ShieldKinetic":80.0}},
+  "d7093acbbec64c71a930fe87d86bccc8": {"n":"Fighters Deck (Fury Interceptors)","k":"ship-arsenal","base":true,"type":"TorpedoTubes","slots":["Prow"],"s":{"AttackCraft":1},"x":true},
+  "e0b5e66f90be4bedb4ca2979880db290": {"n":"Fortis-Pattern Torpedo Tubes (Plasma)","k":"ship-weapon","type":"TorpedoTubes","slots":["Prow"],"family":"Energy","base":true,"s":{"TorpedoDamage":76}},
+  "e230cf5ecf40405d86db394c01a502f7": {"n":"Shadow Field Generator","k":"ship-shield","base":true,"s":{"ShieldFore":70,"ShieldSides":70.0,"ShieldAft":70,"ShieldRam":1},"x":true},
+  "e78d5a255da04862a9a5c3479fe7d280": {"n":"Focusing Lens","k":"ship-arsenal","type":"Lances","base":true,"s":{"LanceRange":-5,"LanceDamagePercent":30}},
+  "e94226d1ecbd442f857d463e63381aef": {"n":"W-240 Passive Detection Arrays","k":"ship-auger","base":true,"s":{"Evasion":15,"HitChance":85,"CritChance":10}},
+  "ed4b6b9fdd574738aea94e37d35f5061": {"n":"\"Unending Choir\" Lance Battery","k":"ship-weapon","type":"Lances","slots":["Prow"],"family":"Energy","base":true,"s":{"LanceDamage":55.0,"LanceRange":15},"x":true},
+  "ef43b2e7bba440a68931ab2c454aaded": {"n":"Starbreaker Lance Weapon","k":"ship-weapon","type":"Lances","slots":["Dorsal"],"family":"Energy","base":true,"s":{"LanceDamage":36.0,"LanceRange":10}},
+  "f23a9dc6a39c42caa18297d77bf333ec": {"n":"Jovian-Pattern Class 2 Drive","k":"ship-drive","base":true,"s":{"Speed":14,"TurnDistance":-3,"Acceleration":4,"Braking":1}},
+  "f29bcfb73bab4e7a892f8af44e691d66": {"n":"Sacrament of Light","k":"ship-drive","base":true,"s":{"Speed":15,"TurnDistance":-3,"Acceleration":7,"Braking":2}},
+  "f755371dfed041328d6059095b1b233a": {"n":"Mars-Pattern Macro-Battery (Extended)","k":"ship-weapon","type":"Macrobatteries","slots":["Port","Starboard"],"family":"Impact","base":true,"s":{"MacroDamage":84.0,"MacroHit":14.0,"MacroRange":6}},
+  "faee43eaa5cb418792cc80a68b751e38": {"n":"Fireproof Ceramite Plating","k":"ship-armour","base":true,"s":{"ArmourFore":5,"ArmourSides":5.0,"ArmourAft":5},"x":true}
+ },
  "items": {
   "0002dcca34e348738982b4745f77f22f": {"n":"Virtue of Contempt","k":"helm","s":{}},
   "0013f823fa3741c59d2617484888b89b": {"n":"Yrliet's Charm","k":"neck","s":{},"x":true},
